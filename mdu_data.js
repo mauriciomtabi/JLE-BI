@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-11-29 16:00:04
+// Dados MDU Compactados - Gerado em: 2026-11-29 17:00:04
 window.MDU_METADATA = {
-    "generated_at": "2026-11-29 16:00:04",
+    "generated_at": "2026-11-29 17:00:04",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -64098,8 +64098,8 @@ window.MDU_DATA = [
         "data_medicao": "36",
         "valor_medicao": 1187.65,
         "valor_repasse": 680.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64130,8 +64130,8 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 754.13,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0529804,
+        "lng": -51.1882282,
         "geocodificado": true
     },
     {
@@ -64162,8 +64162,8 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 1093.07,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64194,8 +64194,8 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 641.15,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64226,8 +64226,8 @@ window.MDU_DATA = [
         "data_medicao": "16",
         "valor_medicao": 627.5,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64290,8 +64290,8 @@ window.MDU_DATA = [
         "data_medicao": "31",
         "valor_medicao": 774.33,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
