@@ -71494,5 +71494,22 @@ const VEICULOS_DATA = [
     "km": 231370,
     "kml": 12.01,
     "transactionId": "1115123546"
+  },
+  {
+    "date": "2026-11-28 23:29:24",
+    "plate": "IYT0F70",
+    "driver": "PAULO AFONSO ROHERS ROJAHN",
+    "value": 295.78,
+    "uf": "RS",
+    "costCenter": "SC",
+    "month": "NOVEMBRO",
+    "liters": 50.07,
+    "vlLiter": 5.91,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 197625,
+    "kml": 12.4,
+    "transactionId": "1115163262"
   }
 ];
