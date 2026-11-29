@@ -71562,5 +71562,22 @@ const VEICULOS_DATA = [
     "km": 210700,
     "kml": 9.5,
     "transactionId": "1115193704"
+  },
+  {
+    "date": "2026-11-29 14:27:51",
+    "plate": "QQZ5A70",
+    "driver": "LEANDRO DANIEL DE ALMEIDA DUTRA",
+    "value": 302.92,
+    "uf": "SC",
+    "costCenter": "RS",
+    "month": "NOVEMBRO",
+    "liters": 45.28,
+    "vlLiter": 6.69,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 162790,
+    "kml": 11.53,
+    "transactionId": "1115201714"
   }
 ];
