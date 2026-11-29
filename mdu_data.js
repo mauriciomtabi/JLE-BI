@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-11-29 17:00:04
+// Dados MDU Compactados - Gerado em: 2026-11-29 18:00:04
 window.MDU_METADATA = {
-    "generated_at": "2026-11-29 17:00:04",
+    "generated_at": "2026-11-29 18:00:04",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -64322,8 +64322,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0442151,
+        "lng": -51.1849083,
         "geocodificado": true
     },
     {
@@ -64354,8 +64354,8 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 1312.34,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64418,8 +64418,8 @@ window.MDU_DATA = [
         "data_medicao": "5",
         "valor_medicao": 937.05,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64450,8 +64450,8 @@ window.MDU_DATA = [
         "data_medicao": "5",
         "valor_medicao": 807.93,
         "valor_repasse": 520.0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
@@ -64514,8 +64514,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0512592,
-        "lng": -51.1873015,
+        "lat": -30.0473173,
+        "lng": -51.1858033,
         "geocodificado": true
     },
     {
