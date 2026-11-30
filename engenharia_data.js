@@ -1,11 +1,11 @@
 /**
  * BI JLE TELECOM - BASE DE DADOS: ENGENHARIA CLARO PARANÁ
- * Gerado automaticamente via update_engenharia.py em 30/11/2026 13:33:15
+ * Gerado automaticamente via update_engenharia.py em 30/11/2026 17:33:10
  * Fonte: Controle DE OBRAS - PR.xlsx
  */
 
 window.ENGENHARIA_METADATA = {
-  "generated_at": "30/11/2026 13:33:15",
+  "generated_at": "30/11/2026 17:33:10",
   "source_file": "Controle DE OBRAS - PR.xlsx",
   "version": "1.0"
 };
@@ -14,18 +14,18 @@ window.ENGENHARIA_DATA = {
   "summary": {
     "total_obras": 128,
     "total_oss": 201,
-    "total_orcado": 11203824.33,
+    "total_orcado": 11210904.56,
     "total_medido": 6624899.44,
     "total_p1": 3754401.01,
     "total_p2": 1142024.25,
     "total_p3": 44974.14,
     "total_final": 1683500.04,
-    "saldo_a_medir": 4578924.89,
+    "saldo_a_medir": 4586005.12,
     "pct_executado": 59.1,
     "obras_finalizadas": 47,
     "obras_em_andamento": 81,
     "obras_em_aberto": 81,
-    "saldo_em_aberto": 4848813.83,
+    "saldo_em_aberto": 4855894.06,
     "obras_criticas_aging": 68,
     "obras_mais_180d": 57,
     "media_dias_aberto": 237,
@@ -33,7 +33,7 @@ window.ENGENHARIA_DATA = {
       "ate_30d": {
         "label": "Até 30 dias",
         "count": 7,
-        "saldo": 1068702.96
+        "saldo": 1075783.19
       },
       "31_a_90d": {
         "label": "31 a 90 dias",
@@ -12254,13 +12254,13 @@ window.ENGENHARIA_DATA = {
         "CURITIBA"
       ],
       "status": "Não Executado",
-      "v_orc": 22758.62,
+      "v_orc": 29838.85,
       "v_p1": 0.0,
       "v_p2": 0.0,
       "v_p3": 0.0,
       "v_fn": 0.0,
       "v_medido": 0.0,
-      "saldo": 22758.62,
+      "saldo": 29838.85,
       "pct_executado": 0.0,
       "dt_inicio": "2026-11-04",
       "ultima_movimentacao": "2026-11-04",
@@ -12280,7 +12280,7 @@ window.ENGENHARIA_DATA = {
           "dt_env_orc": "2026-11-04",
           "aprov_orc": null,
           "om_orc": null,
-          "v_orc": 22758.62,
+          "v_orc": 29838.85,
           "dt_aprov_orc": null,
           "om_p1": null,
           "dt_env_p1": null,
@@ -12303,7 +12303,7 @@ window.ENGENHARIA_DATA = {
           "dt_wf_fn": null,
           "st_wf": null,
           "v_medido": 0.0,
-          "saldo": 22758.62,
+          "saldo": 29838.85,
           "status": "Não Executado",
           "dt_inicio": "2026-11-04",
           "ultima_movimentacao": "2026-11-04",
@@ -21077,7 +21077,7 @@ window.ENGENHARIA_DATA = {
       "dt_env_orc": "2026-11-04",
       "aprov_orc": null,
       "om_orc": null,
-      "v_orc": 22758.62,
+      "v_orc": 29838.85,
       "dt_aprov_orc": null,
       "om_p1": null,
       "dt_env_p1": null,
@@ -21100,7 +21100,7 @@ window.ENGENHARIA_DATA = {
       "dt_wf_fn": null,
       "st_wf": null,
       "v_medido": 0.0,
-      "saldo": 22758.62,
+      "saldo": 29838.85,
       "status": "Não Executado",
       "dt_inicio": "2026-11-04",
       "ultima_movimentacao": "2026-11-04",
