@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-11-30 18:05:26
+// Dados SAR JLE Telecom - Gerado em: 2026-11-30 19:05:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1198,
-    "generated_at": "2026-11-30 18:05:26",
+    "generated_at": "2026-11-30 19:05:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -84050,7 +84050,7 @@ window.SAR_DATA = [
     "site": "RSPNO08",
     "cidade": "PORTO ALEGRE",
     "condominio": "COMERCIAL SANTO ANDRE",
-    "endereco": "COMERCIAL SANTO ANDRE",
+    "endereco": "AV ASSIS BRASIL 7214",
     "caixa_mdu": "SRDAA.072.M050",
     "classe_l": "JEFERSOM",
     "classe_f": "TALISOM -MAURICIO",
