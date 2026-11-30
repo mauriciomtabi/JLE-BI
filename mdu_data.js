@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-11-30 15:00:02
+// Dados MDU Compactados - Gerado em: 2026-11-30 16:00:02
 window.MDU_METADATA = {
-    "generated_at": "2026-11-30 15:00:02",
+    "generated_at": "2026-11-30 16:00:02",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -42832,7 +42832,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Finalizado",
         "prog": 100.0,
-        "cod_imovel": "610486836",
+        "cod_imovel": "712291939",
         "area": "PETAA",
         "node": "PETAR",
         "caixa_m": "PETAA.154.M010",
@@ -74882,8 +74882,8 @@ window.MDU_DATA = [
         "data_medicao": "11",
         "valor_medicao": 902.26,
         "valor_repasse": 520.0,
-        "lat": -30.029929,
-        "lng": -51.1054565,
+        "lat": -30.0290069,
+        "lng": -51.1019534,
         "geocodificado": true
     },
     {
@@ -75042,8 +75042,8 @@ window.MDU_DATA = [
         "data_medicao": "20",
         "valor_medicao": 751.24,
         "valor_repasse": 520.0,
-        "lat": -30.01794,
-        "lng": -51.1408758,
+        "lat": -30.029929,
+        "lng": -51.1054565,
         "geocodificado": true
     },
     {
@@ -75266,9 +75266,9 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 915.53,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0144152,
+        "lng": -51.2053744,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503334",
@@ -75298,9 +75298,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.015142,
+        "lng": -51.2052156,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503331",
@@ -75330,9 +75330,9 @@ window.MDU_DATA = [
         "data_medicao": "16",
         "valor_medicao": 1211.36,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503332",
@@ -75362,9 +75362,9 @@ window.MDU_DATA = [
         "data_medicao": "16",
         "valor_medicao": 1098.38,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503330",
@@ -75394,9 +75394,9 @@ window.MDU_DATA = [
         "data_medicao": "16",
         "valor_medicao": 955.68,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503604",
@@ -75426,9 +75426,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 802.48,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0144152,
+        "lng": -51.2053744,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503324",
@@ -75458,9 +75458,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 536.04,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503321",
@@ -75490,9 +75490,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 718.96,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503322",
@@ -75522,9 +75522,9 @@ window.MDU_DATA = [
         "data_medicao": "16",
         "valor_medicao": 794.28,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0144152,
+        "lng": -51.2053744,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503319",
@@ -75554,9 +75554,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.015142,
+        "lng": -51.2052156,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503320",
@@ -75586,9 +75586,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 1800.86,
         "valor_repasse": 1040.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0137859,
+        "lng": -51.2055171,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503273",
@@ -75618,9 +75618,9 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 959.56,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0303277,
+        "lng": -51.1861019,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500206",
@@ -75650,9 +75650,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0303277,
+        "lng": -51.1861019,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500144",
@@ -86608,10 +86608,10 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "2º Vistoria",
         "prog": 13.0,
-        "cod_imovel": "#N/A",
-        "area": "",
-        "node": "",
-        "caixa_m": "",
+        "cod_imovel": "610505135",
+        "area": "JITAB",
+        "node": "JITAJ",
+        "caixa_m": "JITAB.152.M020",
         "hps": null,
         "data_adicio": "26/03/2026",
         "equipe": "Vinicius De Brito",
@@ -111657,33 +111657,33 @@ window.MDU_DATA = [
     {
         "os": "RS.CLR.PRD.2500182",
         "endereco": "R FREDERICO GUILHERME LUDWIG 451",
-        "cidade": "PORTO ALEGRE",
+        "cidade": "CANOAS",
         "cluster": "PAE",
-        "aging": "3.110",
+        "aging": "0",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "Fusão",
-        "prog": 50.0,
+        "status": "Relatório",
+        "prog": 75.0,
         "cod_imovel": "363736725",
         "area": "CNTAB",
         "node": "CNT04A",
-        "caixa_m": "",
+        "caixa_m": "CNTAB.011.M010",
         "hps": 16,
-        "data_adicio": "26/05/2018",
-        "equipe": "Kleiton de Paula",
+        "data_adicio": "30/11/2026",
+        "equipe": "PAULO KEIBER",
         "primeira_visita": "13/06/2025",
-        "segunda_visita": "03/09/2025",
+        "segunda_visita": "30/11/2026",
         "obs_vistoria": "ADEQUADO",
         "data_interna": "03/09",
-        "data_fusao": "",
-        "data_baixa": "",
-        "obs_baixa": "FALTA FOTO DE TESTES E DOCUMENTAÇÃO",
+        "data_fusao": "30/11",
+        "data_baixa": "30/11",
+        "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
+        "valor_repasse": 620.0,
+        "lat": -29.9181,
+        "lng": -51.1781,
         "geocodificado": false
     },
     {
@@ -195112,32 +195112,32 @@ window.MDU_DATA = [
     },
     {
         "os": "RS.CLR.PRD.2502949",
-        "endereco": "",
-        "cidade": "NÃO DEFINIDA",
-        "cluster": "",
-        "aging": "",
+        "endereco": "AV SOLEDADE 371",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "",
-        "prog": 0,
-        "cod_imovel": "",
-        "area": "",
-        "node": "",
-        "caixa_m": "",
-        "hps": null,
-        "data_adicio": "",
-        "equipe": "",
-        "primeira_visita": "",
+        "status": "Medição",
+        "prog": 88.0,
+        "cod_imovel": "610010572",
+        "area": "PETAA",
+        "node": "PETAZ",
+        "caixa_m": "PETAA.032.M010",
+        "hps": 12,
+        "data_adicio": "30/11/2026",
+        "equipe": "GUILHERME E RODRIGO",
+        "primeira_visita": "26/11/2026",
         "segunda_visita": "",
-        "obs_vistoria": "",
-        "data_interna": "",
-        "data_fusao": "",
-        "data_baixa": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "26/11/2026",
+        "data_fusao": "26/11/2026",
+        "data_baixa": "30/11/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "30/11/2026",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 0,
+        "valor_repasse": 520.0,
         "lat": -30.0346,
         "lng": -51.2177,
         "geocodificado": false
