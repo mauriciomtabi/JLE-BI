@@ -1,19 +1,19 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 30/11/2026 08:33:28
+// Gerado automaticamente em 30/11/2026 13:33:41
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "30/11/2026 08:33:28",
+    "generated_at": "30/11/2026 13:33:41",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 12
   },
   "totais_gerais": {
     "total_financiado": 8856970.3,
-    "total_pago": 1508872.3,
-    "saldo_devedor": 10387906.57,
+    "total_pago": 1562706.07,
+    "saldo_devedor": 10343718.93,
     "total_parcelas": 610,
-    "total_pagas": 75,
-    "total_pendentes": 535,
-    "pct_quitado": 12.3,
+    "total_pagas": 77,
+    "total_pendentes": 533,
+    "pct_quitado": 12.6,
     "compromisso_mensal": 236715.32,
     "proxima_parcela": {
       "contrato_id": "tecnodrill_perfuratriz_4",
@@ -48,28 +48,6 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "28/11/2026",
         "vencimento_iso": "2026-11-28",
         "prestacao": 2128.65
-      },
-      {
-        "contrato_id": "senff_2953975",
-        "contrato_nome": "1ª Perfuratriz Senff (PEAC)",
-        "categoria": "Máquinas",
-        "instituicao": "Banco Senff",
-        "numero": 14,
-        "tipo": "Mensal",
-        "vencimento": "30/11/2026",
-        "vencimento_iso": "2026-11-30",
-        "prestacao": 16098.47
-      },
-      {
-        "contrato_id": "senff_2948041",
-        "contrato_nome": "1ª Perfuratriz Senff (ECG)",
-        "categoria": "Máquinas",
-        "instituicao": "Banco Senff",
-        "numero": 14,
-        "tipo": "Mensal",
-        "vencimento": "30/11/2026",
-        "vencimento_iso": "2026-11-30",
-        "prestacao": 28089.17
       },
       {
         "contrato_id": "sicoob_maq2",
@@ -136,17 +114,39 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "20/12/2026",
         "vencimento_iso": "2026-12-20",
         "prestacao": 42021.01
+      },
+      {
+        "contrato_id": "tecnodrill_perfuratriz_4",
+        "contrato_nome": "4ª Perfuratriz XCMG XZ230E",
+        "categoria": "Máquinas",
+        "instituicao": "Bradesco Financiamentos",
+        "numero": 2,
+        "tipo": "Mensal",
+        "vencimento": "21/12/2026",
+        "vencimento_iso": "2026-12-21",
+        "prestacao": 29867.97
+      },
+      {
+        "contrato_id": "sicoob_mko",
+        "contrato_nome": "Caminhão Vermelho MKO",
+        "categoria": "Veículos",
+        "instituicao": "SICOOB",
+        "numero": 7,
+        "tipo": "Mensal",
+        "vencimento": "22/12/2026",
+        "vencimento_iso": "2026-12-22",
+        "prestacao": 10010.08
       }
     ],
     "por_categoria": {
       "Máquinas": {
         "financiado": 5077402.94,
-        "pago": 1001129.77,
-        "saldo_devedor": 6118544.56,
+        "pago": 1054963.54,
+        "saldo_devedor": 6074356.92,
         "contratos": 5,
         "total_parcelas": 300,
-        "qtd_pagas": 37,
-        "pct_quitado": 12.3
+        "qtd_pagas": 39,
+        "pct_quitado": 13.0
       },
       "Veículos": {
         "financiado": 957567.36,
@@ -170,8 +170,8 @@ window.FINANCIAMENTOS_DATA = {
     "por_instituicao": {
       "Banco Senff": {
         "financiado": 1625437.46,
-        "pago": 593105.38,
-        "saldo_devedor": 1213143.54,
+        "pago": 646939.15,
+        "saldo_devedor": 1168955.9,
         "contratos": 2
       },
       "SICOOB": {
@@ -215,8 +215,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1666289.58,
-        "total_pago": 1366843.96,
-        "total_pendente": 345123.09
+        "total_pago": 1420677.73,
+        "total_pendente": 300935.45
       },
       {
         "ano": 2027,
@@ -412,8 +412,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 11,
         "total_previsto": 238337.91,
-        "total_pago": 129998.25,
-        "total_pendente": 108310.6,
+        "total_pago": 183832.02,
+        "total_pendente": 64122.96,
         "maquinas": 148202.96,
         "veiculos": 21829.39,
         "imoveis": 68305.56
@@ -1155,12 +1155,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 10,
         "total_financiado": 7463863.67,
-        "total_pago": 1508872.3,
-        "saldo_devedor": 8235068.77,
+        "total_pago": 1562706.07,
+        "saldo_devedor": 8190881.13,
         "total_parcelas": 490,
-        "total_pagas": 75,
-        "total_pendentes": 415,
-        "pct_quitado": 15.3,
+        "total_pagas": 77,
+        "total_pendentes": 413,
+        "pct_quitado": 15.7,
         "compromisso_mensal": 200834.69
       },
       "TECNODRILL": {
@@ -1180,12 +1180,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 10,
       "total_financiado": 7463863.67,
-      "total_pago": 1508872.3,
-      "saldo_devedor": 8235068.77,
+      "total_pago": 1562706.07,
+      "saldo_devedor": 8190881.13,
       "total_parcelas": 490,
-      "total_pagas": 75,
-      "total_pendentes": 415,
-      "pct_quitado": 15.3,
+      "total_pagas": 77,
+      "total_pendentes": 413,
+      "pct_quitado": 15.7,
       "compromisso_mensal": 200834.69
     },
     "TECNODRILL": {
@@ -1218,11 +1218,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 1.0,
       "prestacao_mensal": 12064.56,
       "total_parcelas": 60,
-      "qtd_pagas": 13,
-      "qtd_pendentes": 47,
-      "total_pago": 212697.76,
-      "saldo_devedor": 433953.87,
-      "pct_quitado": 21.7,
+      "qtd_pagas": 14,
+      "qtd_pendentes": 46,
+      "total_pago": 232306.29,
+      "saldo_devedor": 417855.4,
+      "pct_quitado": 23.3,
       "parcelas": [
         {
           "numero": 1,
@@ -1442,11 +1442,11 @@ window.FINANCIAMENTOS_DATA = {
           "prestacao": 16098.47,
           "juros": 0.0,
           "amortizacao": 0.0,
-          "saldo_devedor": 16098.47,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0
+          "saldo_devedor": 0.0,
+          "status": "Pago",
+          "data_pagamento": "30/11/2026",
+          "valor_pago": 19608.53,
+          "diferenca": 3510.06
         },
         {
           "numero": 15,
@@ -2203,11 +2203,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 1.0,
       "prestacao_mensal": 22149.73,
       "total_parcelas": 60,
-      "qtd_pagas": 13,
-      "qtd_pendentes": 47,
-      "total_pago": 380407.62,
-      "saldo_devedor": 779189.67,
-      "pct_quitado": 21.7,
+      "qtd_pagas": 14,
+      "qtd_pendentes": 46,
+      "total_pago": 414632.86,
+      "saldo_devedor": 751100.5,
+      "pct_quitado": 23.3,
       "parcelas": [
         {
           "numero": 1,
@@ -2413,7 +2413,7 @@ window.FINANCIAMENTOS_DATA = {
           "amortizacao": 0.0,
           "saldo_devedor": 0.0,
           "status": "Pago",
-          "data_pagamento": "",
+          "data_pagamento": "30/10/2026",
           "valor_pago": 35445.18,
           "diferenca": 5775.21
         },
@@ -2427,11 +2427,11 @@ window.FINANCIAMENTOS_DATA = {
           "prestacao": 28089.17,
           "juros": 0.0,
           "amortizacao": 0.0,
-          "saldo_devedor": 28089.17,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0
+          "saldo_devedor": 0.0,
+          "status": "Pago",
+          "data_pagamento": "30/11/2026",
+          "valor_pago": 34225.24,
+          "diferenca": 6136.07
         },
         {
           "numero": 15,
