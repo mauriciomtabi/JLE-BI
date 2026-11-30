@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-11-30 13:15:08",
+  "generated_at": "2026-11-30 14:15:09",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -23495,7 +23495,7 @@
       "FORNECIMENTO DE MATERIAS 1/3",
       17,
       36,
-      1,
+      2,
       "10/04/2026",
       4,
       17,
@@ -23503,9 +23503,9 @@
       6400.0,
       7,
       0,
+      "5825061",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.1293",
@@ -59477,7 +59477,7 @@
       "ROMPIMENTO - RUP NODEB/RS ETD01/RS LJO14",
       1,
       63,
-      1,
+      2,
       "27/08/2026",
       4,
       1,
@@ -59485,9 +59485,9 @@
       1549.79,
       7,
       0,
+      "5825081",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3292",
@@ -62465,7 +62465,7 @@
       "ROMPIMENTO - VEZ/IP/00147 / TELMEX DO BRASIL S A",
       1,
       75,
-      1,
+      2,
       "11/09/2026",
       4,
       1,
@@ -62473,9 +62473,9 @@
       454.92,
       7,
       0,
+      "5825107",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3458",
@@ -66155,17 +66155,17 @@
       "ROMPIMENTO - NODE B RSSCR03 X RSCNDR1",
       1,
       29,
-      1,
+      0,
       "01/10/2026",
       4,
       1,
       1,
-      270635.9,
+      9661.18,
       7,
       0,
-      "-",
+      "5829708",
       "OBRA",
-      "AGUARD_APROVACAO"
+      "PEDIDO_GERADO"
     ],
     [
       "RS.3663",
@@ -66839,7 +66839,7 @@
       "ROMPIMENTO - NODE B RSVAZ01 X RSSCR03",
       1,
       75,
-      1,
+      2,
       "02/10/2026",
       4,
       1,
@@ -66847,9 +66847,9 @@
       1754.33,
       7,
       0,
+      "5825133",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3701",
@@ -67379,7 +67379,7 @@
       "EMERGEMCIAL - PELOTAS/RIO GRANDE 1/2",
       8,
       109,
-      1,
+      0,
       "",
       6,
       8,
@@ -67387,9 +67387,9 @@
       22500.06,
       7,
       0,
-      "-",
+      "5810091",
       "45000.12",
-      "AGUARD_APROVACAO"
+      "PEDIDO_GERADO"
     ],
     [
       "RS.3731",
@@ -67649,7 +67649,7 @@
       "ROMPIMENTO - NODE B RSSJC02 X RSESV01",
       1,
       95,
-      1,
+      2,
       "11/10/2026",
       4,
       1,
@@ -67657,9 +67657,9 @@
       509.9,
       7,
       0,
+      "5825547",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3746",
@@ -67721,7 +67721,7 @@
       "ROMPIMENTO - NODE B RSSCR24 X RSSCR03",
       1,
       36,
-      1,
+      2,
       "11/10/2026",
       4,
       1,
@@ -67729,9 +67729,9 @@
       328.9,
       7,
       0,
+      "5825575",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3750",
@@ -67739,7 +67739,7 @@
       "ROMPIMENTO - 5121061350 PORTABILIDADE / MILLER- COMERCIO DE ALIME",
       1,
       36,
-      1,
+      2,
       "10/10/2026",
       4,
       1,
@@ -67747,9 +67747,9 @@
       1458.32,
       7,
       0,
+      "5825602",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3751",
@@ -68027,7 +68027,7 @@
       "MELHORIA DE REDE - PAE BVLINE PLT QNLINE 16S 602",
       12,
       57,
-      1,
+      2,
       "13/10/2026",
       6,
       12,
@@ -68035,9 +68035,9 @@
       2355.64,
       7,
       0,
+      "5810107",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3767",
@@ -68711,7 +68711,7 @@
       "ROMPIMENTO - SCR DRLINESCR 0G1LINVC4S 001",
       1,
       36,
-      1,
+      2,
       "15/10/2026",
       4,
       1,
@@ -68719,9 +68719,9 @@
       3298.92,
       7,
       0,
+      "5825619",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3805",
@@ -68837,7 +68837,7 @@
       "ROMPIMENTO - SCR/IP/00708 / ITAU UNIBANCO S.A.",
       1,
       36,
-      1,
+      2,
       "15/10/2026",
       4,
       1,
@@ -68845,9 +68845,9 @@
       217.2,
       7,
       0,
+      "5825646",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3812",
@@ -68855,7 +68855,7 @@
       "ROMPIMENTO - NODE B RSESV02 X RSESV01",
       1,
       42,
-      1,
+      2,
       "14/10/2026",
       4,
       1,
@@ -68863,9 +68863,9 @@
       1700.99,
       7,
       0,
+      "5825666",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3813",
@@ -69413,7 +69413,7 @@
       "ROMPIMENTO - ETA TANLINLJO SSBLINB1S 001",
       1,
       59,
-      1,
+      2,
       "21/10/2026",
       4,
       1,
@@ -69421,9 +69421,9 @@
       1243.89,
       7,
       0,
+      "5825893",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3844",
@@ -69485,7 +69485,7 @@
       "ROMPIMENTO - SITE RSTHS01 ISOLADO",
       1,
       56,
-      1,
+      2,
       "21/10/2026",
       4,
       1,
@@ -69493,9 +69493,9 @@
       1360.32,
       7,
       0,
+      "5825919",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3848",
@@ -70133,7 +70133,7 @@
       "ROMPIMENTO - NODE B RSAOT05 X RSAOT04",
       1,
       83,
-      1,
+      2,
       "21/10/2026",
       4,
       1,
@@ -70141,9 +70141,9 @@
       1852.14,
       7,
       0,
+      "5826066",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3884",
@@ -70282,7 +70282,7 @@
       4,
       1,
       1,
-      657.8,
+      0.0,
       7,
       1,
       "-",
@@ -70817,7 +70817,7 @@
       "ROMPIMENTO - PAE/IP/17345 / LEROY MERLIN COMPANHIA BR",
       1,
       1,
-      1,
+      2,
       "22/10/2026",
       1,
       1,
@@ -70825,9 +70825,9 @@
       657.8,
       7,
       0,
+      "5796850",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3922",
@@ -70889,7 +70889,7 @@
       "ROMPIMENTO - TK ELEVADORES BRASIL LTDA",
       1,
       1,
-      1,
+      2,
       "26/10/2026",
       1,
       1,
@@ -70897,9 +70897,9 @@
       1319.94,
       7,
       0,
+      "5796866",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3926",
@@ -70943,7 +70943,7 @@
       "ROMPIMENTO - NODE B RSMIL01 X RSBUAR1",
       1,
       114,
-      1,
+      2,
       "26/10/2026",
       1,
       1,
@@ -70951,9 +70951,9 @@
       2666.12,
       7,
       0,
+      "5796878",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3929",
@@ -71051,7 +71051,7 @@
       "ROMPIMENTO - NODE B RSMIL01 X RSBUAR1",
       1,
       92,
-      1,
+      2,
       "27/10/2026",
       1,
       1,
@@ -71059,9 +71059,9 @@
       1677.98,
       7,
       0,
+      "5807378",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3935",
@@ -71123,7 +71123,7 @@
       "ROMPIMENTO - SPS/IP/00400 / ATACADAO S.A.",
       1,
       21,
-      1,
+      2,
       "27/10/2026",
       1,
       1,
@@ -71131,9 +71131,9 @@
       1097.69,
       7,
       0,
+      "5807466",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3939",
@@ -71195,7 +71195,7 @@
       "ROMPIMENTO - \"MARCONI GUB - MGO\nLOCALIDADE: RS\"",
       1,
       10,
-      1,
+      2,
       "27/10/2026",
       1,
       1,
@@ -71203,9 +71203,9 @@
       1717.28,
       7,
       0,
+      "5807488",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3943",
@@ -71231,7 +71231,7 @@
       "ROMPIMENTO - PAE FARME PAE MF ME 1G 00",
       1,
       1,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71239,9 +71239,9 @@
       5502.89,
       7,
       0,
+      "5807528",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3945",
@@ -71285,7 +71285,7 @@
       "ROMPIMENTO - PAE/IP/20786 / CDR COMERCIAL DE ACOS LTD",
       1,
       1,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71293,9 +71293,9 @@
       800.64,
       7,
       0,
+      "5807582",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3948",
@@ -71303,7 +71303,7 @@
       "ROMPIMENTO - 5134891100 PORTABILIDADE / METALURGICA",
       1,
       5,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71311,9 +71311,9 @@
       328.9,
       7,
       0,
+      "5807610",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3949",
@@ -71339,7 +71339,7 @@
       "ROMPIMENTO - SITE RSPLE67 /RSPLE70 ISOLADO",
       1,
       1,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71347,9 +71347,9 @@
       509.9,
       7,
       0,
+      "5807646",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3951",
@@ -71375,7 +71375,7 @@
       "ROMPIMENTO - SITE RSPSU79 ISOLADO",
       1,
       1,
-      1,
+      2,
       "29/10/2026",
       1,
       1,
@@ -71383,9 +71383,9 @@
       1194.9,
       7,
       0,
+      "5807678",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3953",
@@ -71393,7 +71393,7 @@
       "ROMPIMENTO - NODE B RSPNO78 X RSPCE06",
       1,
       1,
-      1,
+      2,
       "29/10/2026",
       1,
       1,
@@ -71401,9 +71401,9 @@
       2600.31,
       7,
       0,
+      "5809474",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3954",
@@ -71411,7 +71411,7 @@
       "ROMPIMENTO - RUP CABO OPTICO PAECL-PAENR",
       1,
       1,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71419,9 +71419,9 @@
       3939.82,
       7,
       0,
+      "5809478",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3955",
@@ -71447,7 +71447,7 @@
       "ROMPIMENTO - NODE B RSPCES4 X RSPCE21",
       5,
       1,
-      1,
+      2,
       "29/10/2026",
       1,
       5,
@@ -71455,9 +71455,9 @@
       293.94,
       7,
       0,
+      "5809521",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3957",
@@ -71519,7 +71519,7 @@
       "ROMPIMENTO - PAE ARYLINPAE VOLINEVC4S 001",
       1,
       1,
-      1,
+      2,
       "29/10/2026",
       1,
       1,
@@ -71527,9 +71527,9 @@
       1108.91,
       7,
       0,
+      "5809544",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3961",
@@ -71609,7 +71609,7 @@
       "ROMPIMENTO - SITE RSEIO18 ISOLADO",
       1,
       40,
-      1,
+      2,
       "29/10/2026",
       1,
       1,
@@ -71617,9 +71617,9 @@
       365.1,
       7,
       0,
+      "5809548",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3966",
@@ -71627,7 +71627,7 @@
       "ROMPIMENTO - AVA V2MANEGTI MCOANEB0480N001",
       1,
       5,
-      1,
+      2,
       "29/10/2026",
       1,
       1,
@@ -71635,9 +71635,9 @@
       657.8,
       7,
       0,
+      "5809553",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3967",
@@ -71645,7 +71645,7 @@
       "ROMPIMENTO - PAE PAE CL B16S 001 - 34859-07",
       1,
       1,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -71653,9 +71653,9 @@
       415.09,
       7,
       0,
+      "5809557",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3968",
@@ -71681,7 +71681,7 @@
       "ROMPIMENTO - NODE B RSSJC02 X RSESV01",
       1,
       95,
-      1,
+      2,
       "01/11/2026",
       4,
       1,
@@ -71689,9 +71689,9 @@
       1161.87,
       7,
       0,
+      "5826084",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3970",
@@ -71717,7 +71717,7 @@
       "ROMPIMENTO - RUP CABO OPTICO LJODE-VAIR2",
       1,
       79,
-      1,
+      2,
       "28/10/2026",
       4,
       1,
@@ -71725,9 +71725,9 @@
       7244.18,
       7,
       0,
+      "5826100",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3972",
@@ -71861,7 +71861,7 @@
       "ROMPIMENTO - NODE B RSVAO44 X RSPLE21",
       1,
       34,
-      1,
+      2,
       "01/11/2026",
       1,
       1,
@@ -71869,9 +71869,9 @@
       328.9,
       7,
       0,
+      "5809567",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3980",
@@ -71879,7 +71879,7 @@
       "ROMPIMENTO - PAE BV IT PAE 45H 100G 001",
       1,
       1,
-      1,
+      2,
       "31/10/2026",
       1,
       1,
@@ -71887,9 +71887,9 @@
       5272.73,
       7,
       0,
+      "5816518",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3981",
@@ -72005,7 +72005,7 @@
       "ROMPIMENTO - \"SITE RSPLE70 ISOLADO\n\"",
       1,
       1,
-      1,
+      2,
       "03/11/2026",
       1,
       1,
@@ -72013,9 +72013,9 @@
       1100.09,
       7,
       0,
+      "5809575",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3988",
@@ -72023,7 +72023,7 @@
       "ROMPIMENTO - ISOLADO RSTHS01",
       1,
       56,
-      1,
+      2,
       "28/10/2026",
       4,
       1,
@@ -72031,9 +72031,9 @@
       1630.46,
       7,
       0,
+      "5826112",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3989",
@@ -72041,7 +72041,7 @@
       "ROMPIMENTO - ISOLADO RSCHN09",
       1,
       3,
-      1,
+      2,
       "28/10/2026",
       1,
       1,
@@ -72049,9 +72049,9 @@
       1824.2,
       7,
       0,
+      "5809579",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3990",
@@ -72059,7 +72059,7 @@
       "ROMPIMENTO - AVA/IP/00630 / ARTHUR LUNDGREN TECIDOS S",
       1,
       27,
-      1,
+      2,
       "01/11/2026",
       1,
       1,
@@ -72067,9 +72067,9 @@
       2286.52,
       7,
       0,
+      "5809594",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3991",
@@ -72077,7 +72077,7 @@
       "ROMPIMENTO - C220-PAEBV-001 - 3/3",
       1,
       1,
-      1,
+      2,
       "03/11/2026",
       1,
       1,
@@ -72085,9 +72085,9 @@
       2129.89,
       7,
       0,
+      "5809615",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3992",
@@ -72149,7 +72149,7 @@
       "ROMPIMENTO - C220-PAEMAD-001 - 4/2",
       1,
       1,
-      1,
+      2,
       "03/11/2026",
       1,
       1,
@@ -72157,9 +72157,9 @@
       3415.89,
       7,
       0,
+      "5810245",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3996",
@@ -72167,7 +72167,7 @@
       "ROMPIMENTO - NODE B RSPSU04 X RSPSU03",
       1,
       1,
-      1,
+      2,
       "03/11/2026",
       1,
       1,
@@ -72175,9 +72175,9 @@
       657.8,
       7,
       0,
+      "5809625",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3997",
@@ -72311,7 +72311,7 @@
       "ROMPIMENTO - PAE/IP/21469 / BISTEK - SUPERMERCADOS LT",
       1,
       1,
-      1,
+      2,
       "04/11/2026",
       1,
       1,
@@ -72319,9 +72319,9 @@
       993.1,
       7,
       0,
+      "5809638",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4005",
@@ -72329,7 +72329,7 @@
       "ROMPIMENTO - C220-PAEMAD-001 - 1/3",
       1,
       1,
-      1,
+      2,
       "03/11/2026",
       1,
       1,
@@ -72337,9 +72337,9 @@
       1600.79,
       7,
       0,
+      "5809646",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4006",
@@ -72365,7 +72365,7 @@
       "ROMPIMENTO - NODE B RSVAO33 X RSVAO31",
       1,
       34,
-      1,
+      2,
       "04/11/2026",
       1,
       1,
@@ -72373,9 +72373,9 @@
       1896.81,
       7,
       0,
+      "5809657",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4008",
@@ -72401,7 +72401,7 @@
       "ROMPIMENTO - PAE/IP/22441 / BRINKS SEGURANCA E TRANSP",
       1,
       1,
-      1,
+      2,
       "04/11/2026",
       1,
       1,
@@ -72409,9 +72409,9 @@
       621.6,
       7,
       0,
+      "5809661",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4010",
@@ -72437,7 +72437,7 @@
       "ROMPIMENTO - BOMBAS VANBRO LTDA/SPS",
       1,
       21,
-      1,
+      2,
       "04/11/2026",
       1,
       1,
@@ -72445,9 +72445,9 @@
       1512.32,
       7,
       0,
+      "5809680",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4012",
@@ -72455,7 +72455,7 @@
       "ATENUAÇÃO - 20048S-CANC05-001 - 2.1",
       2,
       16,
-      1,
+      2,
       "04/11/2026",
       1,
       2,
@@ -72463,9 +72463,9 @@
       365.1,
       7,
       0,
+      "5809944",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4013",
@@ -72509,7 +72509,7 @@
       "ROMPIMENTO - SCR EA SCR JA0 B4S 601",
       1,
       36,
-      1,
+      2,
       "03/11/2026",
       4,
       1,
@@ -72517,9 +72517,9 @@
       1673.66,
       7,
       0,
+      "5826132",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4016",
@@ -72563,7 +72563,7 @@
       "ROMPIMENTO - SCR EA SCR JA0 B4S 601",
       1,
       36,
-      1,
+      2,
       "03/11/2026",
       4,
       1,
@@ -72571,9 +72571,9 @@
       2102.18,
       7,
       0,
+      "5826152",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4019",
@@ -72689,7 +72689,7 @@
       "ROMPIMENTO - PAE/IP/15037 / FABESUL COMERCIO DE SUPRI",
       1,
       1,
-      1,
+      2,
       "05/11/2026",
       1,
       1,
@@ -72697,9 +72697,9 @@
       954.55,
       7,
       0,
+      "5809960",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4026",
@@ -72707,7 +72707,7 @@
       "ATENUAÇÃO - NODE B RSPSUB9 X RSPSU02",
       2,
       1,
-      1,
+      2,
       "05/11/2026",
       1,
       2,
@@ -72715,9 +72715,9 @@
       328.9,
       7,
       0,
+      "5809977",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4027",
@@ -72725,7 +72725,7 @@
       "ATENUAÇÕES - NODE B RSPSU02 X RSPLE7",
       2,
       1,
-      1,
+      2,
       "04/11/2026",
       1,
       2,
@@ -72733,9 +72733,9 @@
       293.94,
       7,
       0,
+      "5809989",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4028",
@@ -72743,7 +72743,7 @@
       "ROMPIMENTO - EIO/IP/00464 / GSC GRUPO SAO CARLOS MANU",
       1,
       40,
-      1,
+      2,
       "30/10/2026",
       1,
       1,
@@ -72751,9 +72751,9 @@
       328.9,
       7,
       0,
+      "5809997",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4029",
@@ -72797,7 +72797,7 @@
       "ROMPIMENTO - PAE 0USLINPAE 14BLINB1S 001",
       1,
       1,
-      1,
+      2,
       "05/11/2026",
       1,
       1,
@@ -72805,9 +72805,9 @@
       5856.32,
       7,
       0,
+      "5810071",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4032",
@@ -72851,7 +72851,7 @@
       "ROMPIMENTO - PAE/IP/20990 / ASSOCIACAO MEDICA DO RIO",
       1,
       1,
-      1,
+      2,
       "04/11/2026",
       1,
       1,
@@ -72859,9 +72859,9 @@
       328.9,
       7,
       0,
+      "5810083",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4035",
@@ -73985,7 +73985,7 @@
       "EMERGEMCIAL - PELOTAS/RIO GRANDE 2/2",
       8,
       109,
-      1,
+      2,
       "22/09/2026",
       6,
       8,
@@ -73993,9 +73993,9 @@
       22500.06,
       11,
       0,
+      "5829725",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4098",
@@ -93534,7 +93534,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5418200.20
+        total_medido: 5156567.68
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
