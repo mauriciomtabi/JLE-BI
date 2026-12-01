@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-12-01 17:00:03
+// Dados MDU Compactados - Gerado em: 2026-12-01 18:00:03
 window.MDU_METADATA = {
-    "generated_at": "2026-12-01 17:00:03",
+    "generated_at": "2026-12-01 18:00:03",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -20300,14 +20300,14 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "387",
-        "relatorio_por": "DUDA (falta croqui)",
-        "pendencia": "SIM",
-        "status": "Pendência",
-        "prog": 0.0,
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 75.0,
         "cod_imovel": "611031561",
         "area": "MNDAB",
         "node": "CBXAA",
-        "caixa_m": "",
+        "caixa_m": "MNDAB.015.M020",
         "hps": 12,
         "data_adicio": "09/11/2025",
         "equipe": "Kleiton de Paula",
@@ -30988,10 +30988,10 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "351",
-        "relatorio_por": "PASSADO PARA KEIBER",
-        "pendencia": "SIM",
-        "status": "Pendência",
-        "prog": 0.0,
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 75.0,
         "cod_imovel": "610438100",
         "area": "FLOAA",
         "node": "FLOAEA FASE 2",
@@ -66082,8 +66082,8 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 846.71,
         "valor_repasse": 680.0,
-        "lat": -30.0360772,
-        "lng": -51.2276925,
+        "lat": -30.0361577,
+        "lng": -51.2299786,
         "geocodificado": true
     },
     {
@@ -66146,8 +66146,8 @@ window.MDU_DATA = [
         "data_medicao": "28",
         "valor_medicao": 1267.2,
         "valor_repasse": 680.0,
-        "lat": -30.035826,
-        "lng": -51.2327722,
+        "lat": -30.0360772,
+        "lng": -51.2276925,
         "geocodificado": true
     },
     {
@@ -66594,9 +66594,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 826.56,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504282",
@@ -66626,9 +66626,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 735.1,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504283",
@@ -66658,9 +66658,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 864.22,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500735",
@@ -66690,9 +66690,9 @@ window.MDU_DATA = [
         "data_medicao": "49",
         "valor_medicao": 930.61,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500301",
@@ -66722,9 +66722,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 648.03,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501000",
@@ -66754,9 +66754,9 @@ window.MDU_DATA = [
         "data_medicao": "27",
         "valor_medicao": 879.58,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502135",
@@ -66786,9 +66786,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503615",
@@ -66818,9 +66818,9 @@ window.MDU_DATA = [
         "data_medicao": "32",
         "valor_medicao": 873.66,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502303",
@@ -66850,9 +66850,9 @@ window.MDU_DATA = [
         "data_medicao": "10",
         "valor_medicao": 1015.24,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502484",
@@ -66882,9 +66882,9 @@ window.MDU_DATA = [
         "data_medicao": "11",
         "valor_medicao": 1303.25,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502486",
@@ -66914,9 +66914,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 816.06,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502485",
@@ -66946,9 +66946,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 813.24,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502490",
@@ -66978,9 +66978,9 @@ window.MDU_DATA = [
         "data_medicao": "38",
         "valor_medicao": 843.75,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501958",
@@ -67010,9 +67010,9 @@ window.MDU_DATA = [
         "data_medicao": "49",
         "valor_medicao": 1515.19,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500302",
@@ -67020,7 +67020,7 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "552",
-        "relatorio_por": "",
+        "relatorio_por": "PONTAS DE CABO",
         "pendencia": "SIM",
         "status": "Pendência",
         "prog": 0.0,
@@ -67033,7 +67033,7 @@ window.MDU_DATA = [
         "equipe": "Mário Souza",
         "primeira_visita": "13/05/2025",
         "segunda_visita": "10/11/2026",
-        "obs_vistoria": "EXECUTADO; 1 DIO E 4 NAP",
+        "obs_vistoria": "",
         "data_interna": "13/05",
         "data_fusao": "10/11",
         "data_baixa": "17/11",
@@ -67042,27 +67042,27 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 1040.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500154",
-        "endereco": "R DEMETRIO RIBEIRO 900",
-        "cidade": "PORTO ALEGRE",
-        "cluster": "PAE",
-        "aging": "626",
+        "endereco": "",
+        "cidade": "NÃO DEFINIDA",
+        "cluster": "",
+        "aging": "",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "Cancelado",
-        "prog": 100.0,
-        "cod_imovel": "610215854",
-        "area": "CNTAB",
-        "node": "CNTAE",
+        "status": "",
+        "prog": 0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "",
         "caixa_m": "",
         "hps": null,
-        "data_adicio": "15/03/2025",
-        "equipe": "?",
+        "data_adicio": "",
+        "equipe": "",
         "primeira_visita": "",
         "segunda_visita": "",
         "obs_vistoria": "",
@@ -67106,9 +67106,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0362649,
+        "lng": -51.2300605,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500304",
@@ -67138,9 +67138,9 @@ window.MDU_DATA = [
         "data_medicao": "2025",
         "valor_medicao": 1009.3,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500305",
@@ -67170,9 +67170,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 1396.37,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0363343,
+        "lng": -51.229821,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500306",
@@ -67202,9 +67202,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 1419.84,
         "valor_repasse": 940.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0363825,
+        "lng": -51.2297156,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500307",
@@ -67234,9 +67234,9 @@ window.MDU_DATA = [
         "data_medicao": "09/06",
         "valor_medicao": 2221.4,
         "valor_repasse": 940.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500155",
@@ -67266,9 +67266,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500308",
@@ -67298,9 +67298,9 @@ window.MDU_DATA = [
         "data_medicao": "09/06",
         "valor_medicao": 2071.47,
         "valor_repasse": 940.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500309",
@@ -67330,9 +67330,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 1224.94,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500310",
@@ -67362,9 +67362,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 653.41,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500311",
@@ -67394,9 +67394,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 1214.59,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500312",
@@ -67426,9 +67426,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 1433.86,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0361577,
+        "lng": -51.2299786,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500313",
@@ -67458,9 +67458,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 2160.52,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360772,
+        "lng": -51.2276925,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500458",
@@ -67490,9 +67490,9 @@ window.MDU_DATA = [
         "data_medicao": "09/07",
         "valor_medicao": 1862.81,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.035826,
+        "lng": -51.2327722,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503943",
@@ -67522,9 +67522,9 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 1402.91,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.1299678,
+        "lng": -51.2165483,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503971",
@@ -162958,21 +162958,181 @@ window.MDU_DATA = [
         "aging": "20",
         "relatorio_por": "Bruno Barboza",
         "pendencia": "Não",
-        "status": "Baixa",
-        "prog": 0.0,
-        "cod_imovel": "610497511",
-        "area": "TRZAB",
-        "node": "CMQAA",
-        "caixa_m": "TRZAB.012.M020",
-        "hps": 12,
-        "data_adicio": "11/11/2026",
-        "equipe": "Bruno Barboza",
-        "primeira_visita": "11/11/2026",
-        "segunda_visita": "11/11/2026",
-        "obs_vistoria": "",
-        "data_interna": "",
-        "data_fusao": "",
-        "data_baixa": "",
+        "status": "Finalizado",
+        "prog": 100.0,
+        "cod_imovel": "610621908",
+        "area": "PETAA",
+        "node": "PETAX",
+        "caixa_m": "",
+        "hps": 9,
+        "data_adicio": "10/11/2017",
+        "equipe": "Mário Souza",
+        "primeira_visita": "18/09/2025",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "18/09",
+        "data_fusao": "18/09/2025",
+        "data_baixa": "01/10",
+        "obs_baixa": "ADEQUADO",
+        "data_relatorio": "28/01/2026",
+        "data_medicao": "5",
+        "valor_medicao": 974.71,
+        "valor_repasse": 520.0,
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "geocodificado": false
+    },
+    {
+        "os": "RS.CLR.PRD.2505805",
+        "endereco": "RUA SURUPÁ 253",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "31",
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Finalizado",
+        "prog": 100.0,
+        "cod_imovel": "700730289",
+        "area": "BVSAB",
+        "node": "BVSAB",
+        "caixa_m": "BVSAB. 151.M030",
+        "hps": 6,
+        "data_adicio": "04/11/2026",
+        "equipe": "ABRAÃO RODRIGUES",
+        "primeira_visita": "31/10/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "31/10/2026",
+        "data_fusao": "31/10/2026",
+        "data_baixa": "04/11/2026",
+        "obs_baixa": "",
+        "data_relatorio": "04/11/2026",
+        "data_medicao": "40",
+        "valor_medicao": 926.17,
+        "valor_repasse": 0,
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "geocodificado": false
+    },
+    {
+        "os": "RS.CLR.PRD.2505806",
+        "endereco": "RUA SURUPÁ 45",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "32",
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Finalizado",
+        "prog": 100.0,
+        "cod_imovel": "611095935",
+        "area": "BVSAB",
+        "node": "BVSAB",
+        "caixa_m": "BVSAB. 151.M040",
+        "hps": 9,
+        "data_adicio": "05/11/2026",
+        "equipe": "ABRAÃO RODRIGUES",
+        "primeira_visita": "30/10/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "30/10/2026",
+        "data_fusao": "30/10/2026",
+        "data_baixa": "05/11/2026",
+        "obs_baixa": "",
+        "data_relatorio": "05/11/2026",
+        "data_medicao": "40",
+        "valor_medicao": 844.41,
+        "valor_repasse": 0,
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "geocodificado": false
+    },
+    {
+        "os": "RS.CLR.PRD.2505964",
+        "endereco": "RUA TIMBAUVA 356",
+        "cidade": "NOVO HAMBURGO",
+        "cluster": "NHO",
+        "aging": "4",
+        "relatorio_por": "JENIFFER",
+        "pendencia": "Não",
+        "status": "Medição",
+        "prog": 88.0,
+        "cod_imovel": "700100081",
+        "area": "SAFAA",
+        "node": "IDLAD",
+        "caixa_m": "SAFAA.012.M020",
+        "hps": 8,
+        "data_adicio": "27/11/2026",
+        "equipe": "LUIZ FERNANDO",
+        "primeira_visita": "09/10/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "09/10/2026",
+        "data_fusao": "26/11/2026",
+        "data_baixa": "27/11/2026",
+        "obs_baixa": "",
+        "data_relatorio": "30/11/2026",
+        "data_medicao": "",
+        "valor_medicao": 0,
+        "valor_repasse": 0,
+        "lat": -29.6842,
+        "lng": -51.1306,
+        "geocodificado": false
+    },
+    {
+        "os": "RS.CLR.PRD.2505792",
+        "endereco": "RUA TRAVESSA DE AZEVEDO 203",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "40",
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Finalizado",
+        "prog": 100.0,
+        "cod_imovel": "610591718",
+        "area": "FLOAA",
+        "node": "FLOAQ",
+        "caixa_m": "FLOAA.012.M030",
+        "hps": 6,
+        "data_adicio": "04/11/2026",
+        "equipe": "ABRAAO RODRIGUES",
+        "primeira_visita": "22/10/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "22/10/2026",
+        "data_fusao": "22/10/2026",
+        "data_baixa": "04/11/2026",
+        "obs_baixa": "",
+        "data_relatorio": "04/11/2026",
+        "data_medicao": "40",
+        "valor_medicao": 990.41,
+        "valor_repasse": 0,
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "geocodificado": false
+    },
+    {
+        "os": "RS.CLR.PRD.2505918",
+        "endereco": "RUA TV ACYLINO DE CARVALHO 67",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "1",
+        "relatorio_por": "",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 75.0,
+        "cod_imovel": "713348226",
+        "area": "CNTAB",
+        "node": "CNTAB",
+        "caixa_m": "CNTAB.521.M510",
+        "hps": 49,
+        "data_adicio": "30/11/2026",
+        "equipe": "PAULO RIBAZCKI",
+        "primeira_visita": "19/11/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "ADEQUADO",
+        "data_interna": "19/11/2026",
+        "data_fusao": "19/11/2026",
+        "data_baixa": "01/12/2026",
         "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
