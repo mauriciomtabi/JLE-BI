@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-01 11:05:28
+// Dados SAR JLE Telecom - Gerado em: 2026-12-01 12:05:57
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1199,
-    "generated_at": "2026-12-01 11:05:28",
+    "generated_at": "2026-12-01 12:05:57",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -796,10 +796,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 837452.35,
-        "total_previa_medicao": 1411556.58,
+        "total_terceiros": 837621.35,
+        "total_previa_medicao": 1411889.41,
         "total_classe_l": 348656.85,
-        "total_classe_f": 488795.5
+        "total_classe_f": 488964.5
     },
     "medicao": {
         "total_geral": 1655850.41,
@@ -84233,13 +84233,13 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "total_terceiros": 169.0,
+    "previa_medicao": 332.83,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 169.0,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 2 un, 3.13 FUS/EME: 1 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -84248,8 +84248,8 @@ window.SAR_DATA = [
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
+      "q_315": 2.0,
+      "q_313": 1.0,
       "q_314": 0.0,
       "q_312": 0.0
     }
