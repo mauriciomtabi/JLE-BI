@@ -71885,5 +71885,39 @@ const VEICULOS_DATA = [
     "km": 204454,
     "kml": 8.44,
     "transactionId": "1115565674"
+  },
+  {
+    "date": "2026-12-01 09:49:43",
+    "plate": "QNZ1F23",
+    "driver": "WESLEY DA ROSA",
+    "value": 290.43,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 47.69,
+    "vlLiter": 6.09,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 134354,
+    "kml": 11.18,
+    "transactionId": "1115609081"
+  },
+  {
+    "date": "2026-12-01 13:14:58",
+    "plate": "BCT4E50",
+    "driver": "RICARDO DA SILVA GUEDES",
+    "value": 267.12,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 44.08,
+    "vlLiter": 6.06,
+    "model": "STRADA/HD",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 306978,
+    "kml": 10.05,
+    "transactionId": "1115678287"
   }
 ];
