@@ -7481,14 +7481,15 @@
                 'background: none; padding: 0; overflow: hidden;'
             ];
             
-            const totalSaldo = bankData.reduce((sum, item) => sum + item.saldoFinal, 0);
+            const totalSaldo = bankData.reduce((sum, item) => sum + Math.max(0, item.saldoFinal), 0);
             
             bankData.forEach((item, idx) => {
                 if (item.isFiltered) {
                     return;
                 }
                 
-                const pct = totalSaldo > 0 ? (item.saldoFinal / totalSaldo) * 100 : 0;
+                const pct = totalSaldo > 0 ? Math.max(0, (item.saldoFinal / totalSaldo) * 100) : 0;
+                const saldoClass = item.saldoFinal < 0 ? ' trend-down' : '';
                 
                 const bankItem = document.createElement('div');
                 const bancosMapeados = ['Bradesco', 'Sicoob Confiança', 'Sicoob MaxiCrédito', 'Cartão de Crédito'];
@@ -7504,7 +7505,7 @@
                             </div>
                             <span class="bank-name">${displayLabels[idx]}</span>
                         </div>
-                        <span class="bank-value">${formatCurrency(item.saldoFinal)}</span>
+                        <span class="bank-value${saldoClass}">${formatCurrency(item.saldoFinal)}</span>
                     </div>
                     <div class="bank-progress-wrapper">
                         <div class="bank-progress-bar">
@@ -7941,7 +7942,7 @@
                     });
                 }
                 
-                const saldoFinal = isFiltered ? 0 : Math.max(0, saldoInicial + entradas - saidas + transfRec - transfEnv);
+                const saldoFinal = isFiltered ? 0 : (saldoInicial + entradas - saidas + transfRec - transfEnv);
                 
                 bankData.push({
                     banco: b,

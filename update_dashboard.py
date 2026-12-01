@@ -137,7 +137,7 @@ def run():
         banco = "Outros"
         if "BRADESCO" in name.upper():
             banco = "Bradesco"
-        elif "CONFIAN" in name.upper():
+        elif "CONFIAN" in name.upper() or "FRONTEIRA" in name.upper():
             banco = "Sicoob Confiança"
         elif "MAXCREDITO" in name.upper() or "MAXICREDITO" in name.upper():
             banco = "Sicoob MaxiCrédito"

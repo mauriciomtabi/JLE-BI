@@ -1,4 +1,4 @@
-$userPath = [System.Environment]::GetEnvironmentVariable("PATH", "User")
+﻿$userPath = [System.Environment]::GetEnvironmentVariable("PATH", "User")
 $sysPath = [System.Environment]::GetEnvironmentVariable("PATH", "Machine")
 $env:Path = "$userPath;$sysPath;$env:Path"
 # Script ETL para consolidar as planilhas de Fluxo de Caixa da JLE Telecom
@@ -152,7 +152,7 @@ try {
         $banco = "Outros"
         if ($name -like "*BRADESCO*") {
             $banco = "Bradesco"
-        } elseif ($name -like "*CONFIAN*") {
+        } elseif ($name -like "*CONFIAN*" -or $name -like "*FRONTEIRA*") {
             $banco = "Sicoob Confian" + $c_cedilla + "a"
         } elseif ($name -like "*MAXCREDITO*" -or $name -like "*MAXICREDITO*") {
             $banco = "Sicoob MaxiCr" + $e_acute + "dito"
