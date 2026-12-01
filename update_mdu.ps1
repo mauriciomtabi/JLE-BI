@@ -1,39 +1,26 @@
-$userPath = [System.Environment]::GetEnvironmentVariable("PATH", "User")
+﻿$userPath = [System.Environment]::GetEnvironmentVariable("PATH", "User")
 $sysPath = [System.Environment]::GetEnvironmentVariable("PATH", "Machine")
 $env:Path = "$userPath;$sysPath;$env:Path"
-# Script ETL para processar dados de MDU
-# Baixa os dados atualizados do Google Sheets como CSV e executa o processador em Python.
-# Em seguida, atualiza o Service Worker e publica as atualizações no repositório GitHub para refletir na produção.
+# Script ETL para processar dados de MDU RS a partir do App JLE (Supabase: imoveis_mdu_rs)
+# Executa o processador em Python (com cache de contingencia local) e publica as atualizacoes no GitHub/Vercel.
 
 $PSScriptRoot = Split-Path -Parent -Path $MyInvocation.MyCommand.Definition
-$csvPath = "$PSScriptRoot\mdu_data.csv"
 $jsPath = "$PSScriptRoot\mdu_data.js"
+$geoCachePath = "$PSScriptRoot\mdu_geo_cache.json"
 $swPath = "$PSScriptRoot\sw.js"
 $gitPath = if (Test-Path "C:\Program Files\Git\cmd\git.exe") { "C:\Program Files\Git\cmd\git.exe" } elseif (Test-Path "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe") { "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe" } else { (Get-Command git -ErrorAction SilentlyContinue).Source }
 
-# 1. Download do Google Sheets
-$url = "https://docs.google.com/spreadsheets/d/1eEJLaV7D0rthjC5H1MppXyk7dyroqn2h/export?format=csv&gid=260790893"
 Write-Output "=========================================================="
-Write-Output "Iniciando download da planilha de MDU do Google Sheets..."
+Write-Output "Iniciando extracao MDU RS via App JLE (Supabase)..."
 Write-Output "=========================================================="
 
-try {
-    # Tenta baixar o arquivo CSV
-    Invoke-WebRequest -Uri $url -OutFile $csvPath -UserAgent "Mozilla/5.0"
-    Write-Output "Download concluido! Arquivo salvo em: $csvPath"
-} catch {
-    Write-Error "Falha ao baixar a planilha de MDU do Google Sheets: $_"
-    Exit 1
-}
-
-# 2. Executar script de geocodificação e compilação em Python (usando o Python do Cloud SDK para contornar bloqueio de WDAC)
+# 1. Executar script de extracao, geocodificacao e compilacao em Python
 Write-Output "Executando script de processamento em Python..."
 $pythonExe = "C:\Program Files (x86)\Google\Cloud SDK\google-cloud-sdk\platform\bundledpython\python.exe"
 
 if (Test-Path $pythonExe) {
     & $pythonExe "$PSScriptRoot\update_mdu.py"
 } else {
-    # Fallback caso não esteja instalado no caminho padrão
     python "$PSScriptRoot\update_mdu.py"
 }
 
@@ -63,8 +50,8 @@ if (Test-Path $gitPath) {
         }
 
         Write-Output "Enviando commits ao GitHub..."
-        & $gitPath add "$jsPath" "$swPath"
-        & $gitPath commit -m "data(mdu): atualizacao automatica da base MDU via Google Sheets"
+        & $gitPath add "$jsPath" "$swPath" "$geoCachePath"
+        & $gitPath commit -m "data(mdu): atualizacao automatica da base MDU RS via App JLE"
         & $gitPath pull --rebase --autostash origin main
         & $gitPath push origin main
         Write-Output "Dados do MDU publicados com sucesso no repositorio remoto!"

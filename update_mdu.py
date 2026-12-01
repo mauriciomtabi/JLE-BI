@@ -17,7 +17,7 @@ if sys.platform == 'win32':
         pass
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "mdu_data.csv")
+local_cache_json_path = os.path.join(script_dir, "mdu_supabase_local.json")
 js_path = os.path.join(script_dir, "mdu_data.js")
 cache_path = os.path.join(script_dir, "mdu_geo_cache.json")
 
@@ -289,132 +289,305 @@ def geocode_address(address_str, cache):
         time.sleep(1) # delay extra em caso de erro
     return None
 
-def clean_percentage(val):
-    if not val:
-        return 0
-    val = val.replace('%', '').strip()
-    try:
-        return float(val.replace(',', '.'))
-    except ValueError:
-        return 0
+def load_supabase_config():
+    """Carrega URL e chave do Supabase do App JLE via env, .env.local ou App_JLE/backend/.env."""
+    url = os.environ.get("APP_JLE_SUPABASE_URL") or ""
+    key = os.environ.get("APP_JLE_SUPABASE_KEY") or ""
+    if url and key:
+        return url.rstrip("/"), key
+
+    env_candidates = [
+        (os.path.join(script_dir, ".env.local"), ("APP_JLE_SUPABASE_URL", "APP_JLE_SUPABASE_KEY")),
+        (os.path.join(os.path.dirname(script_dir), "App_JLE", "backend", ".env"), ("SUPABASE_URL", "SUPABASE_KEY")),
+    ]
+    for path, (url_k, key_k) in env_candidates:
+        if not os.path.exists(path):
+            continue
+        parsed = {}
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line or line.startswith("#") or "=" not in line:
+                        continue
+                    k, v = line.split("=", 1)
+                    parsed[k.strip()] = v.strip().strip("'\"")
+            url = url or parsed.get(url_k, "")
+            key = key or parsed.get(key_k, "")
+            if url and key:
+                return url.rstrip("/"), key
+        except Exception:
+            continue
+    return url.rstrip("/"), key
+
+
+def fetch_imoveis_mdu_rs():
+    """Busca todos os registros de imoveis_mdu_rs do Supabase com fallback para cache local."""
+    supa_url, supa_key = load_supabase_config()
+    if supa_url and supa_key:
+        try:
+            all_rows = []
+            offset = 0
+            limit = 1000
+            headers = {
+                "apikey": supa_key,
+                "Authorization": f"Bearer {supa_key}",
+                "Accept": "application/json",
+            }
+            while True:
+                endpoint = f"{supa_url}/rest/v1/imoveis_mdu_rs?select=*&order=criado_em.asc&limit={limit}&offset={offset}"
+                req = urllib.request.Request(endpoint, headers=headers)
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    batch = json.loads(resp.read().decode("utf-8"))
+                if not batch:
+                    break
+                all_rows.extend(batch)
+                if len(batch) < limit:
+                    break
+                offset += limit
+
+            with open(local_cache_json_path, "w", encoding="utf-8") as f:
+                json.dump(all_rows, f, ensure_ascii=False)
+            print(f"Base MDU RS carregada do App JLE (Supabase): {len(all_rows)} registros. Cache local atualizado.")
+            return all_rows
+        except Exception as e:
+            print(f"Aviso: falha ao consultar Supabase do App JLE ({e}). Tentando cache local...")
+    else:
+        print("Aviso: credenciais APP_JLE_SUPABASE_URL/APP_JLE_SUPABASE_KEY não encontradas. Tentando cache local...")
+
+    if os.path.exists(local_cache_json_path):
+        with open(local_cache_json_path, "r", encoding="utf-8") as f:
+            cached = json.load(f)
+        print(f"Usando cache local de contingência ({local_cache_json_path}): {len(cached)} registros.")
+        return cached
+    raise RuntimeError("Não foi possível carregar dados MDU RS do Supabase nem do cache local.")
+
+
+def is_app_campo(row, ca):
+    """Retorna True se o imóvel tem origem 'App (Campo)', espelhando getOrigemImovel() do App JLE."""
+    ged = str(row.get("codigo_ged") or "").strip()
+    obra = str(row.get("obra_codigo") or "").strip()
+    st_orig = ca.get("status_planilha_original")
+    obs_tec = str(ca.get("observacao_tecnico") or "").lower()
+    obs_row = str(row.get("observacoes") or "").lower()
+    return (
+        ged.startswith(("CAMPO-", "SC-MDU-", "PR-MDU-"))
+        or (obra.startswith(("MDU_RS-", "SC-MDU-", "PR-MDU-")) and not st_orig)
+        or ("cadastrado pelo técnico" in obs_tec)
+        or ("cadastrado pelo técnico" in obs_row)
+    )
+
+
+def get_effective_uf(row, ca):
+    """Determina o UF efetivo do imóvel (RS, SC ou PR), espelhando mduMapper.ts do App JLE."""
+    raw_uf = str(ca.get("uf") or ca.get("UF") or ca.get("estado") or "").strip().upper()
+    if raw_uf in ("PR", "SC", "RS"):
+        return raw_uf
+
+    ged = str(row.get("codigo_ged") or "").strip().upper()
+    obra_id = str(row.get("obra_id") or row.get("obra_codigo") or "").strip().upper()
+    if ged.startswith("PR-") or obra_id.startswith(("PR-", "PR_", "PRMDU", "PRCPH")):
+        return "PR"
+    if ged.startswith("SC-") or obra_id.startswith(("SC-", "SC_", "SCMDU")):
+        return "SC"
+    if ged.startswith("RS-") or obra_id.startswith(("RS-", "RS_", "MDU_RS")):
+        return "RS"
+
+    cluster = str(ca.get("cluster") or "").strip().upper()
+    if cluster in ("PR", "CURITIBA") or cluster.startswith(("PR-", "PR_")):
+        return "PR"
+    if cluster in ("SC", "FLN") or cluster.startswith(("SC-", "SC_")):
+        return "SC"
+    return "RS"
+
 
 def clean_currency(val):
-    if not val:
-        return 0
-    val = val.replace('R$', '').replace('.', '').replace(',', '.').strip()
+    if val is None or val == "":
+        return 0.0
+    if isinstance(val, (int, float)):
+        return round(float(val), 2)
+    s = str(val).replace("R$", "").replace(".", "").replace(",", ".").strip()
     try:
-        return float(val)
+        return round(float(s), 2)
     except ValueError:
-        return 0
+        return 0.0
+
 
 def clean_int(val):
-    if not val:
+    if val is None or val == "":
         return None
-    val = re.sub(r'[^\d]', '', val)
-    try:
+    if isinstance(val, (int, float)):
         return int(val)
+    s = re.sub(r"[^\d]", "", str(val))
+    try:
+        return int(s) if s else None
     except ValueError:
         return None
+
+
+def clean_cod_imovel(val):
+    if val is None:
+        return ""
+    s = str(val).strip()
+    if not s:
+        return ""
+    upper = s.upper()
+    if any(tok in upper for tok in ("VALUE", "#REF", "#N/A")) or upper in ("NONE", "NULL") or upper.startswith("CAMPO-"):
+        return ""
+    if "#" in s:
+        parts = [p.strip() for p in s.split("#") if p.strip()]
+        valid = next((p for p in parts if re.fullmatch(r"\d{7,10}", p)), None)
+        return valid or (parts[0] if parts else "")
+    return s
+
+
+def parse_date_obj(val):
+    """Converte string de data (ISO ou DD/MM/YYYY) para datetime.date, ou None."""
+    if not val:
+        return None
+    s = str(val).strip()
+    if not s or s.lower() in ("none", "null", "nan", "-"):
+        return None
+    if re.match(r"^\d{4}-\d{2}-\d{2}", s):
+        try:
+            return datetime.strptime(s[:10], "%Y-%m-%d").date()
+        except ValueError:
+            return None
+    m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if m:
+        try:
+            return datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date()
+        except ValueError:
+            return None
+    return None
+
+
+def format_date_br(val):
+    if not val:
+        return ""
+    s = str(val).strip()
+    if not s or s.lower() in ("none", "null", "nan", "-"):
+        return ""
+    dt = parse_date_obj(s)
+    if dt:
+        return dt.strftime("%d/%m/%Y")
+    return s
+
+
+def map_status(row, ca):
+    """Mapeia o status do App JLE (imoveis_mdu_rs) para os rótulos padrão do BI JLE."""
+    raw = str(row.get("status") or "").strip().upper()
+    orig = str(ca.get("status_planilha_original") or "").strip()
+
+    if raw in ("PEDIDO_CRIADO", "WF_APROVADO"):
+        return "Finalizado"
+    if raw == "VALIDACAO_GESTOR":
+        return "Relatório"
+    if raw == "CANCELADO":
+        return "Cancelado"
+    if raw in ("1ª VISTORIA", "1º VISTORIA", "1A VISTORIA"):
+        return "1º Vistoria"
+    if raw in ("MEDICAO", "MEDIÇÃO", "AGUARDANDO_WF"):
+        return "Medição"
+    if raw == "PENDENCIA_REVISITA":
+        if orig.lower() in ("pendência", "pendencia") or ca.get("motivo_pendencia") or ca.get("tem_sar") is False:
+            return "Pendência"
+        return "2º Vistoria"
+    if raw == "EM_ANDAMENTO":
+        if orig in ("Fusão", "Baixa", "Projeto", "Relatório"):
+            return orig
+        return "Baixa"
+    return orig or str(row.get("status") or "").strip() or "1º Vistoria"
+
+
+def compute_aging(row, ca, mapped_status):
+    raw_aging = ca.get("aging_dias")
+    if raw_aging is not None and str(raw_aging).strip() not in ("", "None", "null"):
+        try:
+            return str(int(float(str(raw_aging))))
+        except ValueError:
+            return str(raw_aging).strip()
+
+    start = parse_date_obj(ca.get("data_adicionado")) or parse_date_obj(row.get("criado_em"))
+    if not start:
+        return ""
+    end = None
+    if mapped_status in ("Finalizado", "Cancelado"):
+        end = parse_date_obj(ca.get("data_fim_servico")) or parse_date_obj(ca.get("data_aprovacao_wf")) or parse_date_obj(row.get("atualizado_em"))
+    if not end:
+        end = datetime.now().date()
+    return str(max(0, (end - start).days))
+
 
 def save_js_data(js_path, rows_data, generated_at, new_geocodes_count):
     metadata = {
         "generated_at": generated_at,
+        "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
         "total_rows": len(rows_data),
         "geocoded_new": new_geocodes_count
     }
     with open(js_path, mode='w', encoding='utf-8') as f:
-        f.write(f"// Dados MDU Compactados - Gerado em: {generated_at}\n")
+        f.write(f"// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: {generated_at}\n")
         f.write(f"window.MDU_METADATA = {json.dumps(metadata, indent=4, ensure_ascii=False)};\n\n")
         f.write("window.MDU_DATA = ")
         f.write(json.dumps(rows_data, indent=4, ensure_ascii=False))
         f.write(";\n")
 
-import unicodedata
-
-def normalize_header(h):
-    if not h:
-        return ""
-    h = unicodedata.normalize('NFKD', h.lower().strip())
-    h = "".join(c for c in h if not unicodedata.combining(c))
-    h = re.sub(r'[^a-z0-9]', '', h)
-    return h
 
 def process_mdu():
-    if not os.path.exists(csv_path):
-        print(f"Erro: Arquivo {csv_path} não encontrado!")
-        return
-
-    # Parâmetro de limite máximo de novas consultas geográficas
     # Se '--all' for passado, geocodifica sem limite. Caso contrário, limite default de 30 consultas novas.
     max_new_geocodes = 9999 if '--all' in sys.argv else 30
     new_geocodes_count = 0
 
-    cache = load_cache()
-    mtime = os.path.getmtime(csv_path)
-    generated_at = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+    raw_rows = fetch_imoveis_mdu_rs()
+    rs_rows = [
+        r for r in raw_rows
+        if get_effective_uf(r, r.get("campos_adicionais") or {}) == "RS"
+        and is_app_campo(r, r.get("campos_adicionais") or {})
+    ]
 
+    cache = load_cache()
+    generated_at = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
     rows_data = []
 
-    print(f"Iniciando compilação MDU. Limite de novas geocodificações: {max_new_geocodes}")
+    total_rows = len(rs_rows)
+    print(f"Iniciando compilação MDU RS App (Campo) ({total_rows} registros de {len(raw_rows)} totais). Limite de novas geocodificações: {max_new_geocodes}")
 
-    with open(csv_path, mode='r', encoding='utf-8-sig', errors='replace') as f:
-        reader = csv.reader(f)
-        try:
-            headers = next(reader)
-        except StopIteration:
-            print("Erro: CSV está vazio!")
-            return
+    for idx, row in enumerate(rs_rows):
+        ca = row.get("campos_adicionais") or {}
+        if not isinstance(ca, dict):
+            ca = {}
 
-        header_map = {}
-        for i_h, h in enumerate(headers):
-            norm = normalize_header(h)
-            header_map[norm] = i_h
+        os_val = str(row.get("obra_codigo") or row.get("obra_id") or row.get("codigo_ged") or "").strip()
+        endereco = str(row.get("endereco") or "").strip()
+        cidade = str(row.get("cidade") or "").strip().upper()
+        cluster = str(ca.get("cluster") or "").strip().upper()
 
-        def get_col(row, header_name, default_idx):
-            norm = normalize_header(header_name)
-            idx = header_map.get(norm)
-            if idx is not None and idx < len(row):
-                return row[idx].strip()
-            if default_idx is not None and default_idx < len(row):
-                return row[default_idx].strip()
-            return ""
+        if not cidade or cidade == '-':
+            cidade = "NÃO DEFINIDA"
 
-        # Filtrar linhas válidas
-        os_idx = header_map.get(normalize_header("OS JLE"), 1)
-        valid_rows = []
-        for row in reader:
-            if row and len(row) > os_idx and row[os_idx].strip():
-                valid_rows.append(row)
+        # ── LÓGICA DE GEOCODIFICAÇÃO (Prioriza GPS salvo no App JLE, depois cache/Nominatim) ──
+        lat, lng = None, None
+        geocodificado = False
 
-        total_rows = len(valid_rows)
-        print(f"Processando {total_rows} registros...")
+        raw_lat = ca.get("latitude")
+        raw_lng = ca.get("longitude")
+        if raw_lat is not None and raw_lng is not None:
+            try:
+                f_lat, f_lng = float(raw_lat), float(raw_lng)
+                if f_lat != 0.0 and f_lng != 0.0:
+                    lat, lng = f_lat, f_lng
+                    geocodificado = True
+            except (ValueError, TypeError):
+                pass
 
-        for idx, row in enumerate(valid_rows):
-            # Garantir que a linha tenha colunas suficientes para não quebrar
-            while len(row) < 55:
-                row.append('')
-
-            os_val = get_col(row, "OS JLE", 1)
-            endereco = get_col(row, "ENDEREÇO", 2)
-            cidade = get_col(row, "Cidade", 3).upper()
-            cluster = get_col(row, "Cluster", 4).upper()
-
-            # Normalização de Cidade
-            if not cidade or cidade == '-':
-                cidade = "NÃO DEFINIDA"
-
-            # ── LÓGICA DE GEOCODIFICAÇÃO COM MÚLTIPLAS TENTATIVAS ──
+        if not geocodificado:
             uf = get_uf(cidade)
-            lat, lng = None, None
-            geocodificado = False
-
-            # Gerar todas as variações de escrita do endereço
             variations = get_address_variations(endereco)
-            
+
             for var in variations:
                 geo_key = f"{var}, {cidade}, {uf}, Brazil".upper()
-                
-                # Overrides manuais
+
                 if "PEDRO POHLMANN" in geo_key:
                     lat, lng = -29.6953, -51.1014
                     geocodificado = True
@@ -427,8 +600,7 @@ def process_mdu():
                     lat, lng = -30.07395, -51.20304
                     geocodificado = True
                     break
-                    
-                # A. Tenta buscar do cache primeiro
+
                 if geo_key in cache:
                     coords = cache[geo_key]
                     if coords:
@@ -436,65 +608,92 @@ def process_mdu():
                         geocodificado = True
                         break
                     continue
-                
-                # B. Se não está no cache e estamos dentro do limite
+
                 if new_geocodes_count < max_new_geocodes:
                     print(f"[{idx+1}/{total_rows}] Buscando no Nominatim: {geo_key}")
                     coords = geocode_address(geo_key, cache)
                     new_geocodes_count += 1
                     save_cache(cache)
                     time.sleep(1)
-                    
+
                     if coords:
                         lat, lng = coords[0], coords[1]
                         geocodificado = True
                         break
-            
-            # C. Fallback: centro da cidade
-            if lat is None or lng is None:
-                coords = CITY_COORDINATES.get(cidade, CITY_COORDINATES.get("NÃO DEFINIDA", [-30.0346, -51.2177]))
-                lat, lng = coords[0], coords[1]
-                geocodificado = False
 
-            item = {
-                "os": os_val,
-                "endereco": endereco,
-                "cidade": cidade,
-                "cluster": cluster,
-                "aging": get_col(row, "Aging", 5),
-                "relatorio_por": get_col(row, "Quem fez Relatório", 6),
-                "pendencia": get_col(row, "Pendência?", 7),
-                "status": get_col(row, "STATUS", 8),
-                "prog": clean_percentage(get_col(row, "Prog. %", 9)),
-                "cod_imovel": get_col(row, "COD IMOVEL", 10),
-                "area": get_col(row, "Área", 11),
-                "node": get_col(row, "Node", 12),
-                "caixa_m": get_col(row, "Caixa M", 13),
-                "hps": clean_int(get_col(row, "HPs", 14)),
-                "data_adicio": get_col(row, "Data Adicio.", 16),
-                "equipe": get_col(row, "Equipe", 17),
-                "primeira_visita": get_col(row, "Primeira Visita", 18),
-                "segunda_visita": get_col(row, "Segunda Visita", 19),
-                "obs_vistoria": get_col(row, "Observações Vistoria", 21),
-                "data_interna": get_col(row, "Data Interna", 29),
-                "data_fusao": get_col(row, "Data Fusão", 30),
-                "data_baixa": get_col(row, "Data Baixa", 33),
-                "obs_baixa": get_col(row, "Observações Baixa", 34),
-                "data_relatorio": get_col(row, "Data Relatório", 35),
-                "data_medicao": get_col(row, "Data Medição", 39),
-                "valor_medicao": clean_currency(get_col(row, "Valor Medição", 40)),
-                "valor_repasse": clean_currency(get_col(row, "Valor Repasse", 46)),
-                "lat": lat,
-                "lng": lng,
-                "geocodificado": geocodificado
-            }
-            rows_data.append(item)
-            if (idx + 1) % 50 == 0:
-                save_js_data(js_path, rows_data, generated_at, new_geocodes_count)
+        if lat is None or lng is None:
+            coords = CITY_COORDINATES.get(cidade, CITY_COORDINATES.get("NÃO DEFINIDA", [-30.0346, -51.2177]))
+            lat, lng = coords[0], coords[1]
+            geocodificado = False
 
-    # Escrever no arquivo JS final
+        mapped_status = map_status(row, ca)
+        is_pendencia = (
+            row.get("status") == "PENDENCIA_REVISITA"
+            and (bool(ca.get("motivo_pendencia")) or ca.get("tem_sar") is False or str(ca.get("status_planilha_original") or "").lower().startswith("pend"))
+        )
+
+        visitas = ca.get("historico_visitas") if isinstance(ca.get("historico_visitas"), list) else []
+        primeira_visita = format_date_br(visitas[0].get("data")) if len(visitas) >= 1 and isinstance(visitas[0], dict) else format_date_br(ca.get("data_inicio_servico"))
+        segunda_visita = format_date_br(visitas[1].get("data")) if len(visitas) >= 2 and isinstance(visitas[1], dict) else ""
+
+        mdu_prog = (ca.get("dados_mdu_rs") or {}).get("mdu_progresso") if isinstance(ca.get("dados_mdu_rs"), dict) else None
+        if isinstance(mdu_prog, dict) and isinstance(mdu_prog.get("percentual"), (int, float)):
+            prog_val = float(mdu_prog["percentual"])
+        elif mapped_status == "Finalizado":
+            prog_val = 100.0
+        elif mapped_status == "Medição":
+            prog_val = 90.0
+        else:
+            prog_val = 0.0
+
+        data_baixa = format_date_br(
+            ca.get("data_fim_servico")
+            or ca.get("data_aprovacao_wf")
+            or (row.get("atualizado_em") if mapped_status == "Finalizado" else None)
+        )
+
+        obs_tec = str(ca.get("observacao_tecnico") or ca.get("motivo_pendencia") or row.get("observacoes") or "").strip()
+        obs_baixa = str(row.get("observacoes") or ca.get("observacao_tecnico") or "").strip()
+
+        item = {
+            "os": os_val,
+            "endereco": endereco,
+            "cidade": cidade,
+            "cluster": cluster,
+            "aging": compute_aging(row, ca, mapped_status),
+            "relatorio_por": str(ca.get("responsavel") or row.get("tecnico_nome") or "").strip(),
+            "pendencia": "SIM" if is_pendencia else "Não",
+            "status": mapped_status,
+            "prog": prog_val,
+            "cod_imovel": clean_cod_imovel(ca.get("cod_imovel") or row.get("codigo_ged")),
+            "area": str(ca.get("area") or "").strip(),
+            "node": str(ca.get("node") or "").strip(),
+            "caixa_m": str(ca.get("caixa_m") or "").strip(),
+            "hps": clean_int(ca.get("hps")),
+            "data_adicio": format_date_br(ca.get("data_adicionado") or row.get("criado_em")),
+            "equipe": str(ca.get("equipe_nome") or row.get("tecnico_nome") or "").strip(),
+            "primeira_visita": primeira_visita,
+            "segunda_visita": segunda_visita,
+            "obs_vistoria": obs_tec,
+            "data_interna": format_date_br(ca.get("data_inicio_servico")),
+            "data_fusao": "",
+            "data_baixa": data_baixa,
+            "obs_baixa": obs_baixa,
+            "data_relatorio": format_date_br(ca.get("data_fim_servico")),
+            "data_medicao": str(ca.get("data_medicao") or "").strip(),
+            "valor_medicao": clean_currency(ca.get("valor_medicao")),
+            "valor_repasse": clean_currency(ca.get("valor_repasse")),
+            "lat": lat,
+            "lng": lng,
+            "geocodificado": geocodificado
+        }
+        rows_data.append(item)
+        if (idx + 1) % 250 == 0:
+            save_js_data(js_path, rows_data, generated_at, new_geocodes_count)
+
     save_js_data(js_path, rows_data, generated_at, new_geocodes_count)
-    print(f"Sucesso: {len(rows_data)} registros MDU processados e escritos em {js_path}")
+    print(f"Sucesso: {len(rows_data)} registros MDU RS processados e escritos em {js_path}")
+
 
 if __name__ == "__main__":
     process_mdu()

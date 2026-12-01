@@ -23,6 +23,7 @@ resend_schedule_state.json
 /executivo_jle_local.xlsx
 /executivo_jle_data.js.tmp
 /financiamentos_local/
+/mdu_supabase_local.json
 
 # Scripts de teste locais e chaves
 test_*.js
