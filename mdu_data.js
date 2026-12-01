@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-12-01 08:00:02
+// Dados MDU Compactados - Gerado em: 2026-12-01 09:00:03
 window.MDU_METADATA = {
-    "generated_at": "2026-12-01 08:00:02",
+    "generated_at": "2026-12-01 09:00:03",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -83490,9 +83490,9 @@ window.MDU_DATA = [
         "data_medicao": "36",
         "valor_medicao": 1270.07,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0348905,
+        "lng": -51.226839,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504965",
@@ -83522,9 +83522,9 @@ window.MDU_DATA = [
         "data_medicao": "30",
         "valor_medicao": 751.24,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0345627,
+        "lng": -51.2262139,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503514",
@@ -83554,9 +83554,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0432681,
+        "lng": -51.2092564,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502235",
@@ -83586,9 +83586,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0314755,
+        "lng": -51.138099,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502233",
@@ -83618,9 +83618,9 @@ window.MDU_DATA = [
         "data_medicao": "10",
         "valor_medicao": 1225.97,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0314755,
+        "lng": -51.138099,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502234",
@@ -83650,9 +83650,9 @@ window.MDU_DATA = [
         "data_medicao": "50",
         "valor_medicao": 954.69,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0314755,
+        "lng": -51.138099,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502236",
@@ -83682,9 +83682,9 @@ window.MDU_DATA = [
         "data_medicao": "49",
         "valor_medicao": 1094.57,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0314755,
+        "lng": -51.138099,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502231",
@@ -83714,9 +83714,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0156137,
+        "lng": -51.1917366,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502232",
@@ -83746,9 +83746,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0156137,
+        "lng": -51.1917366,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502247",
@@ -83778,9 +83778,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0156137,
+        "lng": -51.1917366,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2505481",
@@ -83810,9 +83810,9 @@ window.MDU_DATA = [
         "data_medicao": "35",
         "valor_medicao": 2652.17,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0280758,
+        "lng": -51.220895,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502379",
@@ -83842,9 +83842,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0728509,
+        "lng": -51.2328643,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502380",
@@ -83874,9 +83874,9 @@ window.MDU_DATA = [
         "data_medicao": "5",
         "valor_medicao": 737.99,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0728509,
+        "lng": -51.2328643,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502381",
@@ -83906,9 +83906,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0728509,
+        "lng": -51.2328643,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503857",
@@ -83938,9 +83938,9 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 947.81,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0484054,
+        "lng": -51.1951291,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503934",
@@ -83970,9 +83970,9 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 974.71,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.049428,
+        "lng": -51.1953996,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503536",
@@ -84002,9 +84002,9 @@ window.MDU_DATA = [
         "data_medicao": "17",
         "valor_medicao": 745.86,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0589173,
+        "lng": -51.2255734,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503266",
@@ -84034,9 +84034,9 @@ window.MDU_DATA = [
         "data_medicao": "6",
         "valor_medicao": 1189.91,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0589173,
+        "lng": -51.2255734,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502464",
@@ -84066,9 +84066,9 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 1600.7,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0584221,
+        "lng": -51.2293355,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502462",
@@ -84098,9 +84098,9 @@ window.MDU_DATA = [
         "data_medicao": "12",
         "valor_medicao": 1963.04,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0584221,
+        "lng": -51.2293355,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502461",
@@ -84130,9 +84130,9 @@ window.MDU_DATA = [
         "data_medicao": "6",
         "valor_medicao": 1285.79,
         "valor_repasse": 680.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0589173,
+        "lng": -51.2255734,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502460",
@@ -84162,9 +84162,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0589173,
+        "lng": -51.2255734,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504027",
@@ -84194,9 +84194,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0584221,
+        "lng": -51.2293355,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501735",
@@ -84226,9 +84226,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0864675,
+        "lng": -51.2107385,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501722",
@@ -84258,9 +84258,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0864675,
+        "lng": -51.2107385,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501720",
@@ -84290,9 +84290,9 @@ window.MDU_DATA = [
         "data_medicao": "NOVEMBRO",
         "valor_medicao": 655.62,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0864675,
+        "lng": -51.2107385,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501962",
@@ -84322,9 +84322,9 @@ window.MDU_DATA = [
         "data_medicao": "NOVEMBRO",
         "valor_medicao": 655.62,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0864675,
+        "lng": -51.2107385,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501724",
@@ -131175,68 +131175,68 @@ window.MDU_DATA = [
         "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2504201",
-        "endereco": "R JOAQUIM G DE CAMPOS NETO 10",
-        "cidade": "PORTO ALEGRE",
-        "cluster": "PAE",
-        "aging": "231",
+        "os": "RS.CLR.PRD.2503100",
+        "endereco": "R JOAQUIM MANUEL DE MACEDO 33",
+        "cidade": "NOVO HAMBURGO",
+        "cluster": "NHO",
+        "aging": "286",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "Fusão",
-        "prog": 50.0,
-        "cod_imovel": "#N/A",
-        "area": "JITAB",
-        "node": "JITAJ",
-        "caixa_m": "JITAB.123.M010",
-        "hps": 8,
-        "data_adicio": "14/04/2026",
-        "equipe": "Vinicius De Brito",
-        "primeira_visita": "14/04/2026",
+        "status": "1º Vistoria",
+        "prog": 0.0,
+        "cod_imovel": "610633769",
+        "area": "GRIAA",
+        "node": "GRIAC",
+        "caixa_m": "",
+        "hps": 36,
+        "data_adicio": "18/02/2026",
+        "equipe": "Paulo Keiber",
+        "primeira_visita": "",
         "segunda_visita": "",
-        "obs_vistoria": "AGUARDANDO SAR",
-        "data_interna": "14/04",
+        "obs_vistoria": "",
+        "data_interna": "",
         "data_fusao": "",
         "data_baixa": "",
         "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
+        "valor_repasse": 0,
+        "lat": -29.6842,
+        "lng": -51.1306,
         "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2504205",
-        "endereco": "R JOAQUIM G DE CAMPOS NETO 103",
-        "cidade": "PORTO ALEGRE",
-        "cluster": "PAE",
-        "aging": "232",
+        "os": "RS.CLR.PRD.2503020",
+        "endereco": "R JOAQUIM NABUCO 15",
+        "cidade": "NOVO HAMBURGO",
+        "cluster": "NHO",
+        "aging": "313",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "Baixa",
-        "prog": 63.0,
-        "cod_imovel": "610510204",
-        "area": "JITAB",
-        "node": "JITAJ",
-        "caixa_m": "JITAB.123.M020",
-        "hps": 6,
-        "data_adicio": "13/04/2026",
-        "equipe": "Vinicius De Brito",
-        "primeira_visita": "13/04/2026",
+        "status": "1º Vistoria",
+        "prog": 0.0,
+        "cod_imovel": "610095692",
+        "area": "IDLAA",
+        "node": "CNTAI",
+        "caixa_m": "",
+        "hps": 5,
+        "data_adicio": "22/01/2026",
+        "equipe": "Derik Pereira",
+        "primeira_visita": "",
         "segunda_visita": "",
-        "obs_vistoria": "AGUARDANDO TESTES",
-        "data_interna": "13/04",
-        "data_fusao": "29/10",
+        "obs_vistoria": "",
+        "data_interna": "",
+        "data_fusao": "",
         "data_baixa": "",
         "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "valor_repasse": 0,
+        "lat": -29.6859115,
+        "lng": -51.1369258,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2505144",
@@ -131559,22 +131559,22 @@ window.MDU_DATA = [
         "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2503100",
-        "endereco": "R JOAQUIM MANUEL DE MACEDO 33",
+        "os": "RS.CLR.PRD.2503021",
+        "endereco": "R JOAQUIM NABUCO 59",
         "cidade": "NOVO HAMBURGO",
         "cluster": "NHO",
-        "aging": "286",
+        "aging": "313",
         "relatorio_por": "",
         "pendencia": "Não",
         "status": "1º Vistoria",
         "prog": 0.0,
-        "cod_imovel": "610633769",
-        "area": "GRIAA",
-        "node": "GRIAC",
+        "cod_imovel": "610380983",
+        "area": "IDLAA",
+        "node": "CNTAI",
         "caixa_m": "",
-        "hps": 36,
-        "data_adicio": "18/02/2026",
-        "equipe": "Paulo Keiber",
+        "hps": 4,
+        "data_adicio": "22/01/2026",
+        "equipe": "Derik Pereira",
         "primeira_visita": "",
         "segunda_visita": "",
         "obs_vistoria": "",
@@ -131586,9 +131586,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -29.6842,
-        "lng": -51.1306,
-        "geocodificado": false
+        "lat": -29.6832893,
+        "lng": -51.1280357,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503019",
@@ -131687,25 +131687,25 @@ window.MDU_DATA = [
         "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2503020",
-        "endereco": "R JOAQUIM NABUCO 15",
+        "os": "RS.CLR.PRD.2503147",
+        "endereco": "R JOAQUIM PEDRO SOARES 1050",
         "cidade": "NOVO HAMBURGO",
         "cluster": "NHO",
-        "aging": "313",
+        "aging": "314",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "1º Vistoria",
-        "prog": 0.0,
-        "cod_imovel": "610095692",
-        "area": "IDLAA",
-        "node": "CNTAI",
+        "status": "2º Vistoria",
+        "prog": 13.0,
+        "cod_imovel": "711633984#711471015",
+        "area": "GRIAA",
+        "node": "GRIAAA",
         "caixa_m": "",
-        "hps": 5,
-        "data_adicio": "22/01/2026",
-        "equipe": "Derik Pereira",
-        "primeira_visita": "",
+        "hps": 4,
+        "data_adicio": "21/01/2026",
+        "equipe": "Paulo Ribaczki",
+        "primeira_visita": "23/01/2026",
         "segunda_visita": "",
-        "obs_vistoria": "",
+        "obs_vistoria": "ENTRADA INDIVIAL PARA CADA APTO",
         "data_interna": "",
         "data_fusao": "",
         "data_baixa": "",
@@ -131714,9 +131714,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -29.6859115,
-        "lng": -51.1369258,
-        "geocodificado": true
+        "lat": -29.6842,
+        "lng": -51.1306,
+        "geocodificado": false
     },
     {
         "os": "RS.CLR.PRD.2505091",
@@ -131815,67 +131815,67 @@ window.MDU_DATA = [
         "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2503021",
-        "endereco": "R JOAQUIM NABUCO 59",
-        "cidade": "NOVO HAMBURGO",
-        "cluster": "NHO",
-        "aging": "313",
+        "os": "RS.CLR.PRD.2504201",
+        "endereco": "R JOAQUIM G DE CAMPOS NETO 10",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "231",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "1º Vistoria",
-        "prog": 0.0,
-        "cod_imovel": "610380983",
-        "area": "IDLAA",
-        "node": "CNTAI",
-        "caixa_m": "",
-        "hps": 4,
-        "data_adicio": "22/01/2026",
-        "equipe": "Derik Pereira",
-        "primeira_visita": "",
+        "status": "Fusão",
+        "prog": 50.0,
+        "cod_imovel": "#N/A",
+        "area": "JITAB",
+        "node": "JITAJ",
+        "caixa_m": "JITAB.123.M010",
+        "hps": 8,
+        "data_adicio": "14/04/2026",
+        "equipe": "Vinicius De Brito",
+        "primeira_visita": "14/04/2026",
         "segunda_visita": "",
-        "obs_vistoria": "",
-        "data_interna": "",
+        "obs_vistoria": "AGUARDANDO SAR",
+        "data_interna": "14/04",
         "data_fusao": "",
         "data_baixa": "",
         "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 0,
-        "lat": -29.6832893,
-        "lng": -51.1280357,
-        "geocodificado": true
+        "valor_repasse": 520.0,
+        "lat": -30.0346,
+        "lng": -51.2177,
+        "geocodificado": false
     },
     {
-        "os": "RS.CLR.PRD.2503147",
-        "endereco": "R JOAQUIM PEDRO SOARES 1050",
-        "cidade": "NOVO HAMBURGO",
-        "cluster": "NHO",
-        "aging": "314",
+        "os": "RS.CLR.PRD.2504205",
+        "endereco": "R JOAQUIM G DE CAMPOS NETO 103",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "232",
         "relatorio_por": "",
         "pendencia": "Não",
-        "status": "2º Vistoria",
-        "prog": 13.0,
-        "cod_imovel": "711633984#711471015",
-        "area": "GRIAA",
-        "node": "GRIAAA",
-        "caixa_m": "",
-        "hps": 4,
-        "data_adicio": "21/01/2026",
-        "equipe": "Paulo Ribaczki",
-        "primeira_visita": "23/01/2026",
+        "status": "Baixa",
+        "prog": 63.0,
+        "cod_imovel": "610510204",
+        "area": "JITAB",
+        "node": "JITAJ",
+        "caixa_m": "JITAB.123.M020",
+        "hps": 6,
+        "data_adicio": "13/04/2026",
+        "equipe": "Vinicius De Brito",
+        "primeira_visita": "13/04/2026",
         "segunda_visita": "",
-        "obs_vistoria": "ENTRADA INDIVIAL PARA CADA APTO",
-        "data_interna": "",
-        "data_fusao": "",
+        "obs_vistoria": "AGUARDANDO TESTES",
+        "data_interna": "13/04",
+        "data_fusao": "29/10",
         "data_baixa": "",
         "obs_baixa": "",
         "data_relatorio": "",
         "data_medicao": "",
         "valor_medicao": 0,
-        "valor_repasse": 0,
-        "lat": -29.6842,
-        "lng": -51.1306,
+        "valor_repasse": 620.0,
+        "lat": -30.0346,
+        "lng": -51.2177,
         "geocodificado": false
     },
     {
