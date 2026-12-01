@@ -1,11 +1,11 @@
 /**
  * BI JLE TELECOM - BASE DE DADOS: ENGENHARIA CLARO PARANÁ
- * Gerado automaticamente via update_engenharia.py em 01/12/2026 08:32:44
+ * Gerado automaticamente via update_engenharia.py em 01/12/2026 13:32:44
  * Fonte: Controle DE OBRAS - PR.xlsx
  */
 
 window.ENGENHARIA_METADATA = {
-  "generated_at": "01/12/2026 08:32:44",
+  "generated_at": "01/12/2026 13:32:44",
   "source_file": "Controle DE OBRAS - PR.xlsx",
   "version": "1.0"
 };
