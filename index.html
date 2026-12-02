@@ -5708,8 +5708,11 @@
             const viewConfig = {
                 'dashboard': { 
                     file: 'data.js', 
+                    extraFiles: ['executivo_jle_data.js'],
                     name: 'Financeiro JLE', 
                     init: () => { 
+                        transactions = window.CASH_FLOW_DATA?.transactions || [];
+                        if (typeof populateFilterSelects === 'function') populateFilterSelects();
                         if (typeof applyFilters === 'function') applyFilters(); 
                     } 
                 },
@@ -5831,16 +5834,54 @@
                 return;
             }
 
-            try {
-                const resp = await fetch(`${target.file}?_t=${Date.now()}`, { cache: 'no-store' });
+            async function loadFreshScript(file) {
+                const rawUrl = `https://raw.githubusercontent.com/mauriciomtabi/JLE-BI/main/${file}?_t=${Date.now()}`;
+                let resp = await fetch(rawUrl, { cache: 'no-store' }).catch(() => null);
+                if (!resp || !resp.ok) {
+                    resp = await fetch(`${file}?_t=${Date.now()}`, { cache: 'no-store' });
+                }
                 if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-                
                 const scriptText = await resp.text();
-                
                 const sEl = document.createElement('script');
                 sEl.text = scriptText;
                 document.head.appendChild(sEl);
                 document.head.removeChild(sEl);
+            }
+
+            try {
+                if (view !== 'sar') {
+                    try {
+                        const trigRes = await fetch('/api/refresh-bi', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ module: view })
+                        });
+                        if (trigRes.ok) {
+                            const trigJson = await trigRes.json();
+                            if (trigJson.queued && trigJson.jobId) {
+                                showAdminToast(`Atualizando ${target.name} na base...`);
+                                for (let attempt = 0; attempt < 18; attempt++) {
+                                    await new Promise(r => setTimeout(r, 2500));
+                                    const stRes = await fetch(`/api/refresh-bi?jobId=${encodeURIComponent(trigJson.jobId)}&_t=${Date.now()}`, { cache: 'no-store' });
+                                    if (!stRes.ok) break;
+                                    const stJson = await stRes.json();
+                                    const st = stJson.job?.status;
+                                    if (st === 'done') break;
+                                    if (st === 'error') throw new Error(stJson.job?.message || 'Falha no worker da VM');
+                                }
+                            }
+                        }
+                    } catch (trigErr) {
+                        console.warn('Trigger remoto indisponivel, recarregando base publicada:', trigErr);
+                    }
+                }
+
+                await loadFreshScript(target.file);
+                if (Array.isArray(target.extraFiles)) {
+                    for (const extra of target.extraFiles) {
+                        await loadFreshScript(extra).catch(e => console.warn(`Aviso ao recarregar ${extra}:`, e));
+                    }
+                }
 
                 await target.init();
                 updateHeaderTimestamp(view);
