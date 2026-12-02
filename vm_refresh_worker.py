@@ -33,6 +33,7 @@ OUTPUT_MAP = {
     "update_sar.py": ["sar_data.js"],
     "update_manutencao.py": ["manutencao_data.js"],
     "update_jle_bi_veiculos.py": ["veiculos_data.js"],
+    "fetch_veiculos_ticket_api.py": ["veiculos_data.js"],
     "update_parcelamentos.py": ["parcelamentos_data.js"],
     "update_financiamentos.py": ["financiamentos_data.js"],
     "update_engenharia.py": ["engenharia_data.js"],
@@ -80,7 +81,7 @@ def run_job(job):
     )
 
     try:
-        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=ROOT, check=True)
+        git_publish = ROOT / "cloud_runners" / "git_publish.sh"
         files_to_add = []
         for script in scripts:
             script_path = ROOT / script
@@ -89,10 +90,17 @@ def run_job(job):
             subprocess.run([sys.executable, str(script_path)], cwd=ROOT, check=True)
             files_to_add.extend(OUTPUT_MAP.get(script, []))
 
-        bump_sw()
-        files_to_add.append("sw.js")
         existing = [f for f in dict.fromkeys(files_to_add) if (ROOT / f).exists()]
-        if existing:
+        if git_publish.exists():
+            for f in existing:
+                subprocess.run(
+                    ["bash", str(git_publish), f, f"data({module}): atualizacao sob demanda via BI"],
+                    cwd=ROOT,
+                    check=True,
+                )
+        elif existing:
+            bump_sw()
+            existing.append("sw.js")
             subprocess.run(["git", "add", *existing], cwd=ROOT, check=True)
             diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
             if diff.returncode != 0:

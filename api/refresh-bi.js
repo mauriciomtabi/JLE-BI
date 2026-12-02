@@ -20,7 +20,7 @@ const MODULE_SCRIPTS = {
     mdu: ["update_mdu.py"],
     sar: ["update_sar.py"],
     manutencao: ["update_manutencao.py"],
-    veiculos: ["update_jle_bi_veiculos.py"],
+    veiculos: ["fetch_veiculos_ticket_api.py"],
     parcelamentos: ["update_parcelamentos.py"],
     financiamentos: ["update_financiamentos.py"],
     engenharia: ["update_engenharia.py"]
