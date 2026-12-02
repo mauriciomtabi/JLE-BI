@@ -72157,5 +72157,39 @@ const VEICULOS_DATA = [
     "km": 105293,
     "kml": 12.13,
     "transactionId": "1115928841"
+  },
+  {
+    "date": "2026-12-02 14:34:47",
+    "plate": "PZP2901",
+    "driver": "RODRIGO CRISTIANO MALESKI",
+    "value": 258.77,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 39.03,
+    "vlLiter": 6.63,
+    "model": "FIORINO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 194388,
+    "kml": 10.89,
+    "transactionId": "1115961362"
+  },
+  {
+    "date": "2026-12-02 15:31:51",
+    "plate": "ARK8H33",
+    "driver": "JONATHAN TIAGO VISSOTTO",
+    "value": 288.67,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 43.15,
+    "vlLiter": 6.69,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 229654,
+    "kml": 6.37,
+    "transactionId": "1115976784"
   }
 ];
