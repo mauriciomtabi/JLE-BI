@@ -5860,7 +5860,7 @@
                             const trigJson = await trigRes.json();
                             if (trigJson.queued && trigJson.jobId) {
                                 showAdminToast(`Atualizando ${target.name} na base...`);
-                                for (let attempt = 0; attempt < 18; attempt++) {
+                                for (let attempt = 0; attempt < 60; attempt++) {
                                     await new Promise(r => setTimeout(r, 2500));
                                     const stRes = await fetch(`/api/refresh-bi?jobId=${encodeURIComponent(trigJson.jobId)}&_t=${Date.now()}`, { cache: 'no-store' });
                                     if (!stRes.ok) break;
