@@ -1,6 +1,6 @@
-// Dados MDU Compactados - Gerado em: 2026-12-02 07:00:05
+// Dados MDU Compactados - Gerado em: 2026-12-02 08:00:03
 window.MDU_METADATA = {
-    "generated_at": "2026-12-02 07:00:05",
+    "generated_at": "2026-12-02 08:00:03",
     "total_rows": 6180,
     "geocoded_new": 30
 };
@@ -96450,9 +96450,9 @@ window.MDU_DATA = [
         "data_medicao": "30",
         "valor_medicao": 928.78,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0369267,
+        "lng": -51.1664882,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2505137",
@@ -96482,9 +96482,9 @@ window.MDU_DATA = [
         "data_medicao": "30",
         "valor_medicao": 1009.48,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0357496,
+        "lng": -51.1636103,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504387",
@@ -96514,9 +96514,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 940.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0360224,
+        "lng": -51.2004479,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501664",
@@ -96546,9 +96546,9 @@ window.MDU_DATA = [
         "data_medicao": "21",
         "valor_medicao": 845.52,
         "valor_repasse": 620.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0549173,
+        "lng": -51.1961766,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501665",
@@ -96578,9 +96578,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0549173,
+        "lng": -51.1961766,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2501666",
@@ -96610,9 +96610,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0549173,
+        "lng": -51.1961766,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2502903",
@@ -96642,9 +96642,9 @@ window.MDU_DATA = [
         "data_medicao": "13",
         "valor_medicao": 883.25,
         "valor_repasse": 520.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0549173,
+        "lng": -51.1961766,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504724",
@@ -96674,9 +96674,9 @@ window.MDU_DATA = [
         "data_medicao": "junho/26",
         "valor_medicao": 1095.82,
         "valor_repasse": 680.0,
-        "lat": -29.6842,
-        "lng": -51.1306,
-        "geocodificado": false
+        "lat": -29.6775267,
+        "lng": -51.1322162,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503091",
@@ -96706,9 +96706,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0,
         "valor_repasse": 0,
-        "lat": -29.6842,
-        "lng": -51.1306,
-        "geocodificado": false
+        "lat": -29.6772947,
+        "lng": -51.1322747,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2503089",
@@ -96738,9 +96738,9 @@ window.MDU_DATA = [
         "data_medicao": "agosto/26",
         "valor_medicao": 1418.62,
         "valor_repasse": 780.0,
-        "lat": -29.6842,
-        "lng": -51.1306,
-        "geocodificado": false
+        "lat": -29.6832571,
+        "lng": -51.1309829,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2504624",
@@ -96770,9 +96770,9 @@ window.MDU_DATA = [
         "data_medicao": "junho/26",
         "valor_medicao": 1198.04,
         "valor_repasse": 680.0,
-        "lat": -29.6842,
-        "lng": -51.1306,
-        "geocodificado": false
+        "lat": -29.6832571,
+        "lng": -51.1309829,
+        "geocodificado": true
     },
     {
         "os": "RS.CLR.PRD.2500840",
