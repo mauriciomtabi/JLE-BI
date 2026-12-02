@@ -109,12 +109,18 @@ def consolidate(source, original_name=None, fallback=False):
             last_invoice=max(last_invoice,day) if last_invoice else day
         if not ids: raise ValueError('Nenhuma nota faturada valida encontrada.')
         years={int(k[:4]) for k in monthly}; bank_sheets=[]; mismatch_count=0; last_expense=None
+        MONTH_ABBR = {'JAN':1,'FEV':2,'MAR':3,'ABR':4,'MAI':5,'JUN':6,'JUL':7,'AGO':8,'SET':9,'OUT':10,'NOV':11,'DEZ':12}
         for sheet in wb:
             n=normalize(sheet.title)
-            if not any(s in n for s in ('bradesco','confian','maxcredito','maxicredito')): continue
+            if not any(s in n for s in ('bradesco','confian','fronteira','maxcredito','maxicredito','cartao')): continue
             y=re.search(r'20\d{2}',sheet.title)
             if not y or int(y[0]) not in years: continue
-            bank='Bradesco' if 'bradesco' in n else 'Sicoob Confiança' if 'confian' in n else 'Sicoob MaxiCrédito'
+            bank=('Bradesco' if 'bradesco' in n
+                  else 'Sicoob Confiança' if ('confian' in n or 'fronteira' in n)
+                  else 'Sicoob MaxiCrédito' if ('maxcredito' in n or 'maxicredito' in n)
+                  else 'Cartão de Crédito')
+            m_aba=re.search(r'(JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)',sheet.title.upper())
+            sheet_period=f'{int(y[0]):04d}-{MONTH_ABBR[m_aba.group(1)]:02d}' if m_aba else None
             headers=None; found=False
             for rowno,row in enumerate(sheet.iter_rows(values_only=True),1):
                 if headers is None:
@@ -135,6 +141,8 @@ def consolidate(source, original_name=None, fallback=False):
                     if recognized:
                         cy=re.search(r'20\d{2}',competence)
                         period=f'{int(cy[0]) if cy else day.year:04d}-{recognized:02d}'
+                elif bank=='Cartão de Crédito' and sheet_period:
+                    period=sheet_period
                 if period!=day.strftime('%Y-%m'): mismatch_count+=1
                 m=monthly[period];m['expense_source_month']=True
                 if flow!='saida': continue

@@ -8481,19 +8481,48 @@
                     </button>
                 `;
             } else {
-                document.getElementById('customers-chart-title').innerText = 'Receita por Cliente (Cobranças)';
+                document.getElementById('customers-chart-title').innerText = 'Receita por Cliente (Faturamento)';
                 document.getElementById('customers-back-container').innerHTML = '';
             }
             
             const customerSum = {};
-            
-            filteredTransactions.forEach(t => {
-                if (t.is_transfer || t.categoria === 'Saldo Inicial') return;
-                if (t.fluxo === 'Entrada' && t.categoria === 'Cobranças') {
-                    const clientName = t.descricao ? t.descricao.trim().toUpperCase() : 'OUTROS';
-                    customerSum[clientName] = (customerSum[clientName] || 0) + t.valor_nominal;
+            const erpRecords = window.EXECUTIVO_JLE_DATA?.records;
+            if (Array.isArray(erpRecords) && erpRecords.length > 0) {
+                const MONTH_TO_NUM = {
+                    'JANEIRO':'01','FEVEREIRO':'02','MARÇO':'03','ABRIL':'04',
+                    'MAIO':'05','JUNHO':'06','JULHO':'07','AGOSTO':'08',
+                    'SETEMBRO':'09','OUTUBRO':'10','NOVEMBRO':'11','DEZEMBRO':'12'
+                };
+                const filterMes = document.getElementById('filter-mes')?.value || 'ALL';
+                const filterUf = document.getElementById('filter-uf')?.value || 'ALL';
+                const dtInicio = document.getElementById('filter-data-inicio')?.value || '';
+                const dtFim = document.getElementById('filter-data-fim')?.value || '';
+                let targetPeriod = null;
+                if (filterMes !== 'ALL') {
+                    const parts = filterMes.split('/');
+                    const mNum = MONTH_TO_NUM[parts[0]];
+                    const yr = parts[1] || '2026';
+                    if (mNum) targetPeriod = `${yr}-${mNum}`;
                 }
-            });
+                erpRecords.forEach(r => {
+                    if (r.kind !== 'revenue') return;
+                    if (targetPeriod && r.period !== targetPeriod) return;
+                    if (filterUf !== 'ALL' && (r.uf || 'N/D').toUpperCase() !== filterUf.toUpperCase()) return;
+                    if (dtInicio && r.date < dtInicio) return;
+                    if (dtFim && r.date > dtFim) return;
+                    const clientName = r.customer ? r.customer.trim().toUpperCase() : 'OUTROS';
+                    if (activeCustomerFilter && clientName !== activeCustomerFilter) return;
+                    customerSum[clientName] = (customerSum[clientName] || 0) + (Number(r.value) || 0);
+                });
+            } else {
+                filteredTransactions.forEach(t => {
+                    if (t.is_transfer || t.categoria === 'Saldo Inicial') return;
+                    if (t.fluxo === 'Entrada' && t.categoria === 'Cobranças') {
+                        const clientName = t.descricao ? t.descricao.trim().toUpperCase() : 'OUTROS';
+                        customerSum[clientName] = (customerSum[clientName] || 0) + t.valor_nominal;
+                    }
+                });
+            }
             
             const sortedCustomers = Object.keys(customerSum)
                 .map(c => ({ name: c, value: customerSum[c] }))
@@ -8622,8 +8651,8 @@
                     onClick: (event, elements) => {
                         if (elements.length > 0) {
                             const elementIndex = elements[0].index;
-                            const clickedLabel = charts.customers.data.labels[elementIndex];
-                            toggleCustomerFilter(clickedLabel);
+                            const clickedCustomer = sortedCustomers[elementIndex]?.name || charts.customers.data.labels[elementIndex];
+                            toggleCustomerFilter(clickedCustomer);
                         }
                     },
                     plugins: {
