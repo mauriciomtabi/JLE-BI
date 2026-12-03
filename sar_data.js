@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-03 09:05:26
+// Dados SAR JLE Telecom - Gerado em: 2026-12-03 10:05:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1199,
-    "generated_at": "2026-12-03 09:05:26",
+    "generated_at": "2026-12-03 10:05:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -803,12 +803,12 @@ window.SAR_METADATA = {
         "total_classe_f": 491621.0
     },
     "medicao": {
-        "total_geral": 1685594.94,
-        "qtd_geral": 772,
+        "total_geral": 1689879.58,
+        "qtd_geral": 773,
         "total_medicao_enviada": 506084.75,
         "qtd_medicao_enviada": 179,
-        "total_finalizado": 175403.1,
-        "qtd_finalizado": 124,
+        "total_finalizado": 179687.74,
+        "qtd_finalizado": 125,
         "total_pedido_emitido": 1004107.09,
         "qtd_pedido_emitido": 469
     }
@@ -57123,7 +57123,7 @@ window.SAR_DATA = [
     "ano_medicao": "2026",
     "mes_medicao": "SETEMBRO",
     "mes_num_medicao": "09",
-    "status_medicao_grupo": "OUTROS",
+    "status_medicao_grupo": "FINALIZADO",
     "tem_medicao": true,
     "data_med_cad_wf": "2026-12-01",
     "data_med_cad_wf_fmt": "01/12/2026",
@@ -57137,10 +57137,10 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "MARÇO",
     "mes_num_entrega": "03",
-    "status": "MEDIÇÃO CONCLUÍDA",
+    "status": "FINALIZADO",
     "status_relatorio": "NÃO PRECISA",
     "status_medicao": "18/06/2026",
-    "status_obra": "Concluído Campo",
+    "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 2.0,
     "atraso_dias": 0,
@@ -83947,7 +83947,7 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "NOVEMBRO",
     "mes_num_entrega": "11",
-    "status": "RELATÓRIO",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
@@ -84058,7 +84058,7 @@ window.SAR_DATA = [
     "classe_f": "TALISOM -MAURICIO",
     "situacao": "102",
     "relatorio_foto": "78",
-    "servico": "FOI LANÇADO 78 METROS DE CABO DE 12 FO -6 ABERTURA E FECHAMENTO 1 CAIXA NOVA 9 FUSÃO 5 TESTE DE OTDR 2 DERIVAÇÃO",
+    "servico": "FOI LANÇADO 78 METROS DE CABO DE 12 FO -6 ABERTURA E FECHAMENTO 1 CAIXA NOVA 9 FUSÃO 5 TESTE DE OTDR 2 DERIVAÇÃO FOI LANÇADO 78 METROS DE CABO DE 12 FO",
     "data_entrada": "2026-11-24",
     "data_entrada_fmt": "24/11/2026",
     "data_inicio": "2026-11-24",
@@ -84268,7 +84268,7 @@ window.SAR_DATA = [
     "classe_f": "MARCOS EMILIANO",
     "situacao": "350",
     "relatorio_foto": "376",
-    "servico": "FEITO 2 ABERTURA E FECHAMENTO  E 8 FUSÃO  1 DERIVAÇÃO 1 CAIXA NOVA",
+    "servico": "FEITO 2 ABERTURA E FECHAMENTO  E 8 FUSÃO  1 DERIVAÇÃO 1 CAIXA NOVA  FOI LANÇADO 376 METROS DE CABO",
     "data_entrada": "2026-11-21",
     "data_entrada_fmt": "21/11/2026",
     "data_inicio": "2026-11-21",
