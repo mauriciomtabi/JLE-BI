@@ -69094,8 +69094,8 @@ const VEICULOS_DATA = [
     "model": "SIENA",
     "fuel": "GASOLINA COMUM",
     "fleet": "PROPRIA",
-    "km": 285913,
-    "kml": 7.85,
+    "km": 180063,
+    "kml": -2929.16,
     "transactionId": "1112508056"
   },
   {
@@ -72446,5 +72446,56 @@ const VEICULOS_DATA = [
     "km": 218595,
     "kml": 0.96,
     "transactionId": "1116184456"
+  },
+  {
+    "date": "2026-12-03 14:26:51",
+    "plate": "IRB3F50",
+    "driver": "ADRIANO SANTOS DE PROENCA",
+    "value": 300.0,
+    "uf": "PR",
+    "costCenter": "PR",
+    "month": "DEZEMBRO",
+    "liters": 42.92,
+    "vlLiter": 6.99,
+    "model": "SIENA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 180063,
+    "kml": 0.0,
+    "transactionId": "1116213144"
+  },
+  {
+    "date": "2026-12-03 14:33:48",
+    "plate": "QHJ5H03",
+    "driver": "ILMAR FONTES VIEIRA FILHO",
+    "value": 331.62,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 49.57,
+    "vlLiter": 6.69,
+    "model": "FIORINO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 211227,
+    "kml": 10.63,
+    "transactionId": "1116214606"
+  },
+  {
+    "date": "2026-12-03 15:37:22",
+    "plate": "ITW7E02",
+    "driver": "EVANDRO MARCOS RAIMUNDI",
+    "value": 1002.24,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 141.36,
+    "vlLiter": 7.09,
+    "model": "1718",
+    "fuel": "DIESEL S-10 COMUM",
+    "fleet": "PROPRIA",
+    "km": 259066,
+    "kml": 4.29,
+    "transactionId": "1116231832"
   }
 ];
