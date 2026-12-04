@@ -517,7 +517,7 @@ function toggleMduMacroStatusFilter(macro) {
     } else if (macro === 'Cancelado') {
         statusesToToggle = ['Cancelado', 'Cancelada'];
     } else {
-        statusesToToggle = ['1ª VISTORIA', '2ª VISTORIA', 'PROJETO', 'FUSÃO', 'MEDIÇÃO', 'RELATÓRIO', 'BAIXA', '1ª Vistoria', '2ª Vistoria', 'Vistoria'];
+        statusesToToggle = ['1ª VISTORIA', '2ª VISTORIA', 'PROJETO', 'FUSÃO', 'MEDIÇÃO', 'MEDIÇÃO ENVIADA', 'RELATÓRIO', 'BAIXA', '1ª Vistoria', '2ª Vistoria', 'Vistoria'];
     }
 
     const checkboxes = document.querySelectorAll('#mdu-multiselect-status-dropdown input[type="checkbox"]');
@@ -1244,7 +1244,7 @@ function renderMduTable() {
 
         if (statusUpper === 'FINALIZADO' || statusUpper === 'FINALIZADA') {
             badgeClass = 'mdu-badge-finalizado';
-        } else if (statusUpper === 'MEDIÇÃO') {
+        } else if (statusUpper === 'MEDIÇÃO' || statusUpper === 'MEDIÇÃO ENVIADA') {
             badgeClass = 'mdu-badge-medicao';
         } else if (statusUpper === 'CANCELADO' || statusUpper === 'CANCELADA') {
             badgeClass = 'mdu-badge-cancelado';
@@ -1616,7 +1616,7 @@ function mdu_getTileLayerUrl() {
 
 function getMduStatusCounts() {
     const counts = {};
-    const statuses = ['Finalizado', 'Medição', 'Relatório', 'Relatório HBOX', 'Cancelado', 'Pendência', 'Não Adequado', 'Pendências Claro'];
+    const statuses = ['Finalizado', 'Medição', 'Medição Enviada', 'Relatório', 'Relatório HBOX', 'Cancelado', 'Pendência', 'Não Adequado', 'Pendências Claro'];
     statuses.forEach(s => counts[s] = 0);
     
     mduFilteredData.forEach(r => {
@@ -1627,6 +1627,8 @@ function getMduStatusCounts() {
             counts['Cancelado']++;
         } else if (val === 'MEDIÇÃO') {
             counts['Medição']++;
+        } else if (val === 'MEDIÇÃO ENVIADA') {
+            counts['Medição Enviada']++;
         } else if (val === 'RELATÓRIO') {
             counts['Relatório']++;
         } else if (val === 'RELATÓRIO HBOX') {
@@ -1650,6 +1652,7 @@ function updateMduLegend() {
     const colors = {
         'Finalizado': '#2ed573',
         'Medição': '#ffa502',
+        'Medição Enviada': '#eccc68',
         'Relatório': '#a4b0be',
         'Relatório HBOX': '#747d8c',
         'Cancelado': '#ff4757',
@@ -1727,6 +1730,7 @@ function updateMduMap() {
         'CANCELADO': '#ff4757',
         'CANCELADA': '#ff4757',
         'MEDIÇÃO': '#ffa502',
+        'MEDIÇÃO ENVIADA': '#eccc68',
         'RELATÓRIO': '#a4b0be',
         'RELATÓRIO HBOX': '#747d8c',
         'PENDÊNCIA': '#ff9f43',
@@ -1928,7 +1932,7 @@ function getMduStatusBadgeClass(status) {
     const statusUpper = String(status || '').toUpperCase().trim();
     if (statusUpper === 'FINALIZADO' || statusUpper === 'FINALIZADA') {
         return 'mdu-badge-finalizado';
-    } else if (statusUpper === 'MEDIÇÃO') {
+    } else if (statusUpper === 'MEDIÇÃO' || statusUpper === 'MEDIÇÃO ENVIADA') {
         return 'mdu-badge-medicao';
     } else if (statusUpper === 'CANCELADO' || statusUpper === 'CANCELADA') {
         return 'mdu-badge-cancelado';

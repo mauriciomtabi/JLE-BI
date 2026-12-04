@@ -487,8 +487,14 @@ def map_status(row, ca):
         return "Cancelado"
     if raw in ("1ª VISTORIA", "1º VISTORIA", "1A VISTORIA"):
         return "1º Vistoria"
-    if raw in ("MEDICAO", "MEDIÇÃO", "AGUARDANDO_WF"):
+    if raw == "AGUARDANDO_WF":
+        return "Medição Enviada"
+    if raw in ("MEDICAO", "MEDIÇÃO"):
         return "Medição"
+    if raw == "FINALIZADO":
+        return "Finalizado"
+    if raw == "PENDENCIA_CLARO":
+        return "Pendências Claro"
     if raw == "PENDENCIA_REVISITA":
         if orig.lower() in ("pendência", "pendencia") or ca.get("motivo_pendencia") or ca.get("tem_sar") is False:
             return "Pendência"
