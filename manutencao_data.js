@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-04 14:15:08",
+  "generated_at": "2026-12-04 15:15:09",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -77284,7 +77284,7 @@
       1,
       1,
       6,
-      1441.04,
+      4047.44,
       10,
       0,
       "-",
@@ -78850,7 +78850,7 @@
       1,
       1,
       6,
-      1257.98,
+      1981.98,
       10,
       0,
       "-",
@@ -93534,7 +93534,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5553320.82
+        total_medido: 5556651.22
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
