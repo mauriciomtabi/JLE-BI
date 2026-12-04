@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-04 16:05:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-04 16:45:31
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1208,
-    "generated_at": "2026-12-04 16:05:27",
+    "generated_at": "2026-12-04 16:45:31",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -85249,10 +85249,10 @@ window.SAR_DATA = [
     "endereco": "AV BRASILIANO INDIO DE MORAES-Viela 2, 412",
     "caixa_mdu": "SPEAA.031.M040",
     "classe_l": "",
-    "classe_f": "MAURICIO",
+    "classe_f": "LUCAS HOBERT",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "",
+    "servico": "3 ABERTURA E FECHAMENTO 2 FUSÃO  2 TESTE OTDR",
     "data_entrada": null,
     "data_entrada_fmt": "-",
     "data_inicio": null,
