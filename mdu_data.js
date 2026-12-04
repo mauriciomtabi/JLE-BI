@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 10:31:26
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 11:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-04 10:31:26",
+    "generated_at": "2026-12-04 11:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 225,
-    "geocoded_new": 9
+    "total_rows": 226,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -6513,9 +6513,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "7032255720",
         "area": "CNTAC",
-        "node": "CNTAC",
+        "node": "CNTAMA",
         "caixa_m": "CNTAC.013.M020",
         "hps": 10,
         "data_adicio": "01/12/2026",
@@ -7203,8 +7203,40 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0378864,
-        "lng": -51.1827392,
+        "lat": -29.8316149,
+        "lng": -51.1262934,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-239",
+        "endereco": "RUA MARECHAL DEODORO 361",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.035.M020",
+        "hps": 14,
+        "data_adicio": "04/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "04/12/2026",
+        "segunda_visita": "04/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "04/12/2026",
+        "data_fusao": "",
+        "data_baixa": "04/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "04/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7657823,
+        "lng": -52.341919,
         "geocodificado": true
     }
 ];
