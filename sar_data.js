@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-04 16:45:31
+// Dados SAR JLE Telecom - Gerado em: 2026-12-04 17:05:27
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1208,
-    "generated_at": "2026-12-04 16:45:31",
+    "generated_at": "2026-12-04 17:05:27",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -803,8 +803,8 @@ window.SAR_METADATA = {
     "financeiro": {
         "total_terceiros": 847988.6,
         "total_previa_medicao": 1430768.95,
-        "total_classe_l": 351162.45,
-        "total_classe_f": 496826.15
+        "total_classe_l": 351941.1,
+        "total_classe_f": 496047.5
     },
     "medicao": {
         "total_geral": 1677443.39,
@@ -85249,7 +85249,7 @@ window.SAR_DATA = [
     "endereco": "AV BRASILIANO INDIO DE MORAES-Viela 2, 412",
     "caixa_mdu": "SPEAA.031.M040",
     "classe_l": "",
-    "classe_f": "LUCAS HOBERT",
+    "classe_f": "",
     "situacao": "",
     "relatorio_foto": "",
     "servico": "3 ABERTURA E FECHAMENTO 2 FUSÃO  2 TESTE OTDR",
@@ -85291,8 +85291,8 @@ window.SAR_DATA = [
     "total_terceiros": 1134.65,
     "previa_medicao": 1393.3,
     "valor_medicao": 0.0,
-    "valor_classe_l": 0.0,
-    "valor_classe_f": 1134.65,
+    "valor_classe_l": 778.65,
+    "valor_classe_f": 356.0,
     "itens_l_resumo": "2.15 CB ESP: 537m",
     "itens_f_resumo": "3.11 CX EM: 1 un, 3.15 AB/FE: 3 un, 3.13 FUS/EME: 4 un, 3.12 DER/INS: 1 un",
     "lpu_itens": {
