@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 18:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 19:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-04 18:00:09",
+    "generated_at": "2026-12-04 19:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 228,
+    "total_rows": 229,
     "geocoded_new": 1
 };
 
@@ -7272,14 +7272,14 @@ window.MDU_DATA = [
         "geocodificado": true
     },
     {
-        "os": "CAMPO-656015",
+        "os": "MDU_RS-241",
         "endereco": "RUA GOMES CARNEIRO 2233",
         "cidade": "PELOTAS",
         "cluster": "PAE",
         "aging": "0",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "1º Vistoria",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
         "area": "CNTAC",
@@ -7289,18 +7289,50 @@ window.MDU_DATA = [
         "data_adicio": "04/12/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "04/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "04/12/2026",
         "obs_vistoria": "",
         "data_interna": "",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "04/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "04/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
         "lat": -31.7744774,
         "lng": -52.3468064,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-242",
+        "endereco": "RUA GOMES CARNEIRO 2241",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.035.M010",
+        "hps": null,
+        "data_adicio": "04/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "04/12/2026",
+        "segunda_visita": "04/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "04/12/2026",
+        "data_fusao": "",
+        "data_baixa": "04/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "04/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0741632,
+        "lng": -51.2105511,
         "geocodificado": true
     }
 ];
