@@ -1,12 +1,12 @@
 // Dados Consolidados de Parcelamentos Tributários JLE Telecom
-// Gerado automaticamente pelo pipeline ETL em 03/12/2026 08:33:17
+// Gerado automaticamente pelo pipeline ETL em 04/12/2026 08:33:14
 // Planilha de origem modificada em: 30/11/2026 18:08:02
 
 window.PARCELAMENTOS_DATA = {
   "metadata": {
     "source_file": "Cópia de Controle parcelamentos JLE_Atualizada_BI.xlsx",
     "source_modified_at": "30/11/2026 18:08:02",
-    "generated_at": "03/12/2026 08:33:17",
+    "generated_at": "04/12/2026 08:33:14",
     "reference_position": "Novembro/2026"
   },
   "overview": {},
