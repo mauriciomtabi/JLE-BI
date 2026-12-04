@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-04 09:15:08",
+  "generated_at": "2026-12-04 10:15:08",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -71848,11 +71848,11 @@
       1,
       1,
       1,
-      4145.34,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -72871,7 +72871,7 @@
       21,
       1,
       "05/11/2026",
-      1,
+      2,
       1,
       1,
       2908.34,
@@ -72892,11 +72892,11 @@
       1,
       2,
       1,
-      328.9,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -72946,11 +72946,11 @@
       1,
       2,
       1,
-      328.9,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -72964,11 +72964,11 @@
       1,
       1,
       1,
-      328.9,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -74278,11 +74278,11 @@
       1,
       1,
       1,
-      4024.88,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -74296,11 +74296,11 @@
       1,
       1,
       1,
-      3306.69,
+      0.0,
       10,
-      0,
+      2,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -93534,7 +93534,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5540260.17
+        total_medido: 5527796.56
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
