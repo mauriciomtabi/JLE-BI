@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 14:55:53
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 15:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-04 14:55:53",
+    "generated_at": "2026-12-04 15:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 227,
     "geocoded_new": 0
@@ -6795,15 +6795,15 @@ window.MDU_DATA = [
         "os": "MDU_RS-224",
         "endereco": "RUA GENERAL TELLES 861",
         "cidade": "PELOTAS",
-        "cluster": "PAE",
+        "cluster": "PLT",
         "aging": "2",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610586695",
         "area": "CNTAC",
-        "node": "CNTAC",
+        "node": "CNTAA",
         "caixa_m": "CNTAC.035.M050",
         "hps": 54,
         "data_adicio": "02/12/2026",
