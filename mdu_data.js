@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 11:46:33
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 12:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-04 11:46:33",
+    "generated_at": "2026-12-04 12:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 227,
-    "geocoded_new": 1
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -6699,15 +6699,15 @@ window.MDU_DATA = [
         "os": "MDU_RS-221",
         "endereco": "AV VISCONDE DA GRAÇA 392",
         "cidade": "PELOTAS",
-        "cluster": "PAE",
+        "cluster": "PLT",
         "aging": "2",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
-        "cod_imovel": "",
+        "status": "Medição",
+        "prog": 90.0,
+        "cod_imovel": "610667311",
         "area": "CNTAC 013",
-        "node": "CNTAC 013",
+        "node": "CNTAMA",
         "caixa_m": "CNTAC 013.M020",
         "hps": 8,
         "data_adicio": "02/12/2026",
@@ -6720,11 +6720,11 @@ window.MDU_DATA = [
         "data_baixa": "02/12/2026",
         "obs_baixa": "",
         "data_relatorio": "02/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-04T14:58:03.771Z",
+        "valor_medicao": 1006.65,
         "valor_repasse": 0.0,
-        "lat": -31.7756741,
-        "lng": -52.3571102,
+        "lat": -30.1663323,
+        "lng": -51.4007044,
         "geocodificado": true
     },
     {
@@ -7235,8 +7235,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7657823,
-        "lng": -52.341919,
+        "lat": -30.1663272,
+        "lng": -51.4007134,
         "geocodificado": true
     },
     {
@@ -7247,7 +7247,7 @@ window.MDU_DATA = [
         "aging": "0",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
         "area": "JBOAA",
@@ -7257,13 +7257,13 @@ window.MDU_DATA = [
         "data_adicio": "04/12/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "04/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "04/12/2026",
         "obs_vistoria": "",
         "data_interna": "04/12/2026",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "04/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "04/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
