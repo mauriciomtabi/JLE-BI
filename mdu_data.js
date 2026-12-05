@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-05 12:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-05 13:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-05 12:00:09",
+    "generated_at": "2026-12-05 13:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 230,
-    "geocoded_new": 0
+    "total_rows": 232,
+    "geocoded_new": 6
 };
 
 window.MDU_DATA = [
@@ -7365,6 +7365,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0382674,
         "lng": -51.1092895,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-244",
+        "endereco": "RUA BRASILIANO ÍNDIO DE MORAIS 412",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "SPEAA",
+        "node": "SPEAA",
+        "caixa_m": "SPEAA.031.M040",
+        "hps": null,
+        "data_adicio": "05/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "05/12/2026",
+        "segunda_visita": "05/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "05/12/2026",
+        "data_fusao": "",
+        "data_baixa": "05/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "05/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0112694,
+        "lng": -51.1751379,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-245",
+        "endereco": "RUA MARECHAL DEODORO 300",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.035.M010",
+        "hps": null,
+        "data_adicio": "05/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "05/12/2026",
+        "segunda_visita": "05/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "05/12/2026",
+        "data_fusao": "",
+        "data_baixa": "05/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "05/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7692646,
+        "lng": -52.3452136,
         "geocodificado": true
     }
 ];
