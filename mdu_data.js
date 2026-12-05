@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-05 13:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-05 14:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-05 13:00:09",
+    "generated_at": "2026-12-05 14:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 232,
-    "geocoded_new": 6
+    "total_rows": 233,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -7429,6 +7429,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7692646,
         "lng": -52.3452136,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-246",
+        "endereco": "RUA MARECHAL DEODORO 320",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.035.M010",
+        "hps": 20,
+        "data_adicio": "05/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "05/12/2026",
+        "segunda_visita": "05/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "05/12/2026",
+        "data_fusao": "",
+        "data_baixa": "05/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "05/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7751684,
+        "lng": -52.3475933,
         "geocodificado": true
     }
 ];
