@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 20:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-04 21:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-04 20:00:09",
+    "generated_at": "2026-12-04 21:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 229,
-    "geocoded_new": 0
+    "total_rows": 230,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -7333,6 +7333,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0741632,
         "lng": -51.2105511,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-243",
+        "endereco": "PROTÁSIO ALVES 2365",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "JBOAA",
+        "node": "JBOAA",
+        "caixa_m": "JBOAA.061.M010",
+        "hps": null,
+        "data_adicio": "04/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "04/12/2026",
+        "segunda_visita": "04/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "04/12/2026",
+        "data_fusao": "",
+        "data_baixa": "04/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "04/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0382674,
+        "lng": -51.1092895,
         "geocodificado": true
     }
 ];
