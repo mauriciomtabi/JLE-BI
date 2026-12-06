@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-06 16:05:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-06 16:45:30
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1211,
-    "generated_at": "2026-12-06 16:05:27",
+    "generated_at": "2026-12-06 16:45:30",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -83650,7 +83650,7 @@ window.SAR_DATA = [
     "classe_f": "MARCIO ALVES",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "",
+    "servico": "03 ABERTURA/FECHAMENTO\n01 INSTALAÇÃO DE SPLITER\n06 FUSÕES \n12 TESTE DE POTENCIA",
     "data_entrada": "2026-11-25",
     "data_entrada_fmt": "25/11/2026",
     "data_inicio": "2026-11-25",
