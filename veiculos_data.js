@@ -72837,5 +72837,39 @@ const VEICULOS_DATA = [
     "km": 104600,
     "kml": 37.48,
     "transactionId": "1116652229"
+  },
+  {
+    "date": "2026-12-06 14:54:05",
+    "plate": "QNZ1F16",
+    "driver": "EVERSON LUIS DOS SANTOS",
+    "value": 288.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 43.05,
+    "vlLiter": 6.69,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 185960,
+    "kml": 9.78,
+    "transactionId": "1116746892"
+  },
+  {
+    "date": "2026-12-06 16:14:50",
+    "plate": "QNZ1F23",
+    "driver": "WESLEY DA ROSA",
+    "value": 296.63,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 48.94,
+    "vlLiter": 6.06,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 134891,
+    "kml": 10.97,
+    "transactionId": "1116753342"
   }
 ];
