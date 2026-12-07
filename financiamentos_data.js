@@ -1,8 +1,8 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 07/12/2026 11:16:48
+// Gerado automaticamente em 07/12/2026 13:33:19
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "07/12/2026 11:16:48",
+    "generated_at": "07/12/2026 13:33:19",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 14
   },
@@ -16,28 +16,17 @@ window.FINANCIAMENTOS_DATA = {
     "pct_quitado": 10.7,
     "compromisso_mensal": 277455.26,
     "proxima_parcela": {
-      "contrato_id": "fin_corolla_aldair",
-      "contrato_nome": "Corolla Aldair",
-      "categoria": "Veículos",
-      "instituicao": "Financeira / Banco",
-      "numero": 1,
+      "contrato_id": "sicoob_maq2",
+      "contrato_nome": "2ª Perfuratriz Sicoob",
+      "categoria": "Máquinas",
+      "instituicao": "SICOOB",
+      "numero": 7,
       "tipo": "Mensal",
-      "vencimento": "28/11/2026",
-      "vencimento_iso": "2026-11-28",
-      "prestacao": 2128.65
+      "vencimento": "30/11/2026",
+      "vencimento_iso": "2026-11-30",
+      "prestacao": 32126.34
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "fin_corolla_aldair",
-        "contrato_nome": "Corolla Aldair",
-        "categoria": "Veículos",
-        "instituicao": "Financeira / Banco",
-        "numero": 1,
-        "tipo": "Mensal",
-        "vencimento": "28/11/2026",
-        "vencimento_iso": "2026-11-28",
-        "prestacao": 2128.65
-      },
       {
         "contrato_id": "sicoob_maq2",
         "contrato_nome": "2ª Perfuratriz Sicoob",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "27/12/2026",
         "vencimento_iso": "2026-12-27",
         "prestacao": 10891.3
+      },
+      {
+        "contrato_id": "senff_2953975",
+        "contrato_nome": "1ª Perfuratriz Senff (PEAC)",
+        "categoria": "Máquinas",
+        "instituicao": "Banco Senff",
+        "numero": 15,
+        "tipo": "Mensal",
+        "vencimento": "28/12/2026",
+        "vencimento_iso": "2026-12-28",
+        "prestacao": 15251.72
       }
     ],
     "por_categoria": {
@@ -214,9 +214,9 @@ window.FINANCIAMENTOS_DATA = {
       },
       {
         "ano": 2026,
-        "total_previsto": 1707029.52,
+        "total_previsto": 1704900.87,
         "total_pago": 1450545.7,
-        "total_pendente": 311807.42
+        "total_pendente": 309678.77
       },
       {
         "ano": 2027,
@@ -238,9 +238,9 @@ window.FINANCIAMENTOS_DATA = {
       },
       {
         "ano": 2030,
-        "total_previsto": 2287147.14,
+        "total_previsto": 2289275.79,
         "total_pago": 0.0,
-        "total_pendente": 2287147.14
+        "total_pendente": 2289275.79
       },
       {
         "ano": 2031,
@@ -411,11 +411,11 @@ window.FINANCIAMENTOS_DATA = {
         "competencia": "11/2026",
         "ano": 2026,
         "mes": 11,
-        "total_previsto": 208469.94,
+        "total_previsto": 206341.29,
         "total_pago": 183832.02,
-        "total_pendente": 34254.99,
+        "total_pendente": 32126.34,
         "maquinas": 118334.99,
-        "veiculos": 21829.39,
+        "veiculos": 19700.74,
         "imoveis": 68305.56
       },
       {
@@ -987,11 +987,11 @@ window.FINANCIAMENTOS_DATA = {
         "competencia": "11/2030",
         "ano": 2030,
         "mes": 11,
-        "total_previsto": 86630.65,
+        "total_previsto": 88759.3,
         "total_pago": 0.0,
-        "total_pendente": 86630.65,
+        "total_pendente": 88759.3,
         "maquinas": 70607.91,
-        "veiculos": 16022.74,
+        "veiculos": 18151.39,
         "imoveis": 0.0
       },
       {
@@ -13038,8 +13038,8 @@ window.FINANCIAMENTOS_DATA = {
       "contrato": "Corolla Aldair",
       "produto": "Veículo",
       "sistema": "Tabela PRICE",
-      "data_operacao": "28/11/2026",
-      "vencimento_final": "28/10/2030",
+      "data_operacao": "28/12/2026",
+      "vencimento_final": "28/11/2030",
       "valor_financiado": 67616.47,
       "valor_liquido": 67616.47,
       "taxa_mensal": 1.83,
@@ -13053,22 +13053,6 @@ window.FINANCIAMENTOS_DATA = {
       "parcelas": [
         {
           "numero": 1,
-          "tipo": "Mensal",
-          "vencimento": "28/11/2026",
-          "vencimento_iso": "2026-11-28",
-          "mes_ano": "11/2026",
-          "ano": 2026,
-          "prestacao": 2128.65,
-          "juros": 0.0,
-          "amortizacao": 0.0,
-          "saldo_devedor": 2128.65,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0
-        },
-        {
-          "numero": 2,
           "tipo": "Mensal",
           "vencimento": "28/12/2026",
           "vencimento_iso": "2026-12-28",
@@ -13084,7 +13068,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 3,
+          "numero": 2,
           "tipo": "Mensal",
           "vencimento": "28/01/2027",
           "vencimento_iso": "2027-01-28",
@@ -13100,7 +13084,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 4,
+          "numero": 3,
           "tipo": "Mensal",
           "vencimento": "28/02/2027",
           "vencimento_iso": "2027-02-28",
@@ -13116,7 +13100,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 5,
+          "numero": 4,
           "tipo": "Mensal",
           "vencimento": "28/03/2027",
           "vencimento_iso": "2027-03-28",
@@ -13132,7 +13116,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 6,
+          "numero": 5,
           "tipo": "Mensal",
           "vencimento": "28/04/2027",
           "vencimento_iso": "2027-04-28",
@@ -13148,7 +13132,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 7,
+          "numero": 6,
           "tipo": "Mensal",
           "vencimento": "28/05/2027",
           "vencimento_iso": "2027-05-28",
@@ -13164,7 +13148,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 8,
+          "numero": 7,
           "tipo": "Mensal",
           "vencimento": "28/06/2027",
           "vencimento_iso": "2027-06-28",
@@ -13180,7 +13164,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 9,
+          "numero": 8,
           "tipo": "Mensal",
           "vencimento": "28/07/2027",
           "vencimento_iso": "2027-07-28",
@@ -13196,7 +13180,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 10,
+          "numero": 9,
           "tipo": "Mensal",
           "vencimento": "28/08/2027",
           "vencimento_iso": "2027-08-28",
@@ -13212,7 +13196,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 11,
+          "numero": 10,
           "tipo": "Mensal",
           "vencimento": "28/09/2027",
           "vencimento_iso": "2027-09-28",
@@ -13228,7 +13212,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 12,
+          "numero": 11,
           "tipo": "Mensal",
           "vencimento": "28/10/2027",
           "vencimento_iso": "2027-10-28",
@@ -13244,7 +13228,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 13,
+          "numero": 12,
           "tipo": "Mensal",
           "vencimento": "28/11/2027",
           "vencimento_iso": "2027-11-28",
@@ -13260,7 +13244,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 14,
+          "numero": 13,
           "tipo": "Mensal",
           "vencimento": "28/12/2027",
           "vencimento_iso": "2027-12-28",
@@ -13276,7 +13260,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 15,
+          "numero": 14,
           "tipo": "Mensal",
           "vencimento": "28/01/2028",
           "vencimento_iso": "2028-01-28",
@@ -13292,7 +13276,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 16,
+          "numero": 15,
           "tipo": "Mensal",
           "vencimento": "28/02/2028",
           "vencimento_iso": "2028-02-28",
@@ -13308,7 +13292,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 17,
+          "numero": 16,
           "tipo": "Mensal",
           "vencimento": "28/03/2028",
           "vencimento_iso": "2028-03-28",
@@ -13324,7 +13308,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 18,
+          "numero": 17,
           "tipo": "Mensal",
           "vencimento": "28/04/2028",
           "vencimento_iso": "2028-04-28",
@@ -13340,7 +13324,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 19,
+          "numero": 18,
           "tipo": "Mensal",
           "vencimento": "28/05/2028",
           "vencimento_iso": "2028-05-28",
@@ -13356,7 +13340,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 20,
+          "numero": 19,
           "tipo": "Mensal",
           "vencimento": "28/06/2028",
           "vencimento_iso": "2028-06-28",
@@ -13372,7 +13356,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 21,
+          "numero": 20,
           "tipo": "Mensal",
           "vencimento": "28/07/2028",
           "vencimento_iso": "2028-07-28",
@@ -13388,7 +13372,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 22,
+          "numero": 21,
           "tipo": "Mensal",
           "vencimento": "28/08/2028",
           "vencimento_iso": "2028-08-28",
@@ -13404,7 +13388,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 23,
+          "numero": 22,
           "tipo": "Mensal",
           "vencimento": "28/09/2028",
           "vencimento_iso": "2028-09-28",
@@ -13420,7 +13404,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 24,
+          "numero": 23,
           "tipo": "Mensal",
           "vencimento": "28/10/2028",
           "vencimento_iso": "2028-10-28",
@@ -13436,7 +13420,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 25,
+          "numero": 24,
           "tipo": "Mensal",
           "vencimento": "28/11/2028",
           "vencimento_iso": "2028-11-28",
@@ -13452,7 +13436,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 26,
+          "numero": 25,
           "tipo": "Mensal",
           "vencimento": "28/12/2028",
           "vencimento_iso": "2028-12-28",
@@ -13468,7 +13452,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 27,
+          "numero": 26,
           "tipo": "Mensal",
           "vencimento": "28/01/2029",
           "vencimento_iso": "2029-01-28",
@@ -13484,7 +13468,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 28,
+          "numero": 27,
           "tipo": "Mensal",
           "vencimento": "28/02/2029",
           "vencimento_iso": "2029-02-28",
@@ -13500,7 +13484,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 29,
+          "numero": 28,
           "tipo": "Mensal",
           "vencimento": "28/03/2029",
           "vencimento_iso": "2029-03-28",
@@ -13516,7 +13500,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 30,
+          "numero": 29,
           "tipo": "Mensal",
           "vencimento": "28/04/2029",
           "vencimento_iso": "2029-04-28",
@@ -13532,7 +13516,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 31,
+          "numero": 30,
           "tipo": "Mensal",
           "vencimento": "28/05/2029",
           "vencimento_iso": "2029-05-28",
@@ -13548,7 +13532,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 32,
+          "numero": 31,
           "tipo": "Mensal",
           "vencimento": "28/06/2029",
           "vencimento_iso": "2029-06-28",
@@ -13564,7 +13548,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 33,
+          "numero": 32,
           "tipo": "Mensal",
           "vencimento": "28/07/2029",
           "vencimento_iso": "2029-07-28",
@@ -13580,7 +13564,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 34,
+          "numero": 33,
           "tipo": "Mensal",
           "vencimento": "28/08/2029",
           "vencimento_iso": "2029-08-28",
@@ -13596,7 +13580,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 35,
+          "numero": 34,
           "tipo": "Mensal",
           "vencimento": "28/09/2029",
           "vencimento_iso": "2029-09-28",
@@ -13612,7 +13596,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 36,
+          "numero": 35,
           "tipo": "Mensal",
           "vencimento": "28/10/2029",
           "vencimento_iso": "2029-10-28",
@@ -13628,7 +13612,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 37,
+          "numero": 36,
           "tipo": "Mensal",
           "vencimento": "28/11/2029",
           "vencimento_iso": "2029-11-28",
@@ -13644,7 +13628,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 38,
+          "numero": 37,
           "tipo": "Mensal",
           "vencimento": "28/12/2029",
           "vencimento_iso": "2029-12-28",
@@ -13660,7 +13644,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 39,
+          "numero": 38,
           "tipo": "Mensal",
           "vencimento": "28/01/2030",
           "vencimento_iso": "2030-01-28",
@@ -13676,7 +13660,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 40,
+          "numero": 39,
           "tipo": "Mensal",
           "vencimento": "28/02/2030",
           "vencimento_iso": "2030-02-28",
@@ -13692,7 +13676,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 41,
+          "numero": 40,
           "tipo": "Mensal",
           "vencimento": "28/03/2030",
           "vencimento_iso": "2030-03-28",
@@ -13708,7 +13692,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 42,
+          "numero": 41,
           "tipo": "Mensal",
           "vencimento": "28/04/2030",
           "vencimento_iso": "2030-04-28",
@@ -13724,7 +13708,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 43,
+          "numero": 42,
           "tipo": "Mensal",
           "vencimento": "28/05/2030",
           "vencimento_iso": "2030-05-28",
@@ -13740,7 +13724,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 44,
+          "numero": 43,
           "tipo": "Mensal",
           "vencimento": "28/06/2030",
           "vencimento_iso": "2030-06-28",
@@ -13756,7 +13740,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 45,
+          "numero": 44,
           "tipo": "Mensal",
           "vencimento": "28/07/2030",
           "vencimento_iso": "2030-07-28",
@@ -13772,7 +13756,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 46,
+          "numero": 45,
           "tipo": "Mensal",
           "vencimento": "28/08/2030",
           "vencimento_iso": "2030-08-28",
@@ -13788,7 +13772,7 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 47,
+          "numero": 46,
           "tipo": "Mensal",
           "vencimento": "28/09/2030",
           "vencimento_iso": "2030-09-28",
@@ -13804,11 +13788,27 @@ window.FINANCIAMENTOS_DATA = {
           "diferenca": 0.0
         },
         {
-          "numero": 48,
+          "numero": 47,
           "tipo": "Mensal",
           "vencimento": "28/10/2030",
           "vencimento_iso": "2030-10-28",
           "mes_ano": "10/2030",
+          "ano": 2030,
+          "prestacao": 2128.65,
+          "juros": 0.0,
+          "amortizacao": 0.0,
+          "saldo_devedor": 2128.65,
+          "status": "Pendente",
+          "data_pagamento": "",
+          "valor_pago": 0.0,
+          "diferenca": 0.0
+        },
+        {
+          "numero": 48,
+          "tipo": "Mensal",
+          "vencimento": "28/11/2030",
+          "vencimento_iso": "2030-11-28",
+          "mes_ano": "11/2030",
           "ano": 2030,
           "prestacao": 2128.65,
           "juros": 0.0,
