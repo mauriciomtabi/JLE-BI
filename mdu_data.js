@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 07:00:08
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 08:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-07 07:00:08",
+    "generated_at": "2026-12-07 08:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 235,
     "geocoded_new": 0
@@ -6673,9 +6673,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "6106618956",
         "area": "SANAA",
-        "node": "SANAA",
+        "node": "SANALC",
         "caixa_m": "SANAA.085.M030",
         "hps": 6,
         "data_adicio": "02/12/2026",
