@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-07 09:05:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-07 10:05:27
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1211,
-    "generated_at": "2026-12-07 09:05:27",
+    "generated_at": "2026-12-07 10:05:27",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -54267,8 +54267,8 @@ window.SAR_DATA = [
     "mes_num_medicao": "05",
     "status_medicao_grupo": "OUTROS",
     "tem_medicao": true,
-    "data_med_cad_wf": "2026-12-06",
-    "data_med_cad_wf_fmt": "06/12/2026",
+    "data_med_cad_wf": "2026-12-07",
+    "data_med_cad_wf_fmt": "07/12/2026",
     "num_wf": "5861483",
     "status_wf": "",
     "competencia": "DEZEMBRO/2025",
@@ -61827,8 +61827,8 @@ window.SAR_DATA = [
     "mes_num_medicao": "09",
     "status_medicao_grupo": "OUTROS",
     "tem_medicao": true,
-    "data_med_cad_wf": "2026-12-03",
-    "data_med_cad_wf_fmt": "03/12/2026",
+    "data_med_cad_wf": "2026-12-04",
+    "data_med_cad_wf_fmt": "04/12/2026",
     "num_wf": "5861422",
     "status_wf": "",
     "competencia": "MAIO/2026",
@@ -76247,8 +76247,8 @@ window.SAR_DATA = [
     "mes_num_medicao": "10",
     "status_medicao_grupo": "OUTROS",
     "tem_medicao": true,
-    "data_med_cad_wf": "2026-12-03",
-    "data_med_cad_wf_fmt": "03/12/2026",
+    "data_med_cad_wf": "2026-12-04",
+    "data_med_cad_wf_fmt": "04/12/2026",
     "num_wf": "5861459",
     "status_wf": "",
     "competencia": "SETEMBRO/2026",
@@ -83679,7 +83679,7 @@ window.SAR_DATA = [
     "ano_entrega": "NÃO INFORMADO",
     "mes_entrega": "NÃO INFORMADO",
     "mes_num_entrega": "",
-    "status": "EM ANDAMENTO",
+    "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
