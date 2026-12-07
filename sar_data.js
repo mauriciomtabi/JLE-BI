@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-07 11:05:26
+// Dados SAR JLE Telecom - Gerado em: 2026-12-07 12:05:27
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1211,
-    "generated_at": "2026-12-07 11:05:26",
+    "generated_at": "2026-12-07 12:05:27",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -809,10 +809,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 850521.05,
-        "total_previa_medicao": 1435205.91,
+        "total_terceiros": 850815.05,
+        "total_previa_medicao": 1435839.93,
         "total_classe_l": 351932.4,
-        "total_classe_f": 498588.65
+        "total_classe_f": 498882.65
     },
     "medicao": {
         "total_geral": 1674694.7,
@@ -83580,7 +83580,7 @@ window.SAR_DATA = [
     "classe_f": "MARCOS EMILIANO",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "",
+    "servico": "2 ABERTURA E FECHAMENTO 2 FUSÃO",
     "data_entrada": "2026-11-26",
     "data_entrada_fmt": "26/11/2026",
     "data_inicio": "2026-11-26",
@@ -83655,10 +83655,10 @@ window.SAR_DATA = [
     "data_entrada_fmt": "25/11/2026",
     "data_inicio": "2026-11-25",
     "data_inicio_fmt": "25/11/2026",
-    "data_previsao": null,
-    "data_previsao_fmt": "-",
-    "data_entrega": null,
-    "data_entrega_fmt": "-",
+    "data_previsao": "2026-11-26",
+    "data_previsao_fmt": "26/11/2026",
+    "data_entrega": "2026-11-26",
+    "data_entrega_fmt": "26/11/2026",
     "data_medicao": null,
     "data_medicao_fmt": "-",
     "competencia_medicao": "Sem Data",
@@ -83675,24 +83675,24 @@ window.SAR_DATA = [
     "ano": "2026",
     "mes": "NOVEMBRO",
     "mes_num": "11",
-    "competencia_entrega": "NÃO INFORMADO",
-    "ano_entrega": "NÃO INFORMADO",
-    "mes_entrega": "NÃO INFORMADO",
-    "mes_num_entrega": "",
+    "competencia_entrega": "NOVEMBRO/2026",
+    "ano_entrega": "2026",
+    "mes_entrega": "NOVEMBRO",
+    "mes_num_entrega": "11",
     "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
-    "prazo": "ATRASADO",
-    "tempo_dias": 8.0,
-    "atraso_dias": 5.0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "prazo": "NO PRAZO",
+    "tempo_dias": 1.0,
+    "atraso_dias": 0,
+    "total_terceiros": 294.0,
+    "previa_medicao": 634.02,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 294.0,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 6 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -83701,8 +83701,8 @@ window.SAR_DATA = [
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
+      "q_315": 3.0,
+      "q_313": 6.0,
       "q_314": 0.0,
       "q_312": 0.0
     }
