@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-07 17:05:29
+// Dados SAR JLE Telecom - Gerado em: 2026-12-07 18:05:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1211,
-    "generated_at": "2026-12-07 17:05:29",
+    "generated_at": "2026-12-07 18:05:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -809,10 +809,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 851349.55,
-        "total_previa_medicao": 1436947.17,
+        "total_terceiros": 851794.55,
+        "total_previa_medicao": 1437854.12,
         "total_classe_l": 351932.4,
-        "total_classe_f": 499417.15
+        "total_classe_f": 499862.15
     },
     "medicao": {
         "total_geral": 1609865.52,
@@ -83336,13 +83336,13 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "total_terceiros": 267.0,
+    "previa_medicao": 544.17,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 267.0,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 3 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -83351,8 +83351,8 @@ window.SAR_DATA = [
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
+      "q_315": 3.0,
+      "q_313": 3.0,
       "q_314": 0.0,
       "q_312": 0.0
     }
@@ -83406,13 +83406,13 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 1.0,
     "atraso_dias": 0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "total_terceiros": 178.0,
+    "previa_medicao": 362.78,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 178.0,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 2 un, 3.13 FUS/EME: 2 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -83421,8 +83421,8 @@ window.SAR_DATA = [
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
+      "q_315": 2.0,
+      "q_313": 2.0,
       "q_314": 0.0,
       "q_312": 0.0
     }
@@ -83539,7 +83539,7 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "NOVEMBRO",
     "mes_num_entrega": "11",
-    "status": "EM MEDIÇÃO",
+    "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
