@@ -72871,5 +72871,39 @@ const VEICULOS_DATA = [
     "km": 134891,
     "kml": 10.97,
     "transactionId": "1116753342"
+  },
+  {
+    "date": "2026-12-06 19:59:07",
+    "plate": "AFR9H26",
+    "driver": "VINICIUS PEREIRA MARQUES",
+    "value": 306.03,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 51.09,
+    "vlLiter": 5.99,
+    "model": "NOVA SAVEIRO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 145738,
+    "kml": 9.65,
+    "transactionId": "1116770364"
+  },
+  {
+    "date": "2026-12-07 07:34:12",
+    "plate": "RMR8362",
+    "driver": "CAUA DIAS OLICHESKI DA SILVA",
+    "value": 330.28,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 52.76,
+    "vlLiter": 6.26,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 205461,
+    "kml": 10.63,
+    "transactionId": "1116807733"
   }
 ];
