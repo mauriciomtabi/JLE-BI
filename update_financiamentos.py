@@ -246,7 +246,7 @@ def extract_generic_contract(folder, fname, empresa="JLE"):
     if any(k in lower_fname for k in ["corolla", "carro", "veiculo", "veículo", "caminhao", "caminhão", "daf", "mko", "van", "fiat", "strada", "hilux", "fluence", "auto"]):
         categoria = "Veículos"
         produto_default = "Veículo"
-    elif any(k in lower_fname for k in ["maquina", "máquina", "perfuratriz", "trator", "escavadeira", "drill", "compressor"]):
+    elif any(k in lower_fname for k in ["maquina", "máquina", "perfuratriz", "trator", "escavadeira", "retro", "drill", "compressor"]):
         categoria = "Máquinas"
         produto_default = "Equipamento / Máquina"
     elif any(k in lower_fname for k in ["base", "terreno", "imovel", "imóvel", "predio", "prédio", "galpao", "galpão", "sala"]):
@@ -449,11 +449,19 @@ def extract_tecnodrill_contract(fpath, fname):
     Utiliza as abas 'PMT e parcelas' e 'Pagamentos'.
     """
     wb = load_wb_resilient(fpath)
-    if not wb or "PMT e parcelas" not in wb.sheetnames or "Pagamentos" not in wb.sheetnames:
+    if not wb:
         return None
-    
-    ws_pmt = wb["PMT e parcelas"]
-    ws_pag = wb["Pagamentos"]
+    # Abas localizadas sem depender de maiúsculas/acentos/espaços extras
+    def _norm_aba(n):
+        import unicodedata
+        n = unicodedata.normalize("NFKD", str(n)).encode("ascii", "ignore").decode().lower()
+        return " ".join(n.split())
+    abas = {_norm_aba(n): n for n in wb.sheetnames}
+    if "pmt e parcelas" not in abas or "pagamentos" not in abas:
+        return None
+
+    ws_pmt = wb[abas["pmt e parcelas"]]
+    ws_pag = wb[abas["pagamentos"]]
     
     header_raw = str(ws_pmt.cell(1, 1).value or "").strip()
     ccb_num = ""
@@ -465,16 +473,45 @@ def extract_tecnodrill_contract(fpath, fname):
     instituicao = parts2[0] if len(parts2) > 0 else "Bradesco Financiamentos"
     bem_desc = parts2[1] if len(parts2) > 1 else ""
     
-    if "perfuratriz" in fname.lower() or "perfuratriz" in header_raw.lower() or "xz230e" in line2.lower():
+    # Nome, categoria e ID saem do nome do arquivo (ex.: "Financiamento 5.ª Perfuratriz.xlsx"),
+    # para que cada contrato novo apareça com o próprio nome no BI.
+    import re as _re
+    import unicodedata as _ud
+    base_nome = os.path.splitext(fname)[0] if fname.lower().endswith((".xlsx", ".xlsm", ".xls")) else fname
+    base_nome = _re.sub(r"(?i)^financiamento\s+", "", base_nome).replace("_", " ").strip()
+    m_ord = _re.search(r"(\d+)\s*[.ºª°o]*\s*[ªº°]?", base_nome)
+    ordinal = f"{m_ord.group(1)}ª " if m_ord else ""
+    fl = (fname + " " + header_raw + " " + line2).lower()
+    slug = _ud.normalize("NFKD", base_nome).encode("ascii", "ignore").decode().lower()
+    slug = _re.sub(r"[^a-z0-9]+", "_", slug).strip("_")
+    modelo = bem_desc
+
+    if "perfuratriz" in fl or "xz230e" in fl:
         categoria = "Máquinas"
-        nome = "4ª Perfuratriz XCMG XZ230E"
-        contrato_id = "tecnodrill_perfuratriz_4"
-        produto = f"Perfuratriz Direcional {bem_desc}".strip()
-    else:
+        nome = f"{ordinal}Perfuratriz {modelo or 'Direcional'}".strip()
+        produto = f"Perfuratriz Direcional {modelo}".strip()
+        # Mantém o ID histórico da 4ª perfuratriz para não quebrar seleções salvas
+        contrato_id = "tecnodrill_perfuratriz_4" if ordinal.startswith("4") else f"tecnodrill_{slug}"
+    elif "retro" in fl:
+        categoria = "Máquinas"
+        nome = f"Retroescavadeira {modelo}".strip()
+        produto = f"Retroescavadeira {modelo}".strip()
+        contrato_id = f"tecnodrill_{slug}"
+    elif any(k in fl for k in ["escavadeira", "trator", "maquina", "máquina", "compressor"]):
+        categoria = "Máquinas"
+        nome = base_nome
+        produto = modelo or "Equipamento / Máquina"
+        contrato_id = f"tecnodrill_{slug}"
+    elif "daf" in fl and "cinza" in fl:
         categoria = "Veículos"
         nome = "Caminhão DAF Cinza"
         contrato_id = "tecnodrill_daf_cinza"
-        produto = f"Caminhão {bem_desc}".strip()
+        produto = f"Caminhão {modelo}".strip()
+    else:
+        categoria = "Veículos"
+        nome = base_nome
+        contrato_id = f"tecnodrill_{slug}"
+        produto = f"Caminhão {modelo}".strip() if any(k in fl for k in ["caminh", "daf", "scania", "volvo"]) else (modelo or "Veículo")
         
     v_fin = parse_val(ws_pmt.cell(15, 2).value)
     v_total_bem = parse_val(ws_pmt.cell(5, 2).value)
