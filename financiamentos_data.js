@@ -1,8 +1,8 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 07/12/2026 11:09:00
+// Gerado automaticamente em 07/12/2026 11:16:48
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "07/12/2026 11:09:00",
+    "generated_at": "07/12/2026 11:16:48",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 14
   },
@@ -72,8 +72,8 @@ window.FINANCIAMENTOS_DATA = {
         "prestacao": 20555.56
       },
       {
-        "contrato_id": "tecnodrill_perfuratriz_4",
-        "contrato_nome": "4ª Perfuratriz XCMG XZ230E",
+        "contrato_id": "tecnodrill_5_a_perfuratriz",
+        "contrato_nome": "5ª Perfuratriz XCMG XZ230E",
         "categoria": "Máquinas",
         "instituicao": "Bradesco Financiamentos",
         "numero": 1,
@@ -127,9 +127,9 @@ window.FINANCIAMENTOS_DATA = {
         "prestacao": 10010.08
       },
       {
-        "contrato_id": "tecnodrill_daf_cinza",
-        "contrato_nome": "Caminhão DAF Cinza",
-        "categoria": "Veículos",
+        "contrato_id": "tecnodrill_retro",
+        "contrato_nome": "Retroescavadeira JCB 3CX cabinada",
+        "categoria": "Máquinas",
         "instituicao": "Bradesco Financiamentos",
         "numero": 1,
         "tipo": "Mensal",
@@ -140,22 +140,22 @@ window.FINANCIAMENTOS_DATA = {
     ],
     "por_categoria": {
       "Máquinas": {
-        "financiado": 6235294.34,
+        "financiado": 6655801.9,
         "pago": 1084831.51,
-        "saldo_devedor": 7835407.35,
-        "contratos": 6,
-        "total_parcelas": 360,
+        "saldo_devedor": 8488885.35,
+        "contratos": 7,
+        "total_parcelas": 420,
         "qtd_pagas": 40,
-        "pct_quitado": 11.1
+        "pct_quitado": 9.5
       },
       "Veículos": {
-        "financiado": 1378074.92,
+        "financiado": 957567.36,
         "pago": 145021.29,
-        "saldo_devedor": 1983562.21,
-        "contratos": 6,
-        "total_parcelas": 300,
+        "saldo_devedor": 1330084.21,
+        "contratos": 5,
+        "total_parcelas": 240,
         "qtd_pagas": 23,
-        "pct_quitado": 7.7
+        "pct_quitado": 9.6
       },
       "Imóveis": {
         "financiado": 2822000.0,
@@ -426,8 +426,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 307420.4,
         "total_pago": 29867.97,
         "total_pendente": 277552.43,
-        "maquinas": 206394.15,
-        "veiculos": 32720.69,
+        "maquinas": 217285.45,
+        "veiculos": 21829.39,
         "imoveis": 68305.56
       },
       {
@@ -438,8 +438,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 224087.6,
         "total_pago": 0.0,
         "total_pendente": 224087.6,
-        "maquinas": 117048.69,
-        "veiculos": 38733.35,
+        "maquinas": 127939.99,
+        "veiculos": 27842.05,
         "imoveis": 68305.56
       },
       {
@@ -450,8 +450,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 268795.92,
         "total_pago": 0.0,
         "total_pendente": 268795.92,
-        "maquinas": 161757.01,
-        "veiculos": 38733.35,
+        "maquinas": 172648.31,
+        "veiculos": 27842.05,
         "imoveis": 68305.56
       },
       {
@@ -462,8 +462,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 348864.78,
         "total_pago": 0.0,
         "total_pendente": 348864.78,
-        "maquinas": 241825.87,
-        "veiculos": 38733.35,
+        "maquinas": 252717.17,
+        "veiculos": 27842.05,
         "imoveis": 68305.56
       },
       {
@@ -474,8 +474,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 277974.09,
         "total_pago": 0.0,
         "total_pendente": 277974.09,
-        "maquinas": 172401.77,
-        "veiculos": 37266.76,
+        "maquinas": 183293.07,
+        "veiculos": 26375.46,
         "imoveis": 68305.56
       },
       {
@@ -486,8 +486,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 255417.37,
         "total_pago": 0.0,
         "total_pendente": 255417.37,
-        "maquinas": 170400.61,
-        "veiculos": 37266.76,
+        "maquinas": 181291.91,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -498,8 +498,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 254326.17,
         "total_pago": 0.0,
         "total_pendente": 254326.17,
-        "maquinas": 169309.41,
-        "veiculos": 37266.76,
+        "maquinas": 180200.71,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -510,8 +510,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 253203.69,
         "total_pago": 0.0,
         "total_pendente": 253203.69,
-        "maquinas": 168186.93,
-        "veiculos": 37266.76,
+        "maquinas": 179078.23,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -522,8 +522,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 252220.35,
         "total_pago": 0.0,
         "total_pendente": 252220.35,
-        "maquinas": 167203.59,
-        "veiculos": 37266.76,
+        "maquinas": 178094.89,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -534,8 +534,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 410785.73,
         "total_pago": 0.0,
         "total_pendente": 410785.73,
-        "maquinas": 165768.97,
-        "veiculos": 37266.76,
+        "maquinas": 176660.27,
+        "veiculos": 26375.46,
         "imoveis": 207750.0
       },
       {
@@ -546,8 +546,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 198846.84,
         "total_pago": 0.0,
         "total_pendente": 198846.84,
-        "maquinas": 113830.08,
-        "veiculos": 37266.76,
+        "maquinas": 124721.38,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -558,8 +558,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 297826.95,
         "total_pago": 0.0,
         "total_pendente": 297826.95,
-        "maquinas": 212810.19,
-        "veiculos": 37266.76,
+        "maquinas": 223701.49,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -570,8 +570,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 246978.3,
         "total_pago": 0.0,
         "total_pendente": 246978.3,
-        "maquinas": 161961.54,
-        "veiculos": 37266.76,
+        "maquinas": 172852.84,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -582,8 +582,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 246483.26,
         "total_pago": 0.0,
         "total_pendente": 246483.26,
-        "maquinas": 161466.5,
-        "veiculos": 37266.76,
+        "maquinas": 172357.8,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -594,8 +594,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 186754.38,
         "total_pago": 0.0,
         "total_pendente": 186754.38,
-        "maquinas": 101737.62,
-        "veiculos": 37266.76,
+        "maquinas": 112628.92,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -606,8 +606,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 300268.26,
         "total_pago": 0.0,
         "total_pendente": 300268.26,
-        "maquinas": 215251.5,
-        "veiculos": 37266.76,
+        "maquinas": 226142.8,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -618,8 +618,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 197051.02,
         "total_pago": 0.0,
         "total_pendente": 197051.02,
-        "maquinas": 112034.26,
-        "veiculos": 37266.76,
+        "maquinas": 122925.56,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -630,8 +630,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 286396.64,
         "total_pago": 0.0,
         "total_pendente": 286396.64,
-        "maquinas": 201379.88,
-        "veiculos": 37266.76,
+        "maquinas": 212271.18,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -642,8 +642,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 240748.37,
         "total_pago": 0.0,
         "total_pendente": 240748.37,
-        "maquinas": 155731.61,
-        "veiculos": 37266.76,
+        "maquinas": 166622.91,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -654,8 +654,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 239618.75,
         "total_pago": 0.0,
         "total_pendente": 239618.75,
-        "maquinas": 154601.99,
-        "veiculos": 37266.76,
+        "maquinas": 165493.29,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -666,8 +666,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 238345.84,
         "total_pago": 0.0,
         "total_pendente": 238345.84,
-        "maquinas": 153329.08,
-        "veiculos": 37266.76,
+        "maquinas": 164220.38,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -678,8 +678,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 355809.51,
         "total_pago": 0.0,
         "total_pendente": 355809.51,
-        "maquinas": 110792.75,
-        "veiculos": 37266.76,
+        "maquinas": 121684.05,
+        "veiculos": 26375.46,
         "imoveis": 207750.0
       },
       {
@@ -690,8 +690,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 277837.22,
         "total_pago": 0.0,
         "total_pendente": 277837.22,
-        "maquinas": 192820.46,
-        "veiculos": 37266.76,
+        "maquinas": 203711.76,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -702,8 +702,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 235183.59,
         "total_pago": 0.0,
         "total_pendente": 235183.59,
-        "maquinas": 150166.83,
-        "veiculos": 37266.76,
+        "maquinas": 161058.13,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -714,8 +714,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 195010.47,
         "total_pago": 0.0,
         "total_pendente": 195010.47,
-        "maquinas": 109993.71,
-        "veiculos": 37266.76,
+        "maquinas": 120885.01,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -726,8 +726,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 272898.93,
         "total_pago": 0.0,
         "total_pendente": 272898.93,
-        "maquinas": 187882.17,
-        "veiculos": 37266.76,
+        "maquinas": 198773.47,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -738,8 +738,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 231989.91,
         "total_pago": 0.0,
         "total_pendente": 231989.91,
-        "maquinas": 146973.15,
-        "veiculos": 37266.76,
+        "maquinas": 157864.45,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -750,8 +750,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 194217.47,
         "total_pago": 0.0,
         "total_pendente": 194217.47,
-        "maquinas": 109200.71,
-        "veiculos": 37266.76,
+        "maquinas": 120092.01,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -762,8 +762,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 268334.29,
         "total_pago": 0.0,
         "total_pendente": 268334.29,
-        "maquinas": 183317.53,
-        "veiculos": 37266.76,
+        "maquinas": 194208.83,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -774,8 +774,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 229768.06,
         "total_pago": 0.0,
         "total_pendente": 229768.06,
-        "maquinas": 144751.3,
-        "veiculos": 37266.76,
+        "maquinas": 155642.6,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -786,8 +786,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 193766.23,
         "total_pago": 0.0,
         "total_pendente": 193766.23,
-        "maquinas": 108749.47,
-        "veiculos": 37266.76,
+        "maquinas": 119640.77,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -798,8 +798,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 263739.04,
         "total_pago": 0.0,
         "total_pendente": 263739.04,
-        "maquinas": 178722.28,
-        "veiculos": 37266.76,
+        "maquinas": 189613.58,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -810,8 +810,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 227674.7,
         "total_pago": 0.0,
         "total_pendente": 227674.7,
-        "maquinas": 142657.94,
-        "veiculos": 37266.76,
+        "maquinas": 153549.24,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -822,8 +822,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 353161.97,
         "total_pago": 0.0,
         "total_pendente": 353161.97,
-        "maquinas": 108145.21,
-        "veiculos": 37266.76,
+        "maquinas": 119036.51,
+        "veiculos": 26375.46,
         "imoveis": 207750.0
       },
       {
@@ -834,8 +834,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 259185.55,
         "total_pago": 0.0,
         "total_pendente": 259185.55,
-        "maquinas": 174168.79,
-        "veiculos": 37266.76,
+        "maquinas": 185060.09,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -846,8 +846,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 224981.03,
         "total_pago": 0.0,
         "total_pendente": 224981.03,
-        "maquinas": 139964.27,
-        "veiculos": 37266.76,
+        "maquinas": 150855.57,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -858,8 +858,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 213837.96,
         "total_pago": 0.0,
         "total_pendente": 213837.96,
-        "maquinas": 128821.2,
-        "veiculos": 37266.76,
+        "maquinas": 139712.5,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -870,8 +870,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 233723.4,
         "total_pago": 0.0,
         "total_pendente": 233723.4,
-        "maquinas": 148706.64,
-        "veiculos": 37266.76,
+        "maquinas": 159597.94,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -882,8 +882,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 222552.79,
         "total_pago": 0.0,
         "total_pendente": 222552.79,
-        "maquinas": 137536.03,
-        "veiculos": 37266.76,
+        "maquinas": 148427.33,
+        "veiculos": 26375.46,
         "imoveis": 47750.0
       },
       {
@@ -894,8 +894,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 183788.61,
         "total_pago": 0.0,
         "total_pendente": 183788.61,
-        "maquinas": 106995.92,
-        "veiculos": 29042.69,
+        "maquinas": 117887.22,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -906,8 +906,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 242834.17,
         "total_pago": 0.0,
         "total_pendente": 242834.17,
-        "maquinas": 166041.48,
-        "veiculos": 29042.69,
+        "maquinas": 176932.78,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -918,8 +918,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 212211.19,
         "total_pago": 0.0,
         "total_pendente": 212211.19,
-        "maquinas": 135418.5,
-        "veiculos": 29042.69,
+        "maquinas": 146309.8,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -930,8 +930,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 183403.62,
         "total_pago": 0.0,
         "total_pendente": 183403.62,
-        "maquinas": 106610.93,
-        "veiculos": 29042.69,
+        "maquinas": 117502.23,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -942,8 +942,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 197007.38,
         "total_pago": 0.0,
         "total_pendente": 197007.38,
-        "maquinas": 120214.69,
-        "veiculos": 29042.69,
+        "maquinas": 131105.99,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -954,8 +954,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 168186.05,
         "total_pago": 0.0,
         "total_pendente": 168186.05,
-        "maquinas": 91393.36,
-        "veiculos": 29042.69,
+        "maquinas": 102284.66,
+        "veiculos": 18151.39,
         "imoveis": 47750.0
       },
       {
@@ -966,8 +966,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 327467.78,
         "total_pago": 0.0,
         "total_pendente": 327467.78,
-        "maquinas": 90675.09,
-        "veiculos": 29042.69,
+        "maquinas": 101566.39,
+        "veiculos": 18151.39,
         "imoveis": 207750.0
       },
       {
@@ -978,8 +978,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 107001.99,
         "total_pago": 0.0,
         "total_pendente": 107001.99,
-        "maquinas": 77959.3,
-        "veiculos": 29042.69,
+        "maquinas": 88850.6,
+        "veiculos": 18151.39,
         "imoveis": 0.0
       },
       {
@@ -990,8 +990,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 86630.65,
         "total_pago": 0.0,
         "total_pendente": 86630.65,
-        "maquinas": 59716.61,
-        "veiculos": 26914.04,
+        "maquinas": 70607.91,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1002,8 +1002,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 122339.51,
         "total_pago": 0.0,
         "total_pendente": 122339.51,
-        "maquinas": 95425.47,
-        "veiculos": 26914.04,
+        "maquinas": 106316.77,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1014,8 +1014,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 104058.38,
         "total_pago": 0.0,
         "total_pendente": 104058.38,
-        "maquinas": 77144.34,
-        "veiculos": 26914.04,
+        "maquinas": 88035.64,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1026,8 +1026,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 103707.03,
         "total_pago": 0.0,
         "total_pendente": 103707.03,
-        "maquinas": 76792.99,
-        "veiculos": 26914.04,
+        "maquinas": 87684.29,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1038,8 +1038,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 103470.43,
         "total_pago": 0.0,
         "total_pendente": 103470.43,
-        "maquinas": 76556.39,
-        "veiculos": 26914.04,
+        "maquinas": 87447.69,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1050,8 +1050,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 103167.96,
         "total_pago": 0.0,
         "total_pendente": 103167.96,
-        "maquinas": 76253.92,
-        "veiculos": 26914.04,
+        "maquinas": 87145.22,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1062,8 +1062,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 86630.65,
         "total_pago": 0.0,
         "total_pendente": 86630.65,
-        "maquinas": 59716.61,
-        "veiculos": 26914.04,
+        "maquinas": 70607.91,
+        "veiculos": 16022.74,
         "imoveis": 0.0
       },
       {
@@ -1074,8 +1074,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 76620.57,
         "total_pago": 0.0,
         "total_pendente": 76620.57,
-        "maquinas": 59716.61,
-        "veiculos": 16903.96,
+        "maquinas": 70607.91,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -1086,8 +1086,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 76620.57,
         "total_pago": 0.0,
         "total_pendente": 76620.57,
-        "maquinas": 59716.61,
-        "veiculos": 16903.96,
+        "maquinas": 70607.91,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -1098,8 +1098,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 76620.57,
         "total_pago": 0.0,
         "total_pendente": 76620.57,
-        "maquinas": 59716.61,
-        "veiculos": 16903.96,
+        "maquinas": 70607.91,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -1110,8 +1110,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 76620.57,
         "total_pago": 0.0,
         "total_pendente": 76620.57,
-        "maquinas": 59716.61,
-        "veiculos": 16903.96,
+        "maquinas": 70607.91,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -1122,8 +1122,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 76620.57,
         "total_pago": 0.0,
         "total_pendente": 76620.57,
-        "maquinas": 59716.61,
-        "veiculos": 16903.96,
+        "maquinas": 70607.91,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -1134,8 +1134,8 @@ window.FINANCIAMENTOS_DATA = {
         "total_previsto": 46752.6,
         "total_pago": 0.0,
         "total_pendente": 46752.6,
-        "maquinas": 29848.64,
-        "veiculos": 16903.96,
+        "maquinas": 40739.94,
+        "veiculos": 6012.66,
         "imoveis": 0.0
       },
       {
@@ -10068,9 +10068,9 @@ window.FINANCIAMENTOS_DATA = {
       ]
     },
     {
-      "id": "tecnodrill_perfuratriz_4",
+      "id": "tecnodrill_5_a_perfuratriz",
       "empresa": "TECNODRILL",
-      "nome": "4ª Perfuratriz XCMG XZ230E",
+      "nome": "5ª Perfuratriz XCMG XZ230E",
       "arquivo": "Financiamento 5.ª Perfuratriz.xlsx",
       "instituicao": "Bradesco Financiamentos",
       "categoria": "Máquinas",
@@ -12042,14 +12042,14 @@ window.FINANCIAMENTOS_DATA = {
       ]
     },
     {
-      "id": "tecnodrill_daf_cinza",
+      "id": "tecnodrill_retro",
       "empresa": "TECNODRILL",
-      "nome": "Caminhão DAF Cinza",
+      "nome": "Retroescavadeira JCB 3CX cabinada",
       "arquivo": "Financiamento Retro.xlsx",
       "instituicao": "Bradesco Financiamentos",
-      "categoria": "Veículos",
+      "categoria": "Máquinas",
       "contrato": "Financiamento Retro.xlsx",
-      "produto": "Caminhão JCB 3CX cabinada",
+      "produto": "Retroescavadeira JCB 3CX cabinada",
       "sistema": "Tabela Price / CCB",
       "data_operacao": "27/11/2026",
       "vencimento_final": "27/11/2031",
