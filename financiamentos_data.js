@@ -1,43 +1,32 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 07/12/2026 14:22:34
+// Gerado automaticamente em 07/12/2026 14:24:05
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "07/12/2026 14:22:34",
+    "generated_at": "07/12/2026 14:24:05",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 14
   },
   "totais_gerais": {
     "total_financiado": 10435369.26,
-    "total_pago": 1624700.38,
-    "saldo_devedor": 12726121.02,
+    "total_pago": 1632965.27,
+    "saldo_devedor": 12717896.95,
     "total_parcelas": 730,
-    "total_pagas": 79,
-    "total_pendentes": 651,
-    "pct_quitado": 10.8,
+    "total_pagas": 80,
+    "total_pendentes": 650,
+    "pct_quitado": 11.0,
     "compromisso_mensal": 277455.26,
     "proxima_parcela": {
-      "contrato_id": "sicoob_daf",
-      "contrato_nome": "Caminhão DAF Azul JBK",
-      "categoria": "Veículos",
-      "instituicao": "SICOOB",
-      "numero": 10,
+      "contrato_id": "compra_terreno_sl",
+      "contrato_nome": "Compra Terreno São Leopoldo",
+      "categoria": "Imóveis",
+      "instituicao": "F. E. Hugentobler",
+      "numero": 14,
       "tipo": "Mensal",
-      "vencimento": "02/12/2026",
-      "vencimento_iso": "2026-12-02",
-      "prestacao": 8224.07
+      "vencimento": "10/12/2026",
+      "vencimento_iso": "2026-12-10",
+      "prestacao": 20555.56
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "sicoob_daf",
-        "contrato_nome": "Caminhão DAF Azul JBK",
-        "categoria": "Veículos",
-        "instituicao": "SICOOB",
-        "numero": 10,
-        "tipo": "Mensal",
-        "vencimento": "02/12/2026",
-        "vencimento_iso": "2026-12-02",
-        "prestacao": 8224.07
-      },
       {
         "contrato_id": "compra_terreno_sl",
         "contrato_nome": "Compra Terreno São Leopoldo",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "28/12/2026",
         "vencimento_iso": "2026-12-28",
         "prestacao": 2128.65
+      },
+      {
+        "contrato_id": "tecnodrill_perfuratriz_4",
+        "contrato_nome": "4ª Perfuratriz XCMG XZ230E",
+        "categoria": "Máquinas",
+        "instituicao": "Bradesco Financiamentos",
+        "numero": 2,
+        "tipo": "Mensal",
+        "vencimento": "29/12/2026",
+        "vencimento_iso": "2026-12-29",
+        "prestacao": 29867.97
       }
     ],
     "por_categoria": {
@@ -150,12 +150,12 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Veículos": {
         "financiado": 957567.36,
-        "pago": 145021.29,
-        "saldo_devedor": 1330084.21,
+        "pago": 153286.18,
+        "saldo_devedor": 1321860.14,
         "contratos": 5,
         "total_parcelas": 240,
-        "qtd_pagas": 23,
-        "pct_quitado": 9.6
+        "qtd_pagas": 24,
+        "pct_quitado": 10.0
       },
       "Imóveis": {
         "financiado": 2822000.0,
@@ -176,8 +176,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "SICOOB": {
         "financiado": 2948809.74,
-        "pago": 585172.02,
-        "saldo_devedor": 3948345.89,
+        "pago": 593436.91,
+        "saldo_devedor": 3940121.82,
         "contratos": 5
       },
       "Pro-Formula": {
@@ -215,8 +215,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1704900.87,
-        "total_pago": 1482672.04,
-        "total_pendente": 277552.43
+        "total_pago": 1490936.93,
+        "total_pendente": 269328.36
       },
       {
         "ano": 2027,
@@ -424,8 +424,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 307420.4,
-        "total_pago": 29867.97,
-        "total_pendente": 277552.43,
+        "total_pago": 38132.86,
+        "total_pendente": 269328.36,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56
@@ -1155,12 +1155,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 10,
         "total_financiado": 7463863.67,
-        "total_pago": 1594832.41,
-        "saldo_devedor": 8158754.79,
+        "total_pago": 1603097.3,
+        "saldo_devedor": 8150530.72,
         "total_parcelas": 490,
-        "total_pagas": 78,
-        "total_pendentes": 412,
-        "pct_quitado": 15.9,
+        "total_pagas": 79,
+        "total_pendentes": 411,
+        "pct_quitado": 16.1,
         "compromisso_mensal": 200834.69
       },
       "TECNODRILL": {
@@ -1180,12 +1180,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 10,
       "total_financiado": 7463863.67,
-      "total_pago": 1594832.41,
-      "saldo_devedor": 8158754.79,
+      "total_pago": 1603097.3,
+      "saldo_devedor": 8150530.72,
       "total_parcelas": 490,
-      "total_pagas": 78,
-      "total_pendentes": 412,
-      "pct_quitado": 15.9,
+      "total_pagas": 79,
+      "total_pendentes": 411,
+      "pct_quitado": 16.1,
       "compromisso_mensal": 200834.69
     },
     "TECNODRILL": {
@@ -5591,11 +5591,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 2.0,
       "prestacao_mensal": 8224.07,
       "total_parcelas": 60,
-      "qtd_pagas": 9,
-      "qtd_pendentes": 51,
-      "total_pago": 74384.01,
-      "saldo_devedor": 320738.73,
-      "pct_quitado": 15.0,
+      "qtd_pagas": 10,
+      "qtd_pendentes": 50,
+      "total_pago": 82648.9,
+      "saldo_devedor": 312514.66,
+      "pct_quitado": 16.7,
       "parcelas": [
         {
           "numero": 1,
@@ -5779,12 +5779,12 @@ window.FINANCIAMENTOS_DATA = {
           "juros": 3946.13,
           "amortizacao": 4277.94,
           "prestacao": 8224.07,
-          "saldo_devedor": 8224.07,
+          "saldo_devedor": 0.0,
           "saldo_final_contrato": 229220.63,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0,
+          "status": "Pago",
+          "data_pagamento": "30/11/2026",
+          "valor_pago": 8264.89,
+          "diferenca": 40.82,
           "dias_atraso": 0
         },
         {
