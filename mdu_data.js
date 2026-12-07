@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 13:56:08
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 14:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-07 13:56:08",
+    "generated_at": "2026-12-07 14:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 238,
     "geocoded_new": 0
@@ -7413,7 +7413,7 @@ window.MDU_DATA = [
         "area": "CNTAC",
         "node": "CNTAC",
         "caixa_m": "CNTAC.035.M010",
-        "hps": null,
+        "hps": 23,
         "data_adicio": "05/12/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "05/12/2026",
