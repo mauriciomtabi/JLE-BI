@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 15:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-07 16:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-07 15:00:09",
+    "generated_at": "2026-12-07 16:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 238,
-    "geocoded_new": 0
+    "total_rows": 239,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -7535,8 +7535,8 @@ window.MDU_DATA = [
         "aging": "0",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "Medição",
-        "prog": 90.0,
+        "status": "Medição Enviada",
+        "prog": 0.0,
         "cod_imovel": "610666695",
         "area": "CNTAC",
         "node": "CNTAC",
@@ -7552,8 +7552,8 @@ window.MDU_DATA = [
         "data_baixa": "07/12/2026",
         "obs_baixa": "",
         "data_relatorio": "07/12/2026",
-        "data_medicao": "2026-12-07T16:18:01.648Z",
-        "valor_medicao": 1490.65,
+        "data_medicao": "2026-12-07T18:06:18.588Z",
+        "valor_medicao": 1638.65,
         "valor_repasse": 0.0,
         "lat": -30.1663533,
         "lng": -51.4005683,
@@ -7619,8 +7619,40 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7783467,
-        "lng": -52.3374278,
+        "lat": -30.1663432,
+        "lng": -51.4007059,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-253",
+        "endereco": "RUA GENERAL OSORIO 450",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "CNTAC",
+        "caixa_m": "M040",
+        "hps": null,
+        "data_adicio": "07/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "07/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "07/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7775598,
+        "lng": -52.3472315,
         "geocodificado": true
     }
 ];
