@@ -31,3 +31,5 @@ test_*.py
 update_schedule_and_resend.js
 *_temp.xlsx
 *.log
+/acerto_jle_tecnodrill_local.xlsx
+__pycache__/

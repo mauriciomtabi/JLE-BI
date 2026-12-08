@@ -55,6 +55,7 @@
     <link rel="stylesheet" href="financiamentos_styles.css?v=1.2">
     <link rel="stylesheet" href="engenharia_styles.css?v=1.0">
     <link rel="stylesheet" href="executivo_jle_styles.css?v=3.3">
+    <link rel="stylesheet" href="acerto_jle_tecnodrill_styles.css?v=1.0">
     
     <!-- Leaflet Map CSS & JS CDNs -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
@@ -106,6 +107,9 @@
                     <i class="fa-solid fa-chevron-right nav-group-arrow"></i>
                 </div>
                 <div class="nav-submenu" id="submenu-financeiro">
+                    <a class="nav-item nav-subitem" id="nav-acerto" onclick="switchView('acerto')" style="display:none;" title="Acerto JLE x TecnoDrill">
+                        <i class="fa-solid fa-handshake"></i> <span>Acerto JLE x TecnoDrill</span>
+                    </a>
                     <a class="nav-item nav-subitem" id="nav-executivo" onclick="switchView('executivo')" style="display:none;" title="Consolidado JLE">
                         <i class="fa-solid fa-chart-simple"></i> <span>Consolidado JLE</span>
                     </a>
@@ -263,6 +267,9 @@
                 </div>
             </div>
         </section>
+
+        <!-- ACERTO JLE x TECNODRILL: conteúdo montado por acerto_jle_tecnodrill_app.js -->
+        <div id="view-acerto-container" class="view-panel" style="display:none; flex-direction: column; gap: 24px;"></div>
 
         <!-- VISAO EXECUTIVA JLE: Consolidado de Receita, Despesa e Resultado -->
         <div id="view-executivo-container" class="view-panel" style="display:none; flex-direction: column; gap: 24px;">
@@ -4510,8 +4517,9 @@
 
     <!-- Carga de Dados Dinâmica -->
     <script src="data.js"></script>
-    <script src="executivo_jle_data.js?v=2.0"></script>
+    <script src="executivo_jle_data.js?v=2.1"></script>
     <script src="executivo_jle_app.js?v=3.3"></script>
+    <script src="acerto_jle_tecnodrill_app.js?v=1.0"></script>
     <script src="tecnodrill_data.js?v=20261002101330"></script>
     <script src="tecnodrill_app.js?v=3.10"></script>
 
@@ -5184,6 +5192,7 @@
 
         // Known pages registry (for admin panel)
         const ALL_PAGES = [
+            { id: 'acerto', label: 'Acerto JLE x TecnoDrill', icon: 'fa-handshake', navId: 'nav-acerto' },
             { id: 'executivo', label: 'Consolidado JLE', icon: 'fa-chart-simple', navId: 'nav-executivo' },
             { id: 'dashboard',    label: 'Dashboard Financeiro',    icon: 'fa-tower-cell',        navId: 'nav-dashboard' },
             { id: 'tecnodrill',   label: 'Financeiro Tecnodrill',   icon: 'fa-person-digging',    navId: 'nav-tecnodrill' },
@@ -5372,7 +5381,7 @@
                 });
 
                 // Gerenciar visibilidade e expansão do grupo Financeiro no menu
-                const hasFinanceiroPages = currentUserIsAdmin || allowedPages.some(p => ['dashboard', 'executivo', 'tecnodrill', 'parcelamentos', 'financiamentos'].includes(p));
+                const hasFinanceiroPages = currentUserIsAdmin || allowedPages.some(p => ['acerto', 'dashboard', 'executivo', 'tecnodrill', 'parcelamentos', 'financiamentos'].includes(p));
                 const groupFin = document.getElementById('nav-group-financeiro');
                 if (groupFin) {
                     groupFin.style.display = hasFinanceiroPages ? 'flex' : 'none';
@@ -5685,6 +5694,8 @@
                 } else {
                     timestampEl.innerText = 'Desconhecido';
                 }
+            } else if (viewName === 'acerto') {
+                timestampEl.innerText = formatTimestamp(window.ACERTO_JLE_TECNODRILL_DATA?.metadata?.generated_at);
             } else if (viewName === 'executivo') {
                 timestampEl.innerText = formatTimestamp(window.EXECUTIVO_JLE_DATA?.metadata?.generated_at);
             } else if (viewName === 'financiamentos') {
@@ -5811,6 +5822,7 @@
                         if (typeof initParcelamentos === 'function') initParcelamentos(); 
                     } 
                 },
+                'acerto': { file: 'executivo_jle_data.js', name: 'Acerto JLE x TecnoDrill', init: () => window.initAcertoJleTecnodrill?.() },
                 'executivo': { file: 'executivo_jle_data.js', name: 'Consolidado JLE', init: () => window.initExecutivoJle?.() },
                 'financiamentos': { 
                     file: 'financiamentos_data.js', 
@@ -5989,7 +6001,7 @@
             if (navEl) navEl.classList.add('active');
 
             // Sincronizar estado do accordion Financeiro se estiver navegando para telas filhas
-            if (viewName === 'dashboard' || viewName === 'executivo' || viewName === 'tecnodrill' || viewName === 'parcelamentos' || viewName === 'financiamentos') {
+            if (viewName === 'acerto' || viewName === 'dashboard' || viewName === 'executivo' || viewName === 'tecnodrill' || viewName === 'parcelamentos' || viewName === 'financiamentos') {
                 const submenuFin = document.getElementById('submenu-financeiro');
                 const toggleFin = document.getElementById('nav-financeiro-toggle');
                 if (submenuFin) submenuFin.classList.add('open');
@@ -6118,6 +6130,13 @@
                 if (typeof window.initParcelamentos === 'function') {
                     window.initParcelamentos();
                 }
+            } else if (viewName === 'acerto') {
+                document.getElementById('filters-container').style.display = 'none';
+                if (mobileToggleBtn) mobileToggleBtn.style.display = 'none';
+                document.getElementById('view-title').innerText = 'Acerto JLE x TecnoDrill';
+                document.getElementById('view-subtitle').textContent = 'O que a JLE pagou pela TecnoDrill, despesas, receitas e resultado mês a mês';
+                if (container) container.style.display = 'flex';
+                window.initAcertoJleTecnodrill?.();
             } else if (viewName === 'executivo') {
                 document.getElementById('filters-container').style.display = 'none';
                 if (mobileToggleBtn) mobileToggleBtn.style.display = 'none';
@@ -6184,6 +6203,7 @@
         // ---- ADMIN PANEL FUNCTIONS ----
 
         const PAGES_CATALOG = [
+            { id: 'acerto', label: 'Acerto JLE x TecnoDrill', icon: 'fa-handshake' },
             { id: 'executivo', label: 'Consolidado JLE', icon: 'fa-chart-simple' },
             { id: 'dashboard',    label: 'Dashboard Financeiro',     icon: 'fa-tower-cell' },
             { id: 'tecnodrill',   label: 'Financeiro Tecnodrill',    icon: 'fa-person-digging' },

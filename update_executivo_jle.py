@@ -207,12 +207,27 @@ def main():
     parser.add_argument('--original-source')
     parser.add_argument('--fallback-cache', action='store_true')
     args=parser.parse_args()
-    source,fallback=(args.source,False) if args.source else choose_source()
-    name=Path(args.original_source).name if args.original_source else source.name
-    data=consolidate(source,name,fallback or args.fallback_cache)
+    # Painel "Acerto JLE x TecnoDrill": publicado no mesmo arquivo (mesmo cron e mesmo botao Atualizar).
+    # Falha nele nunca derruba o Consolidado: o bloco anterior e preservado.
+    try:
+        import update_acerto_jle_tecnodrill as acerto
+    except Exception as exc:
+        acerto=None;print('Acerto JLE x TecnoDrill indisponivel:',exc)
+    previous=OUTPUT.read_text(encoding='utf-8') if OUTPUT.is_file() else ''
+    acerto_block=acerto.generate_block() if acerto else None
+    def publish(executivo_body):
+        body=acerto.merge_into(executivo_body,acerto_block,previous) if acerto else executivo_body
+        temporary=OUTPUT.with_suffix('.js.tmp');temporary.write_text(body,encoding='utf-8');temporary.replace(OUTPUT)
+    try:
+        source,fallback=(args.source,False) if args.source else choose_source()
+        name=Path(args.original_source).name if args.original_source else source.name
+        data=consolidate(source,name,fallback or args.fallback_cache)
+    except Exception:
+        # Consolidado falhou: mantem a base dele, mas ainda atualiza o acerto.
+        if acerto and acerto_block and previous: publish(previous)
+        raise
     if source.resolve()!=CACHE.resolve(): shutil.copy2(source,CACHE)
-    body='window.EXECUTIVO_JLE_DATA = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n'
-    temporary=OUTPUT.with_suffix('.js.tmp');temporary.write_text(body,encoding='utf-8');temporary.replace(OUTPUT)
+    publish('window.EXECUTIVO_JLE_DATA = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
     print('Executivo JLE: notas',sum(m['revenue_count'] for m in data['months']),
           '| saidas',sum(m['expense_count'] for m in data['months']),'| ultimo mes comparavel',data['metadata']['default_period'])
     for m in data['months']: print(m['period'],'Receita',m['revenue'],'Despesa',m['expense'],'Resultado',m['result'])

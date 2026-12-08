@@ -14,6 +14,7 @@ if (!ANON_KEY || ANON_KEY.includes("fowlctve") || ANON_KEY.includes("dkscchjz"))
 const MODULE_SCRIPTS = {
     dashboard: ["update_dashboard.py", "update_executivo_jle.py"],
     executivo: ["update_executivo_jle.py"],
+    acerto: ["update_executivo_jle.py"],
     tecnodrill: ["update_tecnodrill.py"],
     cobranca: ["update_cobranca.py"],
     gestao_os: ["update_cobranca.py"],
