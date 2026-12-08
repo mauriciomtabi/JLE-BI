@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 13:00:14
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 14:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-08 13:00:14",
+    "generated_at": "2026-12-08 14:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 241,
-    "geocoded_new": 1
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -7695,28 +7695,28 @@ window.MDU_DATA = [
         "aging": "0",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
-        "area": "",
+        "area": "CNTAC",
         "node": "CNTAC",
-        "caixa_m": "M030",
+        "caixa_m": "CNTAC.013.M030",
         "hps": null,
         "data_adicio": "08/12/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "08/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "08/12/2026",
         "obs_vistoria": "",
         "data_interna": "08/12/2026",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "08/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "08/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7706908,
-        "lng": -52.355434,
+        "lat": -30.1663133,
+        "lng": -51.4004617,
         "geocodificado": true
     }
 ];
