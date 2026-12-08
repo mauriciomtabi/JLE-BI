@@ -136,7 +136,7 @@
                     <div class="chart-header">
                         <div class="chart-title">
                             <h2>O que a JLE pagou</h2>
-                            <span class="${P}chart-note">Composição no período · laranja: despesas e repasses · azul: financiamentos</span>
+                            <span class="${P}chart-note">Composição no período selecionado</span>
                         </div>
                     </div>
                     <div class="chart-body" style="position:relative; height:300px; width:100%;">
@@ -388,11 +388,21 @@
         o3.indexAxis = 'y';
         o3.layout.padding = { top: 4, right: 96 };
         o3.interaction = { mode: 'nearest', intersect: true, axis: 'y' };
-        o3.plugins.legend.display = false;
+        // Legenda das duas cores (despesas e repasses x financiamentos), no mesmo estilo das demais
+        o3.plugins.legend.onClick = null;
+        o3.plugins.legend.labels.generateLabels = () => [
+            { text: 'Despesas e repasses', fillStyle: '#f39f18', strokeStyle: '#f39f18', fontColor: t.text, pointStyle: 'rectRounded', lineWidth: 0, hidden: false },
+            { text: 'Financiamentos', fillStyle: '#004f71', strokeStyle: '#004f71', fontColor: t.text, pointStyle: 'rectRounded', lineWidth: 0, hidden: false }
+        ];
         o3.plugins.tooltip.callbacks.label = c => ` ${money(c.raw)} (${(c.raw / sumItems * 100).toFixed(1).replace('.', ',')}%)`;
         o3.scales = {
             x: { beginAtZero: true, grid: { color: t.grid }, ticks: { color: t.muted, font: { family: 'Outfit', size: 10 }, callback: v => compact(v) } },
-            y: { grid: { display: false }, ticks: { color: t.text, font: { family: 'Outfit', size: 11 } } }
+            y: {
+                grid: { display: false },
+                // largura fixa para os nomes dos itens não serem cortados
+                afterFit: scale => { scale.width = Math.max(scale.width, 200); },
+                ticks: { color: t.text, font: { family: 'Outfit', size: 11 }, autoSkip: false }
+            }
         };
         draw('chart-items', {
             type: 'bar',
