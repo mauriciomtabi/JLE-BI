@@ -10,7 +10,7 @@
     const $ = id => document.getElementById(P + id);
     const MONTHS = { '01': 'Jan', '02': 'Fev', '03': 'Mar', '04': 'Abr', '05': 'Mai', '06': 'Jun', '07': 'Jul', '08': 'Ago', '09': 'Set', '10': 'Out', '11': 'Nov', '12': 'Dez' };
     const FULL = { '01': 'Janeiro', '02': 'Fevereiro', '03': 'Março', '04': 'Abril', '05': 'Maio', '06': 'Junho', '07': 'Julho', '08': 'Agosto', '09': 'Setembro', '10': 'Outubro', '11': 'Novembro', '12': 'Dezembro' };
-    const COLORS = { jle: '#f39c12', tec: '#388bfd', rec: '#10b981', neg: '#f85149', pos: '#10b981', acc: '#a78bfa' };
+    const COLORS = { neg: '#f85149', pos: '#10b981' };
 
     const num = v => (typeof v === 'number' && isFinite(v)) ? v : 0;
     const money = v => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(num(v));
@@ -23,7 +23,6 @@
     const short = p => { const [y, m] = String(p).split('-'); return `${MONTHS[m] || m}/${(y || '').slice(-2)}`; };
     const full = p => { const [y, m] = String(p).split('-'); return `${FULL[m] || m}/${y}`; };
     const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-    const cssVar = (n, fb) => (getComputedStyle(document.body).getPropertyValue(n) || '').trim() || fb;
 
     const state = { start: '', end: '', tab: 'indicators', built: false };
     const charts = {};
@@ -54,7 +53,7 @@
             <button class="tab-btn active" id="${P}tab-indicators" role="tab" aria-selected="true"><i class="fa-solid fa-chart-column"></i> Indicadores</button>
             <button class="tab-btn" id="${P}tab-table" role="tab" aria-selected="false"><i class="fa-solid fa-table-list"></i> Demonstrativo mensal</button>
             <div style="margin-left:auto; display:flex; align-items:center;">
-                <span class="badge ${P}period-badge" id="${P}period-label"></span>
+                <span class="badge" style="background: rgba(0, 79, 113, 0.2); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); font-size: 12px; padding: 6px 14px; font-weight: 600; border-radius: 20px;" id="${P}period-label"></span>
             </div>
         </div>
 
@@ -114,7 +113,7 @@
                 <div class="chart-header">
                     <div class="chart-title">
                         <h2>Compromisso mensal x Receitas</h2>
-                        <span class="${P}chart-note">Barras: o que a JLE pagou + despesas operacionais da TecnoDrill. Linha: receitas de clientes.</span>
+                        <span class="${P}chart-note">Compromisso do mês (pago pela JLE + despesas da TecnoDrill) ao lado das receitas de clientes</span>
                     </div>
                 </div>
                 <div class="chart-body" style="position:relative; height:340px; width:100%;">
@@ -126,7 +125,7 @@
                     <div class="chart-header">
                         <div class="chart-title">
                             <h2>Resultado da operação</h2>
-                            <span class="${P}chart-note">Por mês e acumulado no período</span>
+                            <span class="${P}chart-note">Receitas menos o compromisso do mês · <span id="${P}result-note"></span></span>
                         </div>
                     </div>
                     <div class="chart-body" style="position:relative; height:300px; width:100%;">
@@ -137,7 +136,7 @@
                     <div class="chart-header">
                         <div class="chart-title">
                             <h2>O que a JLE pagou</h2>
-                            <span class="${P}chart-note">Composição no período selecionado</span>
+                            <span class="${P}chart-note">Composição no período · laranja: despesas e repasses · azul: financiamentos</span>
                         </div>
                     </div>
                     <div class="chart-body" style="position:relative; height:300px; width:100%;">
@@ -268,22 +267,45 @@
         $('notice').style.display = 'flex';
     }
 
-    function baseOptions() {
-        const text = cssVar('--text-secondary', '#8b949e');
-        const grid = 'rgba(139,148,158,0.15)';
+    // Mesmo padrão visual dos gráficos do Consolidado JLE e da TecnoDrill
+    function theme() {
+        const isLight = document.body.classList.contains('light-theme');
         return {
-            responsive: true, maintainAspectRatio: false,
+            text: isLight ? '#1f2c3d' : '#f5f6f8',
+            muted: isLight ? '#637381' : '#8a99a8',
+            grid: isLight ? '#e0e6ed' : 'rgba(255, 255, 255, 0.06)'
+        };
+    }
+
+    function baseOptions(t) {
+        return {
+            responsive: true,
+            maintainAspectRatio: false,
+            layout: { padding: { top: 24, right: 12 } },
             interaction: { mode: 'index', intersect: false },
             plugins: {
-                legend: { labels: { color: text, font: { family: 'Outfit, Inter' }, usePointStyle: true, boxWidth: 8 } },
-                tooltip: { backgroundColor: '#161b22', borderColor: 'rgba(255,255,255,0.1)', borderWidth: 1, callbacks: { label: c => `${c.dataset.label}: ${money(c.parsed.y ?? c.parsed.x)}` } }
+                legend: {
+                    position: 'bottom',
+                    labels: { color: t.text, boxWidth: 14, usePointStyle: true, pointStyle: 'rectRounded', font: { family: 'Outfit', size: 11, weight: '500' }, padding: 16 }
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(10, 17, 24, 0.95)', titleColor: '#ffffff', bodyColor: '#ffffff',
+                    borderColor: 'rgba(255, 255, 255, 0.1)', borderWidth: 1, padding: 12, cornerRadius: 8,
+                    callbacks: { label: c => `${c.dataset.label}: ${money(c.raw)}` }
+                },
+                datalabels: { display: false }
             },
             scales: {
-                x: { ticks: { color: text }, grid: { display: false } },
-                y: { ticks: { color: text, callback: v => compact(v) }, grid: { color: grid } }
+                x: { grid: { display: false }, ticks: { color: t.muted, font: { family: 'Outfit', size: 11 }, maxRotation: 0, autoSkip: false } },
+                y: { beginAtZero: true, grace: '18%', grid: { color: t.grid }, ticks: { color: t.muted, font: { family: 'Outfit', size: 10 }, callback: v => compact(v) } }
             }
         };
     }
+
+    const topLabel = t => ({
+        anchor: 'end', align: 'top', offset: 4, clip: false,
+        color: t.muted, font: { family: 'Outfit', size: 9, weight: 'bold' }
+    });
 
     function draw(id, config) {
         if (typeof Chart === 'undefined') return;
@@ -293,34 +315,66 @@
     }
 
     function renderCharts(d, ms) {
+        const t = theme();
         const labels = ms.map(m => short(m.period));
 
-        const o1 = baseOptions();
-        o1.scales.x.stacked = true; o1.scales.y.stacked = true;
+        // 1) Compromisso do mês (JLE + TecnoDrill empilhados) ao lado das receitas
+        const o1 = baseOptions(t);
+        o1.scales.x.stacked = true;
+        o1.scales.y.stacked = true;
         draw('chart-month', {
             type: 'bar',
             data: {
                 labels, datasets: [
-                    { type: 'bar', label: 'Pago pela JLE', data: ms.map(m => m.jle_total), backgroundColor: COLORS.jle, borderRadius: 4, stack: 'c', order: 2 },
-                    { type: 'bar', label: 'Despesas Oper. TecnoDrill', data: ms.map(m => m.tecnodrill_ops), backgroundColor: COLORS.tec, borderRadius: 4, stack: 'c', order: 2 },
-                    { type: 'line', label: 'Receitas de clientes', data: ms.map(m => m.receitas), borderColor: COLORS.rec, backgroundColor: COLORS.rec, tension: 0.3, pointRadius: 4, borderWidth: 2.5, order: 1, stack: 'r' }
+                    {
+                        label: 'Receitas de clientes', data: ms.map(m => m.receitas), stack: 'rec',
+                        backgroundColor: '#10b981', hoverBackgroundColor: '#34d399', borderRadius: 4, borderWidth: 0,
+                        datalabels: Object.assign(topLabel(t), { display: c => num(c.dataset.data[c.dataIndex]) > 0, formatter: v => compact(v) })
+                    },
+                    {
+                        label: 'Pago pela JLE', data: ms.map(m => m.jle_total), stack: 'comp',
+                        backgroundColor: '#f39f18', hoverBackgroundColor: '#fbbf24', borderRadius: 4, borderWidth: 0
+                    },
+                    {
+                        label: 'Despesas Oper. TecnoDrill', data: ms.map(m => m.tecnodrill_ops), stack: 'comp',
+                        backgroundColor: '#004f71', hoverBackgroundColor: '#0a6a94', borderRadius: 4, borderWidth: 0,
+                        // rótulo do compromisso total no topo da coluna empilhada
+                        datalabels: Object.assign(topLabel(t), {
+                            display: c => num(ms[c.dataIndex].compromisso) > 0,
+                            formatter: (v, c) => compact(ms[c.dataIndex].compromisso)
+                        })
+                    }
                 ]
-            }, options: o1
+            },
+            options: o1
         });
 
-        let acc = 0;
-        const cumulative = ms.map(m => (acc += num(m.resultado)));
+        // 2) Resultado: barras para cima (faltou em vermelho, sobrou em verde), lendo de baixo para cima
+        const faltou = ms.map(m => num(m.resultado) < 0 ? -num(m.resultado) : 0);
+        const sobrou = ms.map(m => num(m.resultado) > 0 ? num(m.resultado) : 0);
+        const o2 = baseOptions(t);
+        o2.scales.x.stacked = true;
+        o2.scales.y.stacked = true;
+        o2.scales.x.ticks.font.size = 10;
+        o2.plugins.tooltip.callbacks.label = c => num(c.raw) ? `${c.dataset.label}: ${money(c.raw)}` : null;
+        const resLabel = color => Object.assign(topLabel(t), {
+            color, display: c => num(c.dataset.data[c.dataIndex]) > 0,
+            formatter: (v, c) => (c.datasetIndex === 0 ? '-' : '+') + compact(v)
+        });
         draw('chart-result', {
             type: 'bar',
             data: {
                 labels, datasets: [
-                    { type: 'bar', label: 'Resultado do mês', data: ms.map(m => m.resultado), backgroundColor: ms.map(m => num(m.resultado) < 0 ? COLORS.neg : COLORS.pos), borderRadius: 4, order: 2 },
-                    { type: 'line', label: 'Acumulado', data: cumulative, borderColor: COLORS.acc, backgroundColor: COLORS.acc, tension: 0.3, pointRadius: 3, borderWidth: 2, order: 1 }
+                    { label: 'Faltou no mês', data: faltou, backgroundColor: '#f85149', hoverBackgroundColor: '#ff6b63', borderRadius: 4, borderWidth: 0, datalabels: resLabel('#f85149') },
+                    { label: 'Sobrou no mês', data: sobrou, backgroundColor: '#10b981', hoverBackgroundColor: '#34d399', borderRadius: 4, borderWidth: 0, datalabels: resLabel('#10b981') }
                 ]
-            }, options: baseOptions()
+            },
+            options: o2
         });
+        const acc = ms.reduce((a, m) => a + num(m.resultado), 0);
+        $('result-note').innerHTML = `Acumulado no período: <strong style="color:${acc < 0 ? '#f85149' : '#10b981'}">${money(acc)}</strong>`;
 
-        // Composição: somente o que entrou no total pago pela JLE
+        // 3) Composição: somente o que entrou no total pago pela JLE
         const totals = (d.items || []).map(it => {
             const v = ms.reduce((a, m) => {
                 const o = outsideInfo(d, m);
@@ -329,15 +383,32 @@
             }, 0);
             return { label: it.label, v };
         }).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
-        const o3 = baseOptions();
+        const sumItems = totals.reduce((a, x) => a + x.v, 0);
+        const o3 = baseOptions(t);
         o3.indexAxis = 'y';
+        o3.layout.padding = { top: 4, right: 96 };
         o3.interaction = { mode: 'nearest', intersect: true, axis: 'y' };
         o3.plugins.legend.display = false;
-        o3.plugins.tooltip.callbacks.label = c => `${money(c.parsed.x)}`;
-        o3.scales = { x: { ticks: { color: o3.scales.x.ticks.color, callback: v => compact(v) }, grid: { color: 'rgba(139,148,158,0.15)' } }, y: { ticks: { color: o3.scales.y.ticks.color, font: { size: 11 } }, grid: { display: false } } };
+        o3.plugins.tooltip.callbacks.label = c => ` ${money(c.raw)} (${(c.raw / sumItems * 100).toFixed(1).replace('.', ',')}%)`;
+        o3.scales = {
+            x: { beginAtZero: true, grid: { color: t.grid }, ticks: { color: t.muted, font: { family: 'Outfit', size: 10 }, callback: v => compact(v) } },
+            y: { grid: { display: false }, ticks: { color: t.text, font: { family: 'Outfit', size: 11 } } }
+        };
         draw('chart-items', {
             type: 'bar',
-            data: { labels: totals.map(x => x.label), datasets: [{ label: 'Pago pela JLE', data: totals.map(x => x.v), backgroundColor: totals.map(x => /^financiamento/i.test(x.label) ? '#d97706' : COLORS.jle), borderRadius: 4 }] },
+            data: {
+                labels: totals.map(x => x.label),
+                datasets: [{
+                    label: 'Pago pela JLE', data: totals.map(x => x.v),
+                    backgroundColor: totals.map(x => /^financiamento/i.test(x.label) ? '#004f71' : '#f39f18'),
+                    borderRadius: 4, borderWidth: 0,
+                    datalabels: {
+                        display: true, anchor: 'end', align: 'end', offset: 4, clip: false,
+                        color: t.muted, font: { family: 'Outfit', size: 10, weight: 'bold' },
+                        formatter: v => `${compact(v)} (${(v / sumItems * 100).toFixed(1).replace('.', ',')}%)`
+                    }
+                }]
+            },
             options: o3
         });
     }
