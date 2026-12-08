@@ -1,43 +1,32 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 08/12/2026 08:33:56
+// Gerado automaticamente em 08/12/2026 10:53:36
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "08/12/2026 08:33:56",
+    "generated_at": "08/12/2026 10:53:36",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 14
   },
   "totais_gerais": {
     "total_financiado": 10435369.26,
-    "total_pago": 1635093.92,
-    "saldo_devedor": 12715768.3,
+    "total_pago": 1655349.4,
+    "saldo_devedor": 12695212.74,
     "total_parcelas": 730,
-    "total_pagas": 81,
-    "total_pendentes": 649,
-    "pct_quitado": 11.1,
+    "total_pagas": 82,
+    "total_pendentes": 648,
+    "pct_quitado": 11.2,
     "compromisso_mensal": 277455.26,
     "proxima_parcela": {
-      "contrato_id": "compra_terreno_sl",
-      "contrato_nome": "Compra Terreno São Leopoldo",
-      "categoria": "Imóveis",
-      "instituicao": "F. E. Hugentobler",
-      "numero": 14,
+      "contrato_id": "tecnodrill_5_a_perfuratriz",
+      "contrato_nome": "5ª Perfuratriz XCMG XZ230E",
+      "categoria": "Máquinas",
+      "instituicao": "Bradesco Financiamentos",
+      "numero": 1,
       "tipo": "Mensal",
-      "vencimento": "10/12/2026",
-      "vencimento_iso": "2026-12-10",
-      "prestacao": 20555.56
+      "vencimento": "13/12/2026",
+      "vencimento_iso": "2026-12-13",
+      "prestacao": 29848.64
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "compra_terreno_sl",
-        "contrato_nome": "Compra Terreno São Leopoldo",
-        "categoria": "Imóveis",
-        "instituicao": "F. E. Hugentobler",
-        "numero": 14,
-        "tipo": "Mensal",
-        "vencimento": "10/12/2026",
-        "vencimento_iso": "2026-12-10",
-        "prestacao": 20555.56
-      },
       {
         "contrato_id": "tecnodrill_5_a_perfuratriz",
         "contrato_nome": "5ª Perfuratriz XCMG XZ230E",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "29/12/2026",
         "vencimento_iso": "2026-12-29",
         "prestacao": 2128.65
+      },
+      {
+        "contrato_id": "senff_2948041",
+        "contrato_nome": "1ª Perfuratriz Senff (ECG)",
+        "categoria": "Máquinas",
+        "instituicao": "Banco Senff",
+        "numero": 15,
+        "tipo": "Mensal",
+        "vencimento": "30/12/2026",
+        "vencimento_iso": "2026-12-30",
+        "prestacao": 28211.44
       }
     ],
     "por_categoria": {
@@ -159,12 +159,12 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Imóveis": {
         "financiado": 2822000.0,
-        "pago": 362721.24,
-        "saldo_devedor": 2939277.8,
+        "pago": 382976.72,
+        "saldo_devedor": 2918722.24,
         "contratos": 2,
         "total_parcelas": 70,
-        "qtd_pagas": 15,
-        "pct_quitado": 21.4
+        "qtd_pagas": 16,
+        "pct_quitado": 22.9
       }
     },
     "por_instituicao": {
@@ -188,8 +188,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "F. E. Hugentobler": {
         "financiado": 370000.0,
-        "pago": 267221.24,
-        "saldo_devedor": 102777.8,
+        "pago": 287476.72,
+        "saldo_devedor": 82222.24,
         "contratos": 1
       },
       "Bradesco Financiamentos": {
@@ -215,8 +215,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1707029.52,
-        "total_pago": 1493065.58,
-        "total_pendente": 269328.36
+        "total_pago": 1513321.06,
+        "total_pendente": 248772.8
       },
       {
         "ano": 2027,
@@ -424,8 +424,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 307420.4,
-        "total_pago": 38132.86,
-        "total_pendente": 269328.36,
+        "total_pago": 58388.34,
+        "total_pendente": 248772.8,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56
@@ -1155,12 +1155,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 10,
         "total_financiado": 7463863.67,
-        "total_pago": 1605225.95,
-        "saldo_devedor": 8148402.07,
+        "total_pago": 1625481.43,
+        "saldo_devedor": 8127846.51,
         "total_parcelas": 490,
-        "total_pagas": 80,
-        "total_pendentes": 410,
-        "pct_quitado": 16.3,
+        "total_pagas": 81,
+        "total_pendentes": 409,
+        "pct_quitado": 16.5,
         "compromisso_mensal": 200834.69
       },
       "TECNODRILL": {
@@ -1180,12 +1180,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 10,
       "total_financiado": 7463863.67,
-      "total_pago": 1605225.95,
-      "saldo_devedor": 8148402.07,
+      "total_pago": 1625481.43,
+      "saldo_devedor": 8127846.51,
       "total_parcelas": 490,
-      "total_pagas": 80,
-      "total_pendentes": 410,
-      "pct_quitado": 16.3,
+      "total_pagas": 81,
+      "total_pendentes": 409,
+      "pct_quitado": 16.5,
       "compromisso_mensal": 200834.69
     },
     "TECNODRILL": {
@@ -8784,11 +8784,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 0.0,
       "prestacao_mensal": 20555.56,
       "total_parcelas": 18,
-      "qtd_pagas": 13,
-      "qtd_pendentes": 5,
-      "total_pago": 267221.24,
-      "saldo_devedor": 102777.8,
-      "pct_quitado": 72.2,
+      "qtd_pagas": 14,
+      "qtd_pendentes": 4,
+      "total_pago": 287476.72,
+      "saldo_devedor": 82222.24,
+      "pct_quitado": 77.8,
       "parcelas": [
         {
           "numero": 1,
@@ -9008,11 +9008,11 @@ window.FINANCIAMENTOS_DATA = {
           "prestacao": 20555.56,
           "juros": 0.0,
           "amortizacao": 20555.56,
-          "saldo_devedor": 20555.56,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0
+          "saldo_devedor": 0.0,
+          "status": "Pago",
+          "data_pagamento": "10/12/2026",
+          "valor_pago": 20255.48,
+          "diferenca": 300.08
         },
         {
           "numero": 15,
