@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 18:00:32
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 19:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-08 18:00:32",
+    "generated_at": "2026-12-08 19:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 244,
     "geocoded_new": 0
@@ -6991,8 +6991,8 @@ window.MDU_DATA = [
         "aging": "5",
         "relatorio_por": "Guilherme Henrique",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "",
         "area": "PETAA",
         "node": "PETAA",
@@ -7008,8 +7008,8 @@ window.MDU_DATA = [
         "data_baixa": "03/12/2026",
         "obs_baixa": "",
         "data_relatorio": "03/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-08T20:59:21.603Z",
+        "valor_medicao": 1040.31,
         "valor_repasse": 0.0,
         "lat": -29.8315504,
         "lng": -51.1262608,
