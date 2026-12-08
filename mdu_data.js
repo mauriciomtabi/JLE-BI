@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 14:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 14:17:30
 window.MDU_METADATA = {
-    "generated_at": "2026-12-08 14:00:09",
+    "generated_at": "2026-12-08 14:17:30",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 241,
-    "geocoded_new": 0
+    "total_rows": 242,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -7717,6 +7717,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.1663133,
         "lng": -51.4004617,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-256",
+        "endereco": "RUA URUGUAI 1900",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.034.M030",
+        "hps": 9,
+        "data_adicio": "08/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "08/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "08/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7739724,
+        "lng": -52.3562173,
         "geocodificado": true
     }
 ];
