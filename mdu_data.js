@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 15:00:17
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 15:14:41
 window.MDU_METADATA = {
-    "generated_at": "2026-12-08 15:00:17",
+    "generated_at": "2026-12-08 15:14:41",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 243,
+    "total_rows": 244,
     "geocoded_new": 1
 };
 
@@ -7754,6 +7754,38 @@ window.MDU_DATA = [
     {
         "os": "MDU_RS-257",
         "endereco": "RUA URUGUAI 1981 BL A",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.034.M030",
+        "hps": 8,
+        "data_adicio": "08/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "08/12/2026",
+        "segunda_visita": "08/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "08/12/2026",
+        "data_fusao": "",
+        "data_baixa": "08/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "08/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7783467,
+        "lng": -52.3374278,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-258",
+        "endereco": "RUA URUGUAI 1991 BL B",
         "cidade": "PELOTAS",
         "cluster": "PAE",
         "aging": "0",
