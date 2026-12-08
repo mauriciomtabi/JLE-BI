@@ -267,9 +267,15 @@
 /* Cards de Composição da Carteira por Categoria */
 .fin-composition-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 14px;
     margin-bottom: 20px;
+}
+
+@media (max-width: 1300px) and (min-width: 901px) {
+    .fin-composition-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 900px) {
@@ -303,6 +309,11 @@
 .fin-composition-card.card-imoveis {
     border-top: 3px solid #8b5cf6;
     background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.08), var(--bg-card) 75%);
+}
+
+.fin-composition-card.card-capital {
+    border-top: 3px solid #10b981;
+    background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.08), var(--bg-card) 75%);
 }
 
 .fin-composition-card.card-veiculos {
@@ -449,6 +460,12 @@
     background: rgba(245, 158, 11, 0.15);
     color: #fbbf24;
     border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.fin-badge-cat-capital {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
 .fin-badge-cat-imoveis {

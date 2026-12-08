@@ -222,6 +222,160 @@ def estimate_monthly_rate(pv, pmt, n):
         r = max(0.0001, min(0.15, r_new))
     return round(r * 100.0, 2)
 
+def _norm_txt(v):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(v or "")).lower()
+    return "".join(ch for ch in t if not unicodedata.combining(ch)).strip()
+
+def extract_controle_pagamentos_contract(fpath, fname, empresa="JLE"):
+    """
+    Modelo "Controle de pagamentos" (ex.: Empréstimo Sicoob Confiança):
+    - aba 'Extrato SAC' (ou similar): condições do contrato + parcelas futuras do extrato do banco
+    - aba 'Histórico pago': parcelas já pagas (pode haver pagamento parcial, várias linhas por parcela)
+    - aba 'Pagamentos': lançamentos mensais a partir do extrato (valor pago de cada parcela futura)
+    Retorna None se a planilha não seguir esse modelo (aí o parser genérico tenta).
+    """
+    wb = load_wb_resilient(fpath)
+    if not wb:
+        return None
+    sheets = {_norm_txt(n): wb[n] for n in wb.sheetnames}
+    ws_ext = next((ws for n, ws in sheets.items() if n.startswith("extrato")), None)
+    ws_hist = next((ws for n, ws in sheets.items() if "historico" in n and "pag" in n), None)
+    ws_lanc = next((ws for n, ws in sheets.items() if n.startswith("pagamento") or n.startswith("lancamento")), None)
+    if ws_ext is None or ws_hist is None:
+        return None
+
+    def header_row(ws, must):
+        for r in range(1, min(ws.max_row, 40) + 1):
+            vals = [_norm_txt(ws.cell(r, c).value) for c in range(1, min(ws.max_column, 15) + 1)]
+            if vals and vals[0] == "parcela" and any(must in v for v in vals):
+                return r, vals
+        return None, None
+
+    # Condições do contrato: rótulo seguido do valor na célula ao lado
+    cond = {}
+    for r in range(1, 14):
+        for c in range(1, min(ws_ext.max_column, 12)):
+            lab = _norm_txt(ws_ext.cell(r, c).value)
+            if lab and not isinstance(ws_ext.cell(r, c).value, (int, float)):
+                cond.setdefault(lab, ws_ext.cell(r, c + 1).value)
+
+    def cond_get(*keys):
+        for k, v in cond.items():
+            if any(k.startswith(x) for x in keys) and v not in (None, ""):
+                return v
+        return None
+
+    r_ext, h_ext = header_row(ws_ext, "juros")
+    r_hist, h_hist = header_row(ws_hist, "valor pago")
+    if not r_ext or not r_hist:
+        return None
+    col = lambda hdr, *names: next((i + 1 for i, v in enumerate(hdr) if any(v.startswith(n) for n in names)), None)
+    e_venc, e_parc, e_jur = col(h_ext, "vencimento"), col(h_ext, "parcela no extrato", "parcela no", "prestacao", "valor da parcela"), col(h_ext, "juros")
+    e_amort, e_saldo = col(h_ext, "amortizacao"), col(h_ext, "principal final", "saldo")
+    h_venc, h_pgto, h_valor = col(h_hist, "vencimento"), col(h_hist, "pagamento"), col(h_hist, "valor pago")
+    if not (e_venc and e_parc and h_venc and h_valor):
+        return None
+
+    parcelas = {}
+    # 1) Parcelas já pagas (histórico). Parcela 0 = recálculo do plano, ignorada.
+    for r in range(r_hist + 1, ws_hist.max_row + 1):
+        n = ws_hist.cell(r, 1).value
+        if not isinstance(n, (int, float)) or int(n) <= 0:
+            continue
+        n = int(n)
+        valor = parse_val(ws_hist.cell(r, h_valor).value)
+        venc = parse_date(ws_hist.cell(r, h_venc).value)
+        dt_pg = parse_date(ws_hist.cell(r, h_pgto).value) if h_pgto else venc
+        p = parcelas.setdefault(n, {"numero": n, "tipo": "Mensal", "vencimento": venc, "prestacao": 0.0,
+                                    "juros": 0.0, "amortizacao": 0.0, "saldo_devedor": 0.0, "status": "Pago",
+                                    "data_pagamento": dt_pg, "valor_pago": 0.0, "diferenca": 0.0})
+        p["valor_pago"] = round(p["valor_pago"] + valor, 2)
+        p["prestacao"] = p["valor_pago"]
+        if dt_pg:
+            p["data_pagamento"] = dt_pg  # último pagamento da parcela
+
+    # 2) Lançamentos mensais (valor pago das parcelas do extrato)
+    pagos_lanc = {}
+    if ws_lanc is not None:
+        r_l, h_l = header_row(ws_lanc, "valor pago")
+        l_valor = col(h_l, "valor pago") if r_l else None
+        if r_l and l_valor:
+            for r in range(r_l + 1, ws_lanc.max_row + 1):
+                n = ws_lanc.cell(r, 1).value
+                v = ws_lanc.cell(r, l_valor).value
+                if isinstance(n, (int, float)) and isinstance(v, (int, float)) and v > 0:
+                    pagos_lanc[int(n)] = round(float(v), 2)
+
+    # 3) Parcelas do extrato (em aberto na data do extrato)
+    for r in range(r_ext + 1, ws_ext.max_row + 1):
+        n = ws_ext.cell(r, 1).value
+        if not isinstance(n, (int, float)) or int(n) <= 0 or int(n) in parcelas:
+            continue
+        n = int(n)
+        venc = parse_date(ws_ext.cell(r, e_venc).value)
+        prest = parse_val(ws_ext.cell(r, e_parc).value)
+        if not venc or prest <= 0:
+            continue
+        pago = pagos_lanc.get(n, 0.0)
+        parcelas[n] = {
+            "numero": n, "tipo": "Mensal", "vencimento": venc, "prestacao": prest,
+            "juros": parse_val(ws_ext.cell(r, e_jur).value) if e_jur else 0.0,
+            "amortizacao": parse_val(ws_ext.cell(r, e_amort).value) if e_amort else 0.0,
+            "saldo_devedor": parse_val(ws_ext.cell(r, e_saldo).value) if e_saldo else 0.0,
+            "status": "Pago" if pago > 0 else "Pendente",
+            "data_pagamento": venc if pago > 0 else "",
+            "valor_pago": pago, "diferenca": round(pago - prest, 2) if pago > 0 else 0.0,
+        }
+
+    if not parcelas:
+        return None
+    lista = [parcelas[k] for k in sorted(parcelas)]
+    for p in lista:
+        p["vencimento_iso"] = date_to_iso(p["vencimento"])
+        p["mes_ano"] = date_to_mes_ano(p["vencimento"])
+        p["ano"] = date_to_ano(p["vencimento"])
+
+    pendentes = [p for p in lista if p["status"] != "Pago"]
+    pagas = [p for p in lista if p["status"] == "Pago"]
+    lower = _norm_txt(fname)
+    instituicao = "Financeira / Banco"
+    for k, inst in [("sicoob", "SICOOB"), ("senff", "Banco Senff"), ("bradesco", "Bradesco"), ("itau", "Itaú"), ("santander", "Santander"), ("caixa", "Caixa Econômica"), ("safra", "Banco Safra")]:
+        if k in lower:
+            instituicao = inst
+            break
+    nome = os.path.splitext(fname)[0].replace("_", " ").strip()
+    nome = nome[len("Financiamento "):] if nome.lower().startswith("financiamento ") else nome
+    titulo = _norm_txt(ws_lanc.cell(1, 1).value if ws_lanc is not None else "")
+    capital_giro = "capital de giro" in titulo or "emprestimo" in lower
+    taxa = cond_get("juros contratuais", "taxa")
+    slug = "".join(ch if ch.isalnum() else "_" for ch in _norm_txt(nome)).strip("_")
+    contrato = {
+        "id": f"cp_{slug}",
+        "empresa": empresa,
+        "nome": nome,
+        "arquivo": fname,
+        "instituicao": instituicao,
+        "categoria": "Capital de Giro" if capital_giro else "Outros",
+        "contrato": str(cond_get("contrato") or "").strip(),
+        "produto": "Capital de Giro" if capital_giro else "Empréstimo",
+        "sistema": str(cond_get("sistema") or "SAC").strip().replace("SAC decrescente", "SAC Decrescente"),
+        "data_operacao": parse_date(cond_get("data da operacao")),
+        "vencimento_final": parse_date(cond_get("vencimento final")) or lista[-1]["vencimento"],
+        "valor_financiado": parse_val(cond_get("valor da operacao", "valor financiado")),
+        "valor_liquido": parse_val(cond_get("valor liquido")),
+        "taxa_mensal": round(float(taxa) * (100.0 if float(taxa) < 1 else 1.0), 4) if isinstance(taxa, (int, float)) else 0.0,
+        "prestacao_mensal": pendentes[0]["prestacao"] if pendentes else 0.0,
+        "total_parcelas": len(lista),
+        "qtd_pagas": len(pagas),
+        "qtd_pendentes": len(pendentes),
+        "total_pago": round(sum(p["valor_pago"] for p in lista), 2),
+        "saldo_devedor": round(sum(p["prestacao"] for p in pendentes), 2),
+        "parcelas": lista,
+    }
+    contrato["pct_quitado"] = round(contrato["qtd_pagas"] / contrato["total_parcelas"] * 100.0, 1) if contrato["total_parcelas"] else 0.0
+    return contrato
+
 def extract_generic_contract(folder, fname, empresa="JLE"):
     """
     Parser universal e resiliente para qualquer nova planilha de financiamento
@@ -1098,7 +1252,7 @@ def extract_all_contracts(folder):
                     processed_files.add(base_fname)
                     print(f"[ETL Tecnodrill] Contrato integrado: {c_tec['nome']} (CCB: {c_tec['contrato']}, Saldo: R$ {c_tec['saldo_devedor']:,.2f})")
                 else:
-                    dynamic_c = extract_generic_contract(tec_folder_found, fname, empresa="TECNODRILL")
+                    dynamic_c = extract_controle_pagamentos_contract(fpath, fname, empresa="TECNODRILL") or extract_generic_contract(tec_folder_found, fname, empresa="TECNODRILL")
                     if dynamic_c:
                         contratos.append(dynamic_c)
                         processed_files.add(fname)
@@ -1129,7 +1283,15 @@ def extract_all_contracts(folder):
                 # Definir empresa se estiver em pasta ou nome
                 emp_target = "TECNODRILL" if "tecnodrill" in j_dir.lower() or "tecnodrill" in fname.lower() else "JLE"
                 print(f"[ETL Dinâmico {emp_target}] Nova planilha detectada: {fname}. Processando contrato...")
-                dynamic_contract = extract_generic_contract(j_dir, fname, empresa=emp_target)
+                dynamic_contract = None
+                try:
+                    dynamic_contract = extract_controle_pagamentos_contract(fpath, fname, empresa=emp_target)
+                    if dynamic_contract:
+                        print(f"[ETL Dinâmico {emp_target}] Modelo 'controle de pagamentos' reconhecido: {fname}")
+                except Exception as e:
+                    print(f"[ETL Dinâmico {emp_target}] Modelo 'controle de pagamentos' falhou em {fname}: {e}")
+                if not dynamic_contract:
+                    dynamic_contract = extract_generic_contract(j_dir, fname, empresa=emp_target)
                 if dynamic_contract:
                     contratos.append(dynamic_contract)
                     processed_files.add(fname)
@@ -1176,7 +1338,7 @@ def consolidate_data(contratos, source_folder):
     
     # Agrupamento por Categoria
     por_categoria = {}
-    all_categories = list(dict.fromkeys(["Máquinas", "Veículos", "Imóveis"] + [c.get("categoria", "Outros") for c in contratos]))
+    all_categories = list(dict.fromkeys(["Máquinas", "Veículos", "Imóveis", "Capital de Giro"] + [c.get("categoria", "Outros") for c in contratos]))
     for cat in all_categories:
         c_list = [c for c in contratos if c["categoria"] == cat]
         fin = round(sum(c["valor_financiado"] for c in c_list), 2)
@@ -1239,7 +1401,8 @@ def consolidate_data(contratos, source_folder):
                         "total_pendente": 0.0,
                         "maquinas": 0.0,
                         "veiculos": 0.0,
-                        "imoveis": 0.0
+                        "imoveis": 0.0,
+                        "capital_giro": 0.0
                     }
                 val = p["prestacao"]
                 cat = c["categoria"]
@@ -1250,6 +1413,8 @@ def consolidate_data(contratos, source_folder):
                     meses_map[m_key]["veiculos"] = round(meses_map[m_key]["veiculos"] + val, 2)
                 elif cat == "Imóveis":
                     meses_map[m_key]["imoveis"] = round(meses_map[m_key]["imoveis"] + val, 2)
+                elif cat == "Capital de Giro":
+                    meses_map[m_key]["capital_giro"] = round(meses_map[m_key]["capital_giro"] + val, 2)
                 
                 if p["status"] == "Pago":
                     meses_map[m_key]["total_pago"] = round(meses_map[m_key]["total_pago"] + p["valor_pago"], 2)

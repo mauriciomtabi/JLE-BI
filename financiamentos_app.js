@@ -277,6 +277,14 @@
                 cardClass: 'card-veiculos',
                 badgeClass: 'fin-badge-cat-veiculos',
                 color: '#f59e0b'
+            },
+            {
+                key: 'Capital de Giro',
+                title: 'Capital de Giro & Empréstimos',
+                icon: 'fa-sack-dollar',
+                cardClass: 'card-capital',
+                badgeClass: 'fin-badge-cat-capital',
+                color: '#10b981'
             }
         ];
 
@@ -358,7 +366,7 @@
 
         const mapComp = {};
         labels.forEach(comp => {
-            mapComp[comp] = { maquinas: 0, imoveis: 0, veiculos: 0, total: 0 };
+            mapComp[comp] = { maquinas: 0, imoveis: 0, veiculos: 0, capital: 0, total: 0 };
         });
 
         const hasFilters = (state.filterEmpresa !== 'TODAS' || state.filterCategoria !== 'TODAS' || state.filterInstituicao !== 'TODAS' || state.filterStatus !== 'TODOS' || state.searchQuery);
@@ -369,6 +377,7 @@
                     mapComp[m.competencia].maquinas = m.maquinas || 0;
                     mapComp[m.competencia].imoveis = m.imoveis || 0;
                     mapComp[m.competencia].veiculos = m.veiculos || 0;
+                    mapComp[m.competencia].capital = m.capital_giro || 0;
                     mapComp[m.competencia].total = m.total_previsto || 0;
                 }
             });
@@ -382,6 +391,7 @@
                         if (cat === 'Máquinas') mapComp[comp].maquinas += v;
                         else if (cat === 'Imóveis') mapComp[comp].imoveis += v;
                         else if (cat === 'Veículos') mapComp[comp].veiculos += v;
+                        else if (cat === 'Capital de Giro') mapComp[comp].capital += v;
                         mapComp[comp].total += v;
                     }
                 });
@@ -391,6 +401,7 @@
         const maq = labels.map(c => mapComp[c].maquinas);
         const imo = labels.map(c => mapComp[c].imoveis);
         const vei = labels.map(c => mapComp[c].veiculos);
+        const cap = labels.map(c => mapComp[c].capital);
         const tot = labels.map(c => mapComp[c].total);
 
         // Plugin de Linha Vertical Guia no Cursor (Crosshair)
@@ -498,6 +509,20 @@
                         order: 2,
                         yAxisID: 'y',
                         datalabels: { display: false }
+                    },
+                    {
+                        type: 'bar',
+                        label: 'Capital de Giro & Empréstimos',
+                        data: cap,
+                        backgroundColor: 'rgba(16, 185, 129, 0.6)',
+                        borderColor: '#10b981',
+                        borderWidth: 1,
+                        stack: 'stack1',
+                        borderRadius: 3,
+                        order: 2,
+                        yAxisID: 'y',
+                        hidden: !cap.some(v => v > 0),
+                        datalabels: { display: false }
                     }
                 ]
             },
@@ -596,7 +621,7 @@
 
         let html = '';
         contracts.forEach(c => {
-            const catBadgeClass = c.categoria === 'Máquinas' ? 'fin-badge-cat-maquinas' : (c.categoria === 'Veículos' ? 'fin-badge-cat-veiculos' : 'fin-badge-cat-imoveis');
+            const catBadgeClass = c.categoria === 'Máquinas' ? 'fin-badge-cat-maquinas' : (c.categoria === 'Veículos' ? 'fin-badge-cat-veiculos' : (c.categoria === 'Capital de Giro' ? 'fin-badge-cat-capital' : 'fin-badge-cat-imoveis'));
             const empBadgeClass = (c.empresa === 'TECNODRILL') ? 'fin-badge-empresa-tecnodrill' : 'fin-badge-empresa-jle';
             const empIcon = (c.empresa === 'TECNODRILL') ? 'fa-person-digging' : 'fa-tower-cell';
             const pct = c.pct_quitado || 0;
@@ -1031,7 +1056,8 @@
                                 total_pendente: 0,
                                 maquinas: 0,
                                 veiculos: 0,
-                                imoveis: 0
+                                imoveis: 0,
+                                capital_giro: 0
                             };
                         }
                         const val = p.prestacao || 0;
@@ -1039,6 +1065,7 @@
                         if (c.categoria === 'Máquinas') mesesMap[mKey].maquinas = Math.round((mesesMap[mKey].maquinas + val) * 100) / 100;
                         else if (c.categoria === 'Veículos') mesesMap[mKey].veiculos = Math.round((mesesMap[mKey].veiculos + val) * 100) / 100;
                         else if (c.categoria === 'Imóveis') mesesMap[mKey].imoveis = Math.round((mesesMap[mKey].imoveis + val) * 100) / 100;
+                        else if (c.categoria === 'Capital de Giro') mesesMap[mKey].capital_giro = Math.round((mesesMap[mKey].capital_giro + val) * 100) / 100;
                         if (p.status === 'Pago') {
                             mesesMap[mKey].total_pago = Math.round((mesesMap[mKey].total_pago + (p.valor_pago || 0)) * 100) / 100;
                         } else {
@@ -1058,6 +1085,7 @@
                 <td class="num" style="color: #58a6ff;">${m.maquinas > 0 ? formatMoeda(m.maquinas) : '–'}</td>
                 <td class="num" style="color: #f59e0b;">${m.veiculos > 0 ? formatMoeda(m.veiculos) : '–'}</td>
                 <td class="num" style="color: #00d2d3;">${m.imoveis > 0 ? formatMoeda(m.imoveis) : '–'}</td>
+                <td class="num" style="color: #10b981;">${m.capital_giro > 0 ? formatMoeda(m.capital_giro) : '–'}</td>
                 <td class="num" style="font-weight: 700; color: var(--text-primary);">${formatMoeda(m.total_previsto)}</td>
                 <td class="num" style="color: #10b981; font-weight: 600;">${m.total_pago > 0 ? formatMoeda(m.total_pago) : '–'}</td>
                 <td class="num" style="color: #f59e0b; font-weight: 600;">${m.total_pendente > 0 ? formatMoeda(m.total_pendente) : '–'}</td>
@@ -1138,6 +1166,7 @@
             'Máquinas (R$)': m.maquinas,
             'Veículos (R$)': m.veiculos,
             'Imóveis (R$)': m.imoveis,
+            'Capital de Giro (R$)': m.capital_giro || 0,
             'Total Previsto (R$)': m.total_previsto,
             'Total Pago (R$)': m.total_pago,
             'Total Pendente (R$)': m.total_pendente
