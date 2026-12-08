@@ -1,11 +1,11 @@
 /**
  * BI JLE TELECOM - BASE DE DADOS: ENGENHARIA CLARO PARANÁ
- * Gerado automaticamente via update_engenharia.py em 08/12/2026 13:32:48
+ * Gerado automaticamente via update_engenharia.py em 08/12/2026 17:32:52
  * Fonte: Controle DE OBRAS - PR.xlsx
  */
 
 window.ENGENHARIA_METADATA = {
-  "generated_at": "08/12/2026 13:32:48",
+  "generated_at": "08/12/2026 17:32:52",
   "source_file": "Controle DE OBRAS - PR.xlsx",
   "version": "1.0"
 };
@@ -13,19 +13,19 @@ window.ENGENHARIA_METADATA = {
 window.ENGENHARIA_DATA = {
   "summary": {
     "total_obras": 128,
-    "total_oss": 203,
-    "total_orcado": 11491679.35,
-    "total_medido": 6695191.78,
-    "total_p1": 3771346.63,
+    "total_oss": 204,
+    "total_orcado": 11530376.87,
+    "total_medido": 6720080.2,
+    "total_p1": 3796235.05,
     "total_p2": 1142024.25,
     "total_p3": 44974.14,
     "total_final": 1736846.76,
-    "saldo_a_medir": 4796487.57,
+    "saldo_a_medir": 4810296.67,
     "pct_executado": 58.3,
     "obras_finalizadas": 47,
     "obras_em_andamento": 81,
     "obras_em_aberto": 81,
-    "saldo_em_aberto": 5066376.51,
+    "saldo_em_aberto": 5080185.61,
     "obras_criticas_aging": 69,
     "obras_mais_180d": 62,
     "media_dias_aberto": 245,
@@ -48,19 +48,19 @@ window.ENGENHARIA_DATA = {
       "mais_180d": {
         "label": "Mais de 180 dias",
         "count": 62,
-        "saldo": 3473593.05
+        "saldo": 3487402.15
       }
     },
     "oss_finalizadas": 81,
     "status_obras_counts": {
       "Finalizado": 47,
-      "Executado Parcial": 43,
-      "Não Executado": 38
+      "Executado Parcial": 44,
+      "Não Executado": 37
     },
     "status_oss_counts": {
       "Finalizado": 81,
-      "Executado Parcial": 74,
-      "Não Executado": 48
+      "Executado Parcial": 76,
+      "Não Executado": 47
     }
   },
   "cidades": [
@@ -228,9 +228,9 @@ window.ENGENHARIA_DATA = {
       "saldo": 49342.82,
       "pct_executado": 79.5,
       "dt_inicio": "2025-12-15",
-      "ultima_movimentacao": "2026-11-23",
+      "ultima_movimentacao": "2026-12-08",
       "dias_aberto": 358,
-      "dias_sem_mov": 15,
+      "dias_sem_mov": 0,
       "faixa_aging": "Mais de 180 dias",
       "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
       "is_em_aberto": true,
@@ -295,8 +295,8 @@ window.ENGENHARIA_DATA = {
           "v_p1": 47300.53,
           "dt_wf_p1": "2026-05-26",
           "st_p1": "FINALIZADO",
-          "om_p2": null,
-          "dt_env_p2": null,
+          "om_p2": "solicitado",
+          "dt_env_p2": "2026-12-08",
           "v_p2": 0.0,
           "dt_wf_p2": null,
           "st_p2": null,
@@ -314,9 +314,9 @@ window.ENGENHARIA_DATA = {
           "saldo": 12838.63,
           "status": "Executado Parcial",
           "dt_inicio": "2025-12-15",
-          "ultima_movimentacao": "2026-05-26",
+          "ultima_movimentacao": "2026-12-08",
           "dias_aberto": 358,
-          "dias_sem_mov": 196,
+          "dias_sem_mov": 0,
           "faixa_aging": "Mais de 180 dias",
           "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
           "is_em_aberto": true
@@ -3083,8 +3083,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": true
         },
         {
-          "id": "OS-205",
-          "row_num": 205,
+          "id": "OS-206",
+          "row_num": 206,
           "obra": "PRCSC74",
           "site": "PRCSC74",
           "cidade": "CASCAVEL",
@@ -9431,7 +9431,7 @@ window.ENGENHARIA_DATA = {
           "v_p2": 126946.59,
           "dt_wf_p2": null,
           "st_p2": "FINALIZADO",
-          "om_p3": null,
+          "om_p3": "solicitado",
           "dt_env_p3": null,
           "v_p3": 0.0,
           "dt_wf_p3": null,
@@ -9951,29 +9951,30 @@ window.ENGENHARIA_DATA = {
     {
       "id": "OBRA-094",
       "nome": "PRCSF98-PRCSFE4",
-      "qtd_os": 1,
+      "qtd_os": 2,
       "sites": [
-        "PRCSF98"
+        "PRCSF98",
+        "PRCSFE4"
       ],
       "cidade": "CURITIBA",
       "cidades": [
         "CURITIBA"
       ],
-      "status": "Não Executado",
-      "v_orc": 0.0,
-      "v_p1": 0.0,
+      "status": "Executado Parcial",
+      "v_orc": 38697.52,
+      "v_p1": 24888.42,
       "v_p2": 0.0,
       "v_p3": 0.0,
       "v_fn": 0.0,
-      "v_medido": 0.0,
-      "saldo": 0.0,
-      "pct_executado": 0.0,
+      "v_medido": 24888.42,
+      "saldo": 13809.1,
+      "pct_executado": 64.3,
       "dt_inicio": "2026-06-09",
-      "ultima_movimentacao": "2026-06-09",
+      "ultima_movimentacao": "2026-12-08",
       "dias_aberto": 182,
-      "dias_sem_mov": 182,
+      "dias_sem_mov": 0,
       "faixa_aging": "Mais de 180 dias",
-      "pendencia": "Sem Medições Registradas — Iniciar Execução em Campo",
+      "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
       "is_em_aberto": true,
       "oss": [
         {
@@ -9985,14 +9986,14 @@ window.ENGENHARIA_DATA = {
           "dt_solic_orc": null,
           "dt_env_orc": "2026-06-09",
           "aprov_orc": null,
-          "om_orc": null,
-          "v_orc": 0.0,
+          "om_orc": "5477853",
+          "v_orc": 19348.76,
           "dt_aprov_orc": null,
-          "om_p1": null,
-          "dt_env_p1": null,
-          "v_p1": 0.0,
+          "om_p1": "5477853",
+          "dt_env_p1": "2026-12-08",
+          "v_p1": 12444.21,
           "dt_wf_p1": null,
-          "st_p1": null,
+          "st_p1": "MED CONCLUIDA",
           "om_p2": null,
           "dt_env_p2": null,
           "v_p2": 0.0,
@@ -10008,15 +10009,58 @@ window.ENGENHARIA_DATA = {
           "v_fn": 0.0,
           "dt_wf_fn": null,
           "st_wf": null,
-          "v_medido": 0.0,
-          "saldo": 0.0,
-          "status": "Não Executado",
+          "v_medido": 12444.21,
+          "saldo": 6904.55,
+          "status": "Executado Parcial",
           "dt_inicio": "2026-06-09",
-          "ultima_movimentacao": "2026-06-09",
+          "ultima_movimentacao": "2026-12-08",
           "dias_aberto": 182,
-          "dias_sem_mov": 182,
+          "dias_sem_mov": 0,
           "faixa_aging": "Mais de 180 dias",
-          "pendencia": "Sem Medições Registradas — Iniciar Execução em Campo",
+          "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
+          "is_em_aberto": true
+        },
+        {
+          "id": "OS-165",
+          "row_num": 165,
+          "obra": "PRCSF98-PRCSFE4",
+          "site": "PRCSFE4",
+          "cidade": "CURITIBA",
+          "dt_solic_orc": null,
+          "dt_env_orc": "2026-06-09",
+          "aprov_orc": null,
+          "om_orc": "5477910",
+          "v_orc": 19348.76,
+          "dt_aprov_orc": null,
+          "om_p1": "5477910",
+          "dt_env_p1": "2026-12-08",
+          "v_p1": 12444.21,
+          "dt_wf_p1": null,
+          "st_p1": "MED CONCLUIDA",
+          "om_p2": null,
+          "dt_env_p2": null,
+          "v_p2": 0.0,
+          "dt_wf_p2": null,
+          "st_p2": null,
+          "om_p3": null,
+          "dt_env_p3": null,
+          "v_p3": 0.0,
+          "dt_wf_p3": null,
+          "st_p3": null,
+          "om_fn": null,
+          "dt_env_fn": null,
+          "v_fn": 0.0,
+          "dt_wf_fn": null,
+          "st_wf": null,
+          "v_medido": 12444.21,
+          "saldo": 6904.55,
+          "status": "Executado Parcial",
+          "dt_inicio": "2026-06-09",
+          "ultima_movimentacao": "2026-12-08",
+          "dias_aberto": 182,
+          "dias_sem_mov": 0,
+          "faixa_aging": "Mais de 180 dias",
+          "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
           "is_em_aberto": true
         }
       ]
@@ -10050,15 +10094,15 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-165",
-          "row_num": 165,
+          "id": "OS-166",
+          "row_num": 166,
           "obra": "PRMGAB1",
           "site": "PRMGAB1",
           "cidade": "MARINGÁ",
           "dt_solic_orc": null,
           "dt_env_orc": "2026-06-09",
           "aprov_orc": null,
-          "om_orc": null,
+          "om_orc": "5477910",
           "v_orc": 0.0,
           "dt_aprov_orc": null,
           "om_p1": null,
@@ -10123,8 +10167,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-166",
-          "row_num": 166,
+          "id": "OS-167",
+          "row_num": 167,
           "obra": "PRCAB01",
           "site": "PRCAB01",
           "cidade": "CAMBÉ",
@@ -10196,8 +10240,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-167",
-          "row_num": 167,
+          "id": "OS-168",
+          "row_num": 168,
           "obra": "PRGRP28",
           "site": "PRGRP28",
           "cidade": "GUARAPUAVA",
@@ -10271,8 +10315,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-168",
-          "row_num": 168,
+          "id": "OS-169",
+          "row_num": 169,
           "obra": "PRCSF88-PRCSFC7-PRCPH68",
           "site": "PRCSF88",
           "cidade": "CURITIBA",
@@ -10314,8 +10358,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": true
         },
         {
-          "id": "OS-169",
-          "row_num": 169,
+          "id": "OS-170",
+          "row_num": 170,
           "obra": "PRCSF88-PRCSFC7-PRCPH68",
           "site": "PRCSFC7",
           "cidade": "CURITIBA",
@@ -10357,8 +10401,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": true
         },
         {
-          "id": "OS-170",
-          "row_num": 170,
+          "id": "OS-171",
+          "row_num": 171,
           "obra": "PRCSF88-PRCSFC7-PRCPH68",
           "site": "PRCPH68",
           "cidade": "CURITIBA",
@@ -10430,8 +10474,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-171",
-          "row_num": 171,
+          "id": "OS-172",
+          "row_num": 172,
           "obra": "MELHORIA DE REDE - SÃO JOSE DOS PINHAIS",
           "site": "PR-SITE",
           "cidade": "FAZENDA RIO GRANDE",
@@ -10503,8 +10547,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-172",
-          "row_num": 172,
+          "id": "OS-173",
+          "row_num": 173,
           "obra": "PRLDAD8",
           "site": "PRLDAD8",
           "cidade": "LONDRINA",
@@ -10552,7 +10596,7 @@ window.ENGENHARIA_DATA = {
       "nome": "PRGTU12-02 - PRGTU14 - PRGTU15",
       "qtd_os": 1,
       "sites": [
-        "PRGTU15"
+        "PRGTU12"
       ],
       "cidade": "GUARATUBA",
       "cidades": [
@@ -10576,10 +10620,10 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-173",
-          "row_num": 173,
+          "id": "OS-174",
+          "row_num": 174,
           "obra": "PRGTU12-02 - PRGTU14 - PRGTU15",
-          "site": "PRGTU15",
+          "site": "PRGTU12",
           "cidade": "GUARATUBA",
           "dt_solic_orc": null,
           "dt_env_orc": "2026-05-15",
@@ -10649,8 +10693,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-174",
-          "row_num": 174,
+          "id": "OS-175",
+          "row_num": 175,
           "obra": "PRPGO69",
           "site": "PRPGO69",
           "cidade": "PONTA GROSSA",
@@ -10722,8 +10766,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-175",
-          "row_num": 175,
+          "id": "OS-176",
+          "row_num": 176,
           "obra": "PRQBS01-01 – PRQBS03",
           "site": "PRQBS03",
           "cidade": "QUATRO BARRAS",
@@ -10795,8 +10839,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-176",
-          "row_num": 176,
+          "id": "OS-177",
+          "row_num": 177,
           "obra": "PRCPM15",
           "site": "PRCPM15",
           "cidade": "CAMPO MOURÃO",
@@ -10868,8 +10912,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-177",
-          "row_num": 177,
+          "id": "OS-178",
+          "row_num": 178,
           "obra": "PRQBS01 - PRPNS18 - PRPQA18",
           "site": "PRQBS01",
           "cidade": "QUATRO BARRAS",
@@ -10941,8 +10985,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-178",
-          "row_num": 178,
+          "id": "OS-179",
+          "row_num": 179,
           "obra": "PRMOS17 - REMANEJAMENTO PRMOS05",
           "site": "PRMOS17",
           "cidade": "MATINHOS",
@@ -11014,8 +11058,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-179",
-          "row_num": 179,
+          "id": "OS-180",
+          "row_num": 180,
           "obra": "SETOR REMOTO - PRCCEB3_001",
           "site": "PRCCEB3_001",
           "cidade": "CURITIBA",
@@ -11087,8 +11131,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-180",
-          "row_num": 180,
+          "id": "OS-181",
+          "row_num": 181,
           "obra": "PRPLM05",
           "site": "PRPLM05",
           "cidade": "PALMAS",
@@ -11160,8 +11204,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-181",
-          "row_num": 181,
+          "id": "OS-182",
+          "row_num": 182,
           "obra": "PRCCE77",
           "site": "PRCCE77",
           "cidade": "CURITIBA",
@@ -11236,8 +11280,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-182",
-          "row_num": 182,
+          "id": "OS-183",
+          "row_num": 183,
           "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
           "site": "PRCPH66",
           "cidade": "CURITIBA",
@@ -11279,8 +11323,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": false
         },
         {
-          "id": "OS-183",
-          "row_num": 183,
+          "id": "OS-184",
+          "row_num": 184,
           "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
           "site": "PRCPH67",
           "cidade": "CURITIBA",
@@ -11322,8 +11366,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": false
         },
         {
-          "id": "OS-184",
-          "row_num": 184,
+          "id": "OS-185",
+          "row_num": 185,
           "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
           "site": "PRCPH69",
           "cidade": "CURITIBA",
@@ -11365,8 +11409,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": false
         },
         {
-          "id": "OS-185",
-          "row_num": 185,
+          "id": "OS-186",
+          "row_num": 186,
           "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
           "site": "PRCPH70",
           "cidade": "CURITIBA",
@@ -11438,8 +11482,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-186",
-          "row_num": 186,
+          "id": "OS-187",
+          "row_num": 187,
           "obra": "PRCCJ13-04 – PRQBS04",
           "site": "PRCCJ13",
           "cidade": "QUATRO BARRAS",
@@ -11511,8 +11555,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-187",
-          "row_num": 187,
+          "id": "OS-188",
+          "row_num": 188,
           "obra": "PRMGC03 - Interposicional",
           "site": "PRMGC03",
           "cidade": "OUTROS - PR",
@@ -11584,8 +11628,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-188",
-          "row_num": 188,
+          "id": "OS-189",
+          "row_num": 189,
           "obra": "PRNEA01 - Interposicional",
           "site": "PRNEA01",
           "cidade": "NOVA ESPERANÇA",
@@ -11657,8 +11701,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-189",
-          "row_num": 189,
+          "id": "OS-190",
+          "row_num": 190,
           "obra": "PRAPU21",
           "site": "PRAPU21",
           "cidade": "APUCARANA",
@@ -11730,8 +11774,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-190",
-          "row_num": 190,
+          "id": "OS-191",
+          "row_num": 191,
           "obra": "PRCSFE7",
           "site": "PRCSFE7",
           "cidade": "CURITIBA",
@@ -11803,8 +11847,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-191",
-          "row_num": 191,
+          "id": "OS-192",
+          "row_num": 192,
           "obra": "PRMOS16_PRMOS04",
           "site": "PR-SITE",
           "cidade": "MATINHOS",
@@ -11876,8 +11920,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-192",
-          "row_num": 192,
+          "id": "OS-193",
+          "row_num": 193,
           "obra": "PRPVA01 interposicional",
           "site": "PRPVA01",
           "cidade": "PARANAVAÍ",
@@ -11949,8 +11993,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-193",
-          "row_num": 193,
+          "id": "OS-194",
+          "row_num": 194,
           "obra": "PRSED01 Interposicional",
           "site": "PRSED01",
           "cidade": "SÃO JORGE DO IVAI",
@@ -12022,8 +12066,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-194",
-          "row_num": 194,
+          "id": "OS-195",
+          "row_num": 195,
           "obra": "PROUZ01 - Interposicional",
           "site": "PROUZ01",
           "cidade": "OURIZONA",
@@ -12095,8 +12139,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-195",
-          "row_num": 195,
+          "id": "OS-196",
+          "row_num": 196,
           "obra": "REMANEJAMENTO DE SITES - PRTOO37_PRTOO14",
           "site": "PR-SITE",
           "cidade": "OUTROS - PR",
@@ -12168,8 +12212,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-196",
-          "row_num": 196,
+          "id": "OS-197",
+          "row_num": 197,
           "obra": "PRSCD01 interposicional",
           "site": "PRSCD01",
           "cidade": "OUTROS - PR",
@@ -12241,8 +12285,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-197",
-          "row_num": 197,
+          "id": "OS-198",
+          "row_num": 198,
           "obra": "ASSIS CHATEAUBRIAND-REMANEJAMENTO DE CONCENTRADOR - PRASD12",
           "site": "PRASD12",
           "cidade": "ASSIS CHATEAUBRIAND",
@@ -12314,8 +12358,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-198",
-          "row_num": 198,
+          "id": "OS-199",
+          "row_num": 199,
           "obra": "PRCSFE3",
           "site": "PRCSFE3",
           "cidade": "CURITIBA",
@@ -12387,8 +12431,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-199",
-          "row_num": 199,
+          "id": "OS-200",
+          "row_num": 200,
           "obra": "REMANEJAMENTO DE SITES - PRCSC78_PRCSC09",
           "site": "PR-SITE",
           "cidade": "OUTROS - PR",
@@ -12460,8 +12504,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-200",
-          "row_num": 200,
+          "id": "OS-201",
+          "row_num": 201,
           "obra": "PRCAB15",
           "site": "PRCAB15",
           "cidade": "CAMBÉ",
@@ -12533,8 +12577,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false,
       "oss": [
         {
-          "id": "OS-201",
-          "row_num": 201,
+          "id": "OS-202",
+          "row_num": 202,
           "obra": "PRPNG23",
           "site": "PRPNG23",
           "cidade": "PARANAGUÁ",
@@ -12607,8 +12651,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-202",
-          "row_num": 202,
+          "id": "OS-203",
+          "row_num": 203,
           "obra": "PRLDAA3",
           "site": "PRLDAA3",
           "cidade": "LONDRINA",
@@ -12622,7 +12666,7 @@ window.ENGENHARIA_DATA = {
           "dt_env_p1": "2026-12-08",
           "v_p1": 8472.81,
           "dt_wf_p1": null,
-          "st_p1": "AGR APR ORÇ",
+          "st_p1": "MED CONCLUIDA",
           "om_p2": null,
           "dt_env_p2": null,
           "v_p2": 0.0,
@@ -12650,8 +12694,8 @@ window.ENGENHARIA_DATA = {
           "is_em_aberto": true
         },
         {
-          "id": "OS-203",
-          "row_num": 203,
+          "id": "OS-204",
+          "row_num": 204,
           "obra": "PRLDAA3",
           "site": "PRLDAD3",
           "cidade": "LONDRINA",
@@ -12665,7 +12709,7 @@ window.ENGENHARIA_DATA = {
           "dt_env_p1": "2026-12-08",
           "v_p1": 8472.81,
           "dt_wf_p1": null,
-          "st_p1": "AGR APR ORÇ",
+          "st_p1": "MED CONCLUIDA",
           "om_p2": null,
           "dt_env_p2": null,
           "v_p2": 0.0,
@@ -12723,8 +12767,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true,
       "oss": [
         {
-          "id": "OS-204",
-          "row_num": 204,
+          "id": "OS-205",
+          "row_num": 205,
           "obra": "REMANEJAMENTO PRPNS04_PRPNS25",
           "site": "PRPNS25",
           "cidade": "PINHAIS",
@@ -12872,8 +12916,8 @@ window.ENGENHARIA_DATA = {
       "v_p1": 47300.53,
       "dt_wf_p1": "2026-05-26",
       "st_p1": "FINALIZADO",
-      "om_p2": null,
-      "dt_env_p2": null,
+      "om_p2": "solicitado",
+      "dt_env_p2": "2026-12-08",
       "v_p2": 0.0,
       "dt_wf_p2": null,
       "st_p2": null,
@@ -12891,9 +12935,9 @@ window.ENGENHARIA_DATA = {
       "saldo": 12838.63,
       "status": "Executado Parcial",
       "dt_inicio": "2025-12-15",
-      "ultima_movimentacao": "2026-05-26",
+      "ultima_movimentacao": "2026-12-08",
       "dias_aberto": 358,
-      "dias_sem_mov": 196,
+      "dias_sem_mov": 0,
       "faixa_aging": "Mais de 180 dias",
       "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
       "is_em_aberto": true
@@ -19327,7 +19371,7 @@ window.ENGENHARIA_DATA = {
       "v_p2": 126946.59,
       "dt_wf_p2": null,
       "st_p2": "FINALIZADO",
-      "om_p3": null,
+      "om_p3": "solicitado",
       "dt_env_p3": null,
       "v_p3": 0.0,
       "dt_wf_p3": null,
@@ -19701,14 +19745,14 @@ window.ENGENHARIA_DATA = {
       "dt_solic_orc": null,
       "dt_env_orc": "2026-06-09",
       "aprov_orc": null,
-      "om_orc": null,
-      "v_orc": 0.0,
+      "om_orc": "5477853",
+      "v_orc": 19348.76,
       "dt_aprov_orc": null,
-      "om_p1": null,
-      "dt_env_p1": null,
-      "v_p1": 0.0,
+      "om_p1": "5477853",
+      "dt_env_p1": "2026-12-08",
+      "v_p1": 12444.21,
       "dt_wf_p1": null,
-      "st_p1": null,
+      "st_p1": "MED CONCLUIDA",
       "om_p2": null,
       "dt_env_p2": null,
       "v_p2": 0.0,
@@ -19724,27 +19768,70 @@ window.ENGENHARIA_DATA = {
       "v_fn": 0.0,
       "dt_wf_fn": null,
       "st_wf": null,
-      "v_medido": 0.0,
-      "saldo": 0.0,
-      "status": "Não Executado",
+      "v_medido": 12444.21,
+      "saldo": 6904.55,
+      "status": "Executado Parcial",
       "dt_inicio": "2026-06-09",
-      "ultima_movimentacao": "2026-06-09",
+      "ultima_movimentacao": "2026-12-08",
       "dias_aberto": 182,
-      "dias_sem_mov": 182,
+      "dias_sem_mov": 0,
       "faixa_aging": "Mais de 180 dias",
-      "pendencia": "Sem Medições Registradas — Iniciar Execução em Campo",
+      "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
       "is_em_aberto": true
     },
     {
       "id": "OS-165",
       "row_num": 165,
+      "obra": "PRCSF98-PRCSFE4",
+      "site": "PRCSFE4",
+      "cidade": "CURITIBA",
+      "dt_solic_orc": null,
+      "dt_env_orc": "2026-06-09",
+      "aprov_orc": null,
+      "om_orc": "5477910",
+      "v_orc": 19348.76,
+      "dt_aprov_orc": null,
+      "om_p1": "5477910",
+      "dt_env_p1": "2026-12-08",
+      "v_p1": 12444.21,
+      "dt_wf_p1": null,
+      "st_p1": "MED CONCLUIDA",
+      "om_p2": null,
+      "dt_env_p2": null,
+      "v_p2": 0.0,
+      "dt_wf_p2": null,
+      "st_p2": null,
+      "om_p3": null,
+      "dt_env_p3": null,
+      "v_p3": 0.0,
+      "dt_wf_p3": null,
+      "st_p3": null,
+      "om_fn": null,
+      "dt_env_fn": null,
+      "v_fn": 0.0,
+      "dt_wf_fn": null,
+      "st_wf": null,
+      "v_medido": 12444.21,
+      "saldo": 6904.55,
+      "status": "Executado Parcial",
+      "dt_inicio": "2026-06-09",
+      "ultima_movimentacao": "2026-12-08",
+      "dias_aberto": 182,
+      "dias_sem_mov": 0,
+      "faixa_aging": "Mais de 180 dias",
+      "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
+      "is_em_aberto": true
+    },
+    {
+      "id": "OS-166",
+      "row_num": 166,
       "obra": "PRMGAB1",
       "site": "PRMGAB1",
       "cidade": "MARINGÁ",
       "dt_solic_orc": null,
       "dt_env_orc": "2026-06-09",
       "aprov_orc": null,
-      "om_orc": null,
+      "om_orc": "5477910",
       "v_orc": 0.0,
       "dt_aprov_orc": null,
       "om_p1": null,
@@ -19779,8 +19866,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-166",
-      "row_num": 166,
+      "id": "OS-167",
+      "row_num": 167,
       "obra": "PRCAB01",
       "site": "PRCAB01",
       "cidade": "CAMBÉ",
@@ -19822,8 +19909,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-167",
-      "row_num": 167,
+      "id": "OS-168",
+      "row_num": 168,
       "obra": "PRGRP28",
       "site": "PRGRP28",
       "cidade": "GUARAPUAVA",
@@ -19865,8 +19952,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-168",
-      "row_num": 168,
+      "id": "OS-169",
+      "row_num": 169,
       "obra": "PRCSF88-PRCSFC7-PRCPH68",
       "site": "PRCSF88",
       "cidade": "CURITIBA",
@@ -19908,8 +19995,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-169",
-      "row_num": 169,
+      "id": "OS-170",
+      "row_num": 170,
       "obra": "PRCSF88-PRCSFC7-PRCPH68",
       "site": "PRCSFC7",
       "cidade": "CURITIBA",
@@ -19951,8 +20038,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-170",
-      "row_num": 170,
+      "id": "OS-171",
+      "row_num": 171,
       "obra": "PRCSF88-PRCSFC7-PRCPH68",
       "site": "PRCPH68",
       "cidade": "CURITIBA",
@@ -19994,8 +20081,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-171",
-      "row_num": 171,
+      "id": "OS-172",
+      "row_num": 172,
       "obra": "MELHORIA DE REDE - SÃO JOSE DOS PINHAIS",
       "site": "PR-SITE",
       "cidade": "FAZENDA RIO GRANDE",
@@ -20037,8 +20124,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-172",
-      "row_num": 172,
+      "id": "OS-173",
+      "row_num": 173,
       "obra": "PRLDAD8",
       "site": "PRLDAD8",
       "cidade": "LONDRINA",
@@ -20080,10 +20167,10 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-173",
-      "row_num": 173,
+      "id": "OS-174",
+      "row_num": 174,
       "obra": "PRGTU12-02 - PRGTU14 - PRGTU15",
-      "site": "PRGTU15",
+      "site": "PRGTU12",
       "cidade": "GUARATUBA",
       "dt_solic_orc": null,
       "dt_env_orc": "2026-05-15",
@@ -20123,8 +20210,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-174",
-      "row_num": 174,
+      "id": "OS-175",
+      "row_num": 175,
       "obra": "PRPGO69",
       "site": "PRPGO69",
       "cidade": "PONTA GROSSA",
@@ -20166,8 +20253,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-175",
-      "row_num": 175,
+      "id": "OS-176",
+      "row_num": 176,
       "obra": "PRQBS01-01 – PRQBS03",
       "site": "PRQBS03",
       "cidade": "QUATRO BARRAS",
@@ -20209,8 +20296,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-176",
-      "row_num": 176,
+      "id": "OS-177",
+      "row_num": 177,
       "obra": "PRCPM15",
       "site": "PRCPM15",
       "cidade": "CAMPO MOURÃO",
@@ -20252,8 +20339,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-177",
-      "row_num": 177,
+      "id": "OS-178",
+      "row_num": 178,
       "obra": "PRQBS01 - PRPNS18 - PRPQA18",
       "site": "PRQBS01",
       "cidade": "QUATRO BARRAS",
@@ -20295,8 +20382,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-178",
-      "row_num": 178,
+      "id": "OS-179",
+      "row_num": 179,
       "obra": "PRMOS17 - REMANEJAMENTO PRMOS05",
       "site": "PRMOS17",
       "cidade": "MATINHOS",
@@ -20338,8 +20425,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-179",
-      "row_num": 179,
+      "id": "OS-180",
+      "row_num": 180,
       "obra": "SETOR REMOTO - PRCCEB3_001",
       "site": "PRCCEB3_001",
       "cidade": "CURITIBA",
@@ -20381,8 +20468,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-180",
-      "row_num": 180,
+      "id": "OS-181",
+      "row_num": 181,
       "obra": "PRPLM05",
       "site": "PRPLM05",
       "cidade": "PALMAS",
@@ -20424,8 +20511,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-181",
-      "row_num": 181,
+      "id": "OS-182",
+      "row_num": 182,
       "obra": "PRCCE77",
       "site": "PRCCE77",
       "cidade": "CURITIBA",
@@ -20467,8 +20554,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-182",
-      "row_num": 182,
+      "id": "OS-183",
+      "row_num": 183,
       "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
       "site": "PRCPH66",
       "cidade": "CURITIBA",
@@ -20510,8 +20597,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-183",
-      "row_num": 183,
+      "id": "OS-184",
+      "row_num": 184,
       "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
       "site": "PRCPH67",
       "cidade": "CURITIBA",
@@ -20553,8 +20640,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-184",
-      "row_num": 184,
+      "id": "OS-185",
+      "row_num": 185,
       "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
       "site": "PRCPH69",
       "cidade": "CURITIBA",
@@ -20596,8 +20683,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-185",
-      "row_num": 185,
+      "id": "OS-186",
+      "row_num": 186,
       "obra": "PRCPH66-PRCPH67-PRCPH69-PRCPH70",
       "site": "PRCPH70",
       "cidade": "CURITIBA",
@@ -20639,8 +20726,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-186",
-      "row_num": 186,
+      "id": "OS-187",
+      "row_num": 187,
       "obra": "PRCCJ13-04 – PRQBS04",
       "site": "PRCCJ13",
       "cidade": "QUATRO BARRAS",
@@ -20682,8 +20769,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-187",
-      "row_num": 187,
+      "id": "OS-188",
+      "row_num": 188,
       "obra": "PRMGC03 - Interposicional",
       "site": "PRMGC03",
       "cidade": "OUTROS - PR",
@@ -20725,8 +20812,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-188",
-      "row_num": 188,
+      "id": "OS-189",
+      "row_num": 189,
       "obra": "PRNEA01 - Interposicional",
       "site": "PRNEA01",
       "cidade": "NOVA ESPERANÇA",
@@ -20768,8 +20855,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-189",
-      "row_num": 189,
+      "id": "OS-190",
+      "row_num": 190,
       "obra": "PRAPU21",
       "site": "PRAPU21",
       "cidade": "APUCARANA",
@@ -20811,8 +20898,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-190",
-      "row_num": 190,
+      "id": "OS-191",
+      "row_num": 191,
       "obra": "PRCSFE7",
       "site": "PRCSFE7",
       "cidade": "CURITIBA",
@@ -20854,8 +20941,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-191",
-      "row_num": 191,
+      "id": "OS-192",
+      "row_num": 192,
       "obra": "PRMOS16_PRMOS04",
       "site": "PR-SITE",
       "cidade": "MATINHOS",
@@ -20897,8 +20984,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-192",
-      "row_num": 192,
+      "id": "OS-193",
+      "row_num": 193,
       "obra": "PRPVA01 interposicional",
       "site": "PRPVA01",
       "cidade": "PARANAVAÍ",
@@ -20940,8 +21027,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-193",
-      "row_num": 193,
+      "id": "OS-194",
+      "row_num": 194,
       "obra": "PRSED01 Interposicional",
       "site": "PRSED01",
       "cidade": "SÃO JORGE DO IVAI",
@@ -20983,8 +21070,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-194",
-      "row_num": 194,
+      "id": "OS-195",
+      "row_num": 195,
       "obra": "PROUZ01 - Interposicional",
       "site": "PROUZ01",
       "cidade": "OURIZONA",
@@ -21026,8 +21113,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-195",
-      "row_num": 195,
+      "id": "OS-196",
+      "row_num": 196,
       "obra": "REMANEJAMENTO DE SITES - PRTOO37_PRTOO14",
       "site": "PR-SITE",
       "cidade": "OUTROS - PR",
@@ -21069,8 +21156,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-196",
-      "row_num": 196,
+      "id": "OS-197",
+      "row_num": 197,
       "obra": "PRSCD01 interposicional",
       "site": "PRSCD01",
       "cidade": "OUTROS - PR",
@@ -21112,8 +21199,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-197",
-      "row_num": 197,
+      "id": "OS-198",
+      "row_num": 198,
       "obra": "ASSIS CHATEAUBRIAND-REMANEJAMENTO DE CONCENTRADOR - PRASD12",
       "site": "PRASD12",
       "cidade": "ASSIS CHATEAUBRIAND",
@@ -21155,8 +21242,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-198",
-      "row_num": 198,
+      "id": "OS-199",
+      "row_num": 199,
       "obra": "PRCSFE3",
       "site": "PRCSFE3",
       "cidade": "CURITIBA",
@@ -21198,8 +21285,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-199",
-      "row_num": 199,
+      "id": "OS-200",
+      "row_num": 200,
       "obra": "REMANEJAMENTO DE SITES - PRCSC78_PRCSC09",
       "site": "PR-SITE",
       "cidade": "OUTROS - PR",
@@ -21241,8 +21328,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-200",
-      "row_num": 200,
+      "id": "OS-201",
+      "row_num": 201,
       "obra": "PRCAB15",
       "site": "PRCAB15",
       "cidade": "CAMBÉ",
@@ -21284,8 +21371,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-201",
-      "row_num": 201,
+      "id": "OS-202",
+      "row_num": 202,
       "obra": "PRPNG23",
       "site": "PRPNG23",
       "cidade": "PARANAGUÁ",
@@ -21327,8 +21414,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": false
     },
     {
-      "id": "OS-202",
-      "row_num": 202,
+      "id": "OS-203",
+      "row_num": 203,
       "obra": "PRLDAA3",
       "site": "PRLDAA3",
       "cidade": "LONDRINA",
@@ -21342,50 +21429,7 @@ window.ENGENHARIA_DATA = {
       "dt_env_p1": "2026-12-08",
       "v_p1": 8472.81,
       "dt_wf_p1": null,
-      "st_p1": "AGR APR ORÇ",
-      "om_p2": null,
-      "dt_env_p2": null,
-      "v_p2": 0.0,
-      "dt_wf_p2": null,
-      "st_p2": null,
-      "om_p3": null,
-      "dt_env_p3": null,
-      "v_p3": 0.0,
-      "dt_wf_p3": null,
-      "st_p3": null,
-      "om_fn": null,
-      "dt_env_fn": null,
-      "v_fn": 0.0,
-      "dt_wf_fn": null,
-      "st_wf": null,
-      "v_medido": 8472.81,
-      "saldo": 58649.2,
-      "status": "Executado Parcial",
-      "dt_inicio": "2026-11-25",
-      "ultima_movimentacao": "2026-12-08",
-      "dias_aberto": 13,
-      "dias_sem_mov": 0,
-      "faixa_aging": "Até 30 dias",
-      "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
-      "is_em_aberto": true
-    },
-    {
-      "id": "OS-203",
-      "row_num": 203,
-      "obra": "PRLDAA3",
-      "site": "PRLDAD3",
-      "cidade": "LONDRINA",
-      "dt_solic_orc": null,
-      "dt_env_orc": "2026-11-25",
-      "aprov_orc": null,
-      "om_orc": "5595459",
-      "v_orc": 67122.01,
-      "dt_aprov_orc": null,
-      "om_p1": "5595459",
-      "dt_env_p1": "2026-12-08",
-      "v_p1": 8472.81,
-      "dt_wf_p1": null,
-      "st_p1": "AGR APR ORÇ",
+      "st_p1": "MED CONCLUIDA",
       "om_p2": null,
       "dt_env_p2": null,
       "v_p2": 0.0,
@@ -21415,6 +21459,49 @@ window.ENGENHARIA_DATA = {
     {
       "id": "OS-204",
       "row_num": 204,
+      "obra": "PRLDAA3",
+      "site": "PRLDAD3",
+      "cidade": "LONDRINA",
+      "dt_solic_orc": null,
+      "dt_env_orc": "2026-11-25",
+      "aprov_orc": null,
+      "om_orc": "5595459",
+      "v_orc": 67122.01,
+      "dt_aprov_orc": null,
+      "om_p1": "5595459",
+      "dt_env_p1": "2026-12-08",
+      "v_p1": 8472.81,
+      "dt_wf_p1": null,
+      "st_p1": "MED CONCLUIDA",
+      "om_p2": null,
+      "dt_env_p2": null,
+      "v_p2": 0.0,
+      "dt_wf_p2": null,
+      "st_p2": null,
+      "om_p3": null,
+      "dt_env_p3": null,
+      "v_p3": 0.0,
+      "dt_wf_p3": null,
+      "st_p3": null,
+      "om_fn": null,
+      "dt_env_fn": null,
+      "v_fn": 0.0,
+      "dt_wf_fn": null,
+      "st_wf": null,
+      "v_medido": 8472.81,
+      "saldo": 58649.2,
+      "status": "Executado Parcial",
+      "dt_inicio": "2026-11-25",
+      "ultima_movimentacao": "2026-12-08",
+      "dias_aberto": 13,
+      "dias_sem_mov": 0,
+      "faixa_aging": "Até 30 dias",
+      "pendencia": "Medição Parcial em Andamento — Emitir Medição Final de Entroncamento",
+      "is_em_aberto": true
+    },
+    {
+      "id": "OS-205",
+      "row_num": 205,
       "obra": "REMANEJAMENTO PRPNS04_PRPNS25",
       "site": "PRPNS25",
       "cidade": "PINHAIS",
@@ -21456,8 +21543,8 @@ window.ENGENHARIA_DATA = {
       "is_em_aberto": true
     },
     {
-      "id": "OS-205",
-      "row_num": 205,
+      "id": "OS-206",
+      "row_num": 206,
       "obra": "PRCSC74",
       "site": "PRCSC74",
       "cidade": "CASCAVEL",
