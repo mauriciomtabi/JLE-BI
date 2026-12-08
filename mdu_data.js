@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 14:17:30
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-08 15:00:17
 window.MDU_METADATA = {
-    "generated_at": "2026-12-08 14:17:30",
+    "generated_at": "2026-12-08 15:00:17",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 242,
+    "total_rows": 243,
     "geocoded_new": 1
 };
 
@@ -7727,13 +7727,45 @@ window.MDU_DATA = [
         "aging": "0",
         "relatorio_por": "Abraao Rodrigues",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
         "area": "CNTAC",
         "node": "CNTAC",
         "caixa_m": "CNTAC.034.M030",
         "hps": 9,
+        "data_adicio": "08/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "08/12/2026",
+        "segunda_visita": "08/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "08/12/2026",
+        "data_fusao": "",
+        "data_baixa": "08/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "08/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7739724,
+        "lng": -52.3562173,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-257",
+        "endereco": "RUA URUGUAI 1981 BL A",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.034.M030",
+        "hps": 8,
         "data_adicio": "08/12/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "08/12/2026",
@@ -7747,8 +7779,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7739724,
-        "lng": -52.3562173,
+        "lat": -31.7783467,
+        "lng": -52.3374278,
         "geocodificado": true
     }
 ];
