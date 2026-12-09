@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-09 09:05:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-09 10:05:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1210,
-    "generated_at": "2026-12-09 09:05:27",
+    "generated_at": "2026-12-09 10:05:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -815,9 +815,9 @@ window.SAR_METADATA = {
         "total_classe_f": 499862.15
     },
     "medicao": {
-        "total_geral": 1579122.35,
+        "total_geral": 1580593.48,
         "qtd_geral": 711,
-        "total_medicao_enviada": 395327.52,
+        "total_medicao_enviada": 396798.65,
         "qtd_medicao_enviada": 117,
         "total_finalizado": 179687.74,
         "qtd_finalizado": 125,
@@ -79039,12 +79039,12 @@ window.SAR_DATA = [
     "data_previsao_fmt": "26/10/2026",
     "data_entrega": "2026-10-26",
     "data_entrega_fmt": "26/10/2026",
-    "data_medicao": "2026-11-30",
-    "data_medicao_fmt": "30/11/2026",
-    "competencia_medicao": "NOVEMBRO/2026",
+    "data_medicao": "2026-12-09",
+    "data_medicao_fmt": "09/12/2026",
+    "competencia_medicao": "DEZEMBRO/2026",
     "ano_medicao": "2026",
-    "mes_medicao": "NOVEMBRO",
-    "mes_num_medicao": "11",
+    "mes_medicao": "DEZEMBRO",
+    "mes_num_medicao": "12",
     "status_medicao_grupo": "MEDIÇÃO ENVIADA",
     "tem_medicao": true,
     "data_med_cad_wf": null,
@@ -79068,7 +79068,7 @@ window.SAR_DATA = [
     "atraso_dias": 4.0,
     "total_terceiros": 1919.25,
     "previa_medicao": 2659.56,
-    "valor_medicao": 2761.54,
+    "valor_medicao": 4232.67,
     "valor_classe_l": 1181.75,
     "valor_classe_f": 737.5,
     "itens_l_resumo": "2.15 CB ESP: 815m",
