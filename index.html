@@ -6847,7 +6847,8 @@
 
         async function saveUserPermission() {
             if (!supabaseClient || !currentUserIsAdmin) return;
-            const email = (editingEmail || document.getElementById('modal-user-email').value).trim().toLowerCase();
+            // Limpa aspas, espaços e < > colados junto com o e-mail (ex.: copiado do Outlook)
+            const email = (editingEmail || document.getElementById('modal-user-email').value.replace(/["'<>\s]/g, '')).trim().toLowerCase();
             const password = document.getElementById('modal-user-password').value.trim();
             const effectivePassword = password || (!editingEmail ? '123456' : '');
             const isAdmin = document.getElementById('modal-user-is-admin').value === 'true';
@@ -6861,7 +6862,7 @@
                 return;
             }
 
-            if (!email || !email.includes('@')) {
+            if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
                 alert('Por favor, informe um e-mail válido.');
                 return;
             }
