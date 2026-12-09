@@ -73568,5 +73568,22 @@ const VEICULOS_DATA = [
     "km": 142385,
     "kml": 11.36,
     "transactionId": "1117421203"
+  },
+  {
+    "date": "2026-12-09 16:47:59",
+    "plate": "BAM4B79",
+    "driver": "ALDAIR DE OLIVEIRA RODRIGUES",
+    "value": 343.81,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 56.35,
+    "vlLiter": 6.1,
+    "model": "FLUENCE",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 112411,
+    "kml": 10.26,
+    "transactionId": "1117474910"
   }
 ];
