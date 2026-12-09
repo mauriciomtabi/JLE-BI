@@ -1,6 +1,6 @@
 // sw.js - Service Worker de AutodestruiÃ§Ã£o
 // Remove a si mesmo e limpa todos os caches para resolver problemas de cache persistente no BI.
-// Versao: 2026-12-09 08:45:31
+// Versao: 2026-12-09 09:00:09
 
 self.addEventListener('install', event => {
   self.skipWaiting();
