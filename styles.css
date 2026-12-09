@@ -4205,3 +4205,87 @@ body.light-theme .pwa-toast {
 }
 
 
+
+/* ============================================================
+   MENU LATERAL: rolagem só na lista de páginas
+   - Logo e rodapé (usuário, tema, sair) ficam sempre visíveis
+   - Expandido: barra fina e discreta, só aparece ao passar o mouse
+   - Recolhido: sem barra visível (rola com a roda do mouse / toque)
+   ============================================================ */
+.sidebar {
+    overflow: visible;
+}
+
+.sidebar .nav-menu {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    margin: 0 -10px 12px -10px;
+    padding: 0 10px 8px 10px;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+    /* esmaecimento suave nas pontas quando há mais itens para rolar */
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 10px, #000 calc(100% - 18px), transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 10px, #000 calc(100% - 18px), transparent 100%);
+}
+
+.sidebar .nav-menu:hover {
+    scrollbar-color: rgba(139, 148, 158, 0.35) transparent;
+}
+
+.sidebar .nav-menu::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar .nav-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar .nav-menu::-webkit-scrollbar-thumb {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.sidebar .nav-menu:hover::-webkit-scrollbar-thumb {
+    background: rgba(139, 148, 158, 0.35);
+}
+
+.sidebar .logo-container,
+.sidebar .sidebar-footer {
+    flex-shrink: 0;
+}
+
+/* Recolhido: nada de barra de rolagem aparente */
+body.sidebar-collapsed .sidebar {
+    overflow: visible;
+}
+
+body.sidebar-collapsed .sidebar .nav-menu {
+    margin: 0 -10px 10px -10px;
+    padding: 0 10px 8px 10px;
+    scrollbar-width: none;
+}
+
+body.sidebar-collapsed .sidebar .nav-menu::-webkit-scrollbar {
+    display: none;
+}
+
+/* Telas mais baixas: itens um pouco mais compactos para caber mais sem rolar */
+@media (min-width: 1024px) and (max-height: 900px) {
+    .sidebar .logo-container {
+        margin-bottom: 16px;
+    }
+    .sidebar .nav-menu {
+        gap: 4px;
+    }
+    .sidebar .nav-item {
+        padding-top: 9px;
+        padding-bottom: 9px;
+    }
+    .sidebar .sidebar-footer {
+        gap: 10px;
+        padding-top: 14px;
+    }
+}
