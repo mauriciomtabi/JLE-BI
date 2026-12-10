@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-10 08:45:30
+// Dados SAR JLE Telecom - Gerado em: 2026-12-10 09:05:27
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1210,
-    "generated_at": "2026-12-10 08:45:30",
+    "generated_at": "2026-12-10 09:05:27",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -809,10 +809,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 852508.05,
-        "total_previa_medicao": 1439316.21,
-        "total_classe_l": 351932.4,
-        "total_classe_f": 500575.65
+        "total_terceiros": 853843.85,
+        "total_previa_medicao": 1441857.71,
+        "total_classe_l": 352315.2,
+        "total_classe_f": 501528.65
     },
     "medicao": {
         "total_geral": 1546821.06,
@@ -84490,7 +84490,7 @@ window.SAR_DATA = [
     "classe_f": "CATIA (VAZ )",
     "situacao": "300",
     "relatorio_foto": "264",
-    "servico": "12 ABERTURA E FECHAMENTO  21 FUSÃO  4 TESTE COM OTDR 1 CAIXA NOVA 3 DERIVAÇÃO  FOI LANÇADO 264 METROS DE CABO E ESPINADO",
+    "servico": "8 ABERTURA E FECHAMENTO  21 FUSÃO  4 TESTE COM OTDR 1 CAIXA NOVA 3 DERIVAÇÃO  FOI LANÇADO 264 METROS DE CABO E ESPINADO",
     "data_entrada": "2026-11-17",
     "data_entrada_fmt": "17/11/2026",
     "data_inicio": "2026-11-17",
@@ -84519,32 +84519,32 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "NOVEMBRO",
     "mes_num_entrega": "11",
-    "status": "RELATÓRIO",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 2.0,
     "atraso_dias": 0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "total_terceiros": 1335.8,
+    "previa_medicao": 2541.5,
     "valor_medicao": 0.0,
-    "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
-    "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "valor_classe_l": 382.8,
+    "valor_classe_f": 953.0,
+    "itens_l_resumo": "2.15 CB ESP: 264m",
+    "itens_f_resumo": "3.11 CX EM: 1 un, 3.15 AB/FE: 8 un, 3.13 FUS/EME: 21 un, 3.14 OTDR: 4 un, 3.12 DER/INS: 3 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
-      "q_215": 0.0,
+      "q_215": 264.0,
       "q_113": 0.0,
-      "q_311": 0.0,
+      "q_311": 1.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
-      "q_314": 0.0,
-      "q_312": 0.0
+      "q_315": 8.0,
+      "q_313": 21.0,
+      "q_314": 4.0,
+      "q_312": 3.0
     }
   },
   {
