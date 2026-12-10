@@ -73806,5 +73806,39 @@ const VEICULOS_DATA = [
     "km": 250972,
     "kml": 11.57,
     "transactionId": "1117666824"
+  },
+  {
+    "date": "2026-12-10 14:16:36",
+    "plate": "QHY2C33",
+    "driver": "ANDRE KRAEMER",
+    "value": 283.21,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 45.83,
+    "vlLiter": 6.18,
+    "model": "DOBLO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 331451,
+    "kml": 6.87,
+    "transactionId": "1117683529"
+  },
+  {
+    "date": "2026-12-10 16:38:53",
+    "plate": "IVR2035",
+    "driver": "EDIVALDO ALEX DE LIMA",
+    "value": 272.89,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 44.81,
+    "vlLiter": 6.09,
+    "model": "GRAND",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 254694,
+    "kml": 13.06,
+    "transactionId": "1117722693"
   }
 ];
