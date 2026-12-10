@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-10 11:05:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-10 12:05:29
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1210,
-    "generated_at": "2026-12-10 11:05:27",
+    "generated_at": "2026-12-10 12:05:29",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -809,10 +809,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 854626.85,
-        "total_previa_medicao": 1443430.32,
-        "total_classe_l": 352315.2,
-        "total_classe_f": 502311.65
+        "total_terceiros": 855586.65,
+        "total_previa_medicao": 1444968.09,
+        "total_classe_l": 352872.0,
+        "total_classe_f": 502714.65
     },
     "medicao": {
         "total_geral": 1514296.54,
@@ -82530,7 +82530,7 @@ window.SAR_DATA = [
     "classe_f": "CATIA",
     "situacao": "380",
     "relatorio_foto": "384",
-    "servico": "384 METROS DE CABO DE 12 LANÇADO",
+    "servico": "384 METROS DE CABO DE 12 LANÇADO  feito 2 abertura e fechamento   27 fusão",
     "data_entrada": "2026-11-16",
     "data_entrada_fmt": "16/11/2026",
     "data_inicio": "2026-11-16",
@@ -82559,30 +82559,30 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "NOVEMBRO",
     "mes_num_entrega": "11",
-    "status": "RELATÓRIO",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 2.0,
     "atraso_dias": 0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "total_terceiros": 959.8,
+    "previa_medicao": 1537.77,
     "valor_medicao": 0.0,
-    "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
-    "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "valor_classe_l": 556.8,
+    "valor_classe_f": 403.0,
+    "itens_l_resumo": "2.15 CB ESP: 384m",
+    "itens_f_resumo": "3.15 AB/FE: 2 un, 3.13 FUS/EME: 27 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
-      "q_215": 0.0,
+      "q_215": 384.0,
       "q_113": 0.0,
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
+      "q_315": 2.0,
+      "q_313": 27.0,
       "q_314": 0.0,
       "q_312": 0.0
     }
