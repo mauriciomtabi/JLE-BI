@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 14:07:15
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 15:00:11
 window.MDU_METADATA = {
-    "generated_at": "2026-12-10 14:07:15",
+    "generated_at": "2026-12-10 15:00:11",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 256,
-    "geocoded_new": 0
+    "total_rows": 257,
+    "geocoded_new": 8
 };
 
 window.MDU_DATA = [
@@ -8197,6 +8197,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7786595,
         "lng": -52.3398279,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-272",
+        "endereco": "AV CRISTÓVÃO JOSÉ DO SANTOS 631 BL B",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "AREAA",
+        "caixa_m": "M010",
+        "hps": null,
+        "data_adicio": "10/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "10/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "10/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7309197,
+        "lng": -52.3298683,
         "geocodificado": true
     }
 ];
