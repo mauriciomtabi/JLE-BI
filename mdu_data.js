@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 12:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 13:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-10 12:00:10",
+    "generated_at": "2026-12-10 13:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 255,
+    "total_rows": 256,
     "geocoded_new": 1
 };
 
@@ -8165,6 +8165,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7763716,
         "lng": -52.3458938,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-271",
+        "endereco": "RUA ALMIRANTE TAMANDARÉ 640",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.033.M030",
+        "hps": null,
+        "data_adicio": "10/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "10/12/2026",
+        "segunda_visita": "10/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "10/12/2026",
+        "data_fusao": "",
+        "data_baixa": "10/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "10/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7786595,
+        "lng": -52.3398279,
         "geocodificado": true
     }
 ];
