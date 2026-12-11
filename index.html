@@ -5367,6 +5367,8 @@
                 }
 
                 currentUserAllowedPages = allowedPages;
+                // Restrição: Engenharia PR sem valores em R$ (não vale para administradores)
+                window.BI_ENG_SEM_VALORES = !currentUserIsAdmin && allowedPages.includes('engenharia_sem_valores');
 
                 // Aplicar visibilidade no menu
                 ALL_PAGES.forEach(page => {
@@ -6216,6 +6218,7 @@
             { id: 'sar',          label: 'SAR',                      icon: 'fa-network-wired' },
             { id: 'manutencao',   label: 'Manutenção',              icon: 'fa-wrench' },
             { id: 'engenharia',   label: 'Engenharia PR',           icon: 'fa-helmet-safety' },
+            { id: 'engenharia_sem_valores', label: 'Engenharia PR: ocultar valores (R$)', icon: 'fa-eye-slash' },
             { id: 'parcelamentos', label: 'Impostos',               icon: 'fa-file-invoice' },
             { id: 'financiamentos', label: 'Financiamentos & PMTs', icon: 'fa-hand-holding-dollar' },
         ];

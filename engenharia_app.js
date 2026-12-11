@@ -32,7 +32,54 @@
     };
 
     // Formatação pt-BR
+    // Usuários marcados como "Engenharia PR sem valores" (ex.: gestores de obra) veem o painel
+    // inteiro, mas sem nenhum valor em R$. Quem decide é a permissão no Painel Admin.
+    function semValores() { return window.BI_ENG_SEM_VALORES === true; }
+    const REGEX_COLUNA_VALOR = /R\$|Orçad|Medid|Saldo|Vlr|Valor/i;
+
+    // Esconde colunas de valor em todas as tabelas do painel (cabeçalho e células).
+    function ocultarColunasDeValor(raiz) {
+        if (!semValores() || !raiz) return;
+        raiz.querySelectorAll('table').forEach(tabela => {
+            const ths = [...tabela.querySelectorAll(':scope > thead > tr > th')];
+            if (!ths.length) return;
+            const indices = ths.map((th, i) => REGEX_COLUNA_VALOR.test(th.textContent || '') ? i : -1).filter(i => i >= 0);
+            if (!indices.length) return;
+            indices.forEach(i => { ths[i].style.display = 'none'; });
+            tabela.querySelectorAll(':scope > tbody > tr').forEach(tr => {
+                const tds = [...tr.children];
+                if (tds.length !== ths.length) return; // linhas de detalhe com colspan
+                indices.forEach(i => { if (tds[i]) tds[i].style.display = 'none'; });
+            });
+        });
+    }
+
+    function aplicarModoSemValores() {
+        if (!semValores()) return;
+        const raiz = document.getElementById('view-engenharia-container');
+        if (!raiz) return;
+        // KPI "Valor Total Orçado" sai; Medido e Saldo mostram só o percentual
+        const cardOrc = document.getElementById('eng-kpi-orcado')?.closest('.eng-kpi-card');
+        if (cardOrc) cardOrc.style.display = 'none';
+        // Gráficos que só mostram R$ (evolução da medição e orçado x medido por cidade)
+        ['chart-eng-evolucao', 'chart-eng-cidades'].forEach(id => {
+            const card = document.getElementById(id)?.closest('.eng-chart-card');
+            if (card) card.style.display = 'none';
+        });
+        ocultarColunasDeValor(raiz);
+        ocultarColunasDeValor(document.getElementById('eng-modal-container'));
+        if (!window.__engObservadorSemValores) {
+            window.__engObservadorSemValores = new MutationObserver(() => {
+                window.__engObservadorSemValores.disconnect();
+                ocultarColunasDeValor(raiz);
+                window.__engObservadorSemValores.observe(raiz, { childList: true, subtree: true });
+            });
+            window.__engObservadorSemValores.observe(raiz, { childList: true, subtree: true });
+        }
+    }
+
     function formatMoeda(val) {
+        if (semValores()) return '—';
         if (val === null || val === undefined || isNaN(val)) return 'R$ 0,00';
         return Number(val).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
     }
@@ -104,6 +151,7 @@
         renderKPIs();
         renderActiveTab();
         renderTable(); // Pre-renderiza a tabela em background
+        aplicarModoSemValores();
 
         // Garante renderização dos gráficos com dimensões calculadas do DOM
         setTimeout(() => {
@@ -351,10 +399,10 @@
 
         if (elOrc) elOrc.textContent = formatMoeda(totalOrcado);
 
-        if (elMed) elMed.textContent = formatMoeda(totalMedido);
+        if (elMed) elMed.textContent = semValores() ? formatPct(pctMedido) : formatMoeda(totalMedido);
         if (elMedSub) elMedSub.innerHTML = `<span style="color:#10b981; font-weight:600;">${formatPct(pctMedido)}</span> faturado`;
 
-        if (elSaldo) elSaldo.textContent = formatMoeda(saldoMedir);
+        if (elSaldo) elSaldo.textContent = semValores() ? formatPct(Math.max(0, 100 - pctMedido)) : formatMoeda(saldoMedir);
         if (elSaldoSub) {
             elSaldoSub.innerHTML = state.onlyRadarOpen
                 ? `<span style="color:#ef4444; font-weight:700;">${obrasCriticas} obras</span> críticas no radar`
@@ -724,6 +772,7 @@
                         callbacks: {
                             afterLabel: (ctx) => {
                                 const st = labels[ctx.dataIndex];
+                                if (semValores()) return '';
                                 return `Volume Orçado: ${formatMoeda(valores[st] || 0)}`;
                             }
                         }
@@ -989,7 +1038,7 @@
         if (!tbody) return;
 
         const { obras } = getFilteredData();
-        const field = state.rankingSortField || 'v_orc';
+        const field = (semValores() && ['v_orc', 'v_medido', 'saldo'].includes(state.rankingSortField)) ? 'pct_executado' : (state.rankingSortField || 'v_orc');
         const dir = state.rankingSortDir || 'desc';
 
         const sorted = [...obras].sort((a, b) => {
@@ -1102,11 +1151,11 @@
                     </div>
                     <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; font-size: 0.8rem;">
                         <div><span style="color:var(--text-secondary);">OM Orçamento:</span> <strong>${os.om_orc || '-'}</strong></div>
-                        <div><span style="color:var(--text-secondary);">Vlr Orçado:</span> <strong>${formatMoeda(os.v_orc)}</strong></div>
-                        <div><span style="color:var(--text-secondary);">Parcial 1:</span> <strong>${os.om_p1 ? os.om_p1 + ' (' + formatMoeda(os.v_p1) + ')' : '-'}</strong></div>
-                        <div><span style="color:var(--text-secondary);">Parcial 2:</span> <strong>${os.om_p2 ? os.om_p2 + ' (' + formatMoeda(os.v_p2) + ')' : '-'}</strong></div>
-                        <div><span style="color:var(--text-secondary);">Medição Final:</span> <strong>${os.om_fn ? os.om_fn + ' (' + formatMoeda(os.v_fn) + ')' : '-'}</strong></div>
-                        <div><span style="color:var(--text-secondary);">Total Medido:</span> <strong style="color:#10b981;">${formatMoeda(os.v_medido)}</strong></div>
+                        ${semValores() ? '' : `<div><span style="color:var(--text-secondary);">Vlr Orçado:</span> <strong>${formatMoeda(os.v_orc)}</strong></div>`}
+                        <div><span style="color:var(--text-secondary);">Parcial 1:</span> <strong>${os.om_p1 ? os.om_p1 + (semValores() ? '' : ' (' + formatMoeda(os.v_p1) + ')') : '-'}</strong></div>
+                        <div><span style="color:var(--text-secondary);">Parcial 2:</span> <strong>${os.om_p2 ? os.om_p2 + (semValores() ? '' : ' (' + formatMoeda(os.v_p2) + ')') : '-'}</strong></div>
+                        <div><span style="color:var(--text-secondary);">Medição Final:</span> <strong>${os.om_fn ? os.om_fn + (semValores() ? '' : ' (' + formatMoeda(os.v_fn) + ')') : '-'}</strong></div>
+                        ${semValores() ? `<div><span style="color:var(--text-secondary);">Executado:</span> <strong style="color:#10b981;">${formatPct(os.v_orc > 0 ? (os.v_medido / os.v_orc * 100) : 0)}</strong></div>` : `<div><span style="color:var(--text-secondary);">Total Medido:</span> <strong style="color:#10b981;">${formatMoeda(os.v_medido)}</strong></div>`}
                     </div>
                 </div>
             `;
@@ -1125,8 +1174,12 @@
                         <button class="eng-modal-close-btn" onclick="window.closeObraModal()"><i class="fa-solid fa-xmark"></i></button>
                     </div>
 
-                    <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px;">
-                        <div style="background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border-left: 3px solid #388bfd;">
+                    <div style="display:grid; grid-template-columns: repeat(${semValores() ? 2 : 4}, 1fr); gap: 12px; margin-bottom: 20px;">
+                        ${semValores() ? `
+                        <div style="background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border-left: 3px solid #10b981;">
+                            <div style="font-size:0.75rem; color:var(--text-secondary); text-transform:uppercase;">Executado</div>
+                            <div style="font-size:1.2rem; font-weight:700; color:#10b981;">${obra.pct_executado}%</div>
+                        </div>` : `                        <div style="background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border-left: 3px solid #388bfd;">
                             <div style="font-size:0.75rem; color:var(--text-secondary); text-transform:uppercase;">Valor Orçado</div>
                             <div style="font-size:1.2rem; font-weight:700; color:#ffffff;">${formatMoeda(obra.v_orc)}</div>
                         </div>
@@ -1138,6 +1191,7 @@
                             <div style="font-size:0.75rem; color:var(--text-secondary); text-transform:uppercase;">Saldo a Medir</div>
                             <div style="font-size:1.2rem; font-weight:700; color:#f59e0b;">${formatMoeda(obra.saldo)}</div>
                         </div>
+                        `}
                         <div style="background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border-left: 3px solid #ef4444;">
                             <div style="font-size:0.75rem; color:var(--text-secondary); text-transform:uppercase;">Tempo em Aberto</div>
                             <div style="font-size:1.1rem; font-weight:700; color:#ffffff;">${obra.dias_aberto || 0} dias</div>
@@ -1212,6 +1266,9 @@
             }));
         }
 
+        if (semValores()) {
+            exportData = exportData.map(linha => Object.fromEntries(Object.entries(linha).filter(([k]) => !/R\$/.test(k))));
+        }
         const ws = XLSX.utils.json_to_sheet(exportData);
         const wb = XLSX.utils.book_new();
         XLSX.utils.book_append_sheet(wb, ws, "Engenharia PR Radar");
