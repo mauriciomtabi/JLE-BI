@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 13:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 14:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-11 13:00:10",
+    "generated_at": "2026-12-11 14:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 269,
-    "geocoded_new": 6
+    "total_rows": 270,
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -8547,13 +8547,13 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7691099,
-        "lng": -52.3386337,
+        "lat": -30.1663497,
+        "lng": -51.400636,
         "geocodificado": true
     },
     {
         "os": "MDU_RS-284",
-        "endereco": "RUA GENERAL CHAVES 65 BL B",
+        "endereco": "RUA GONÇALVES CHAVES 65 BL B",
         "cidade": "PELOTAS",
         "cluster": "PAE",
         "aging": "0",
@@ -8579,13 +8579,45 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7452822,
-        "lng": -52.3257037,
+        "lat": -30.1663508,
+        "lng": -51.4006211,
         "geocodificado": true
     },
     {
         "os": "MDU_RS-285",
         "endereco": "RUA GENERAL OSÓRIO 191 BL A",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.033.M010",
+        "hps": 16,
+        "data_adicio": "11/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "11/12/2026",
+        "segunda_visita": "11/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "11/12/2026",
+        "data_fusao": "",
+        "data_baixa": "11/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "11/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7527739,
+        "lng": -52.3369056,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-286",
+        "endereco": "RUA GENERAL OSÓRIO 191 BL B",
         "cidade": "PELOTAS",
         "cluster": "PAE",
         "aging": "0",
