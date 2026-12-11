@@ -74044,5 +74044,39 @@ const VEICULOS_DATA = [
     "km": 171712,
     "kml": 9.99,
     "transactionId": "1117941255"
+  },
+  {
+    "date": "2026-12-11 15:27:28",
+    "plate": "ASD4998",
+    "driver": "BRUNO REMOR NETO",
+    "value": 368.16,
+    "uf": "PR",
+    "costCenter": "PR",
+    "month": "DEZEMBRO",
+    "liters": 52.67,
+    "vlLiter": 6.99,
+    "model": "FIORINO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 316403,
+    "kml": 9.63,
+    "transactionId": "1117974457"
+  },
+  {
+    "date": "2026-12-11 17:25:06",
+    "plate": "OPN1A38",
+    "driver": "BRUNO MACIEL SOUSA DA SILVA",
+    "value": 140.0,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 22.26,
+    "vlLiter": 6.29,
+    "model": "CELTA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 80683,
+    "kml": 21.7,
+    "transactionId": "1118012755"
   }
 ];
