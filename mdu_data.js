@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 10:26:49
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 10:36:12
 window.MDU_METADATA = {
-    "generated_at": "2026-12-11 10:26:49",
+    "generated_at": "2026-12-11 10:36:12",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 266,
-    "geocoded_new": 0
+    "total_rows": 267,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -6831,8 +6831,8 @@ window.MDU_DATA = [
         "aging": "9",
         "relatorio_por": "Paulo Ribaczki",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "610457408",
         "area": "MNDAB",
         "node": "CBXAB",
@@ -6848,8 +6848,8 @@ window.MDU_DATA = [
         "data_baixa": "09/12/2026",
         "obs_baixa": "",
         "data_relatorio": "09/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-11T13:34:30.738Z",
+        "valor_medicao": 848.25,
         "valor_repasse": 0.0,
         "lat": -29.699828,
         "lng": -51.0978511,
@@ -8259,8 +8259,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7309197,
-        "lng": -52.3298683,
+        "lat": -30.1663633,
+        "lng": -51.4006033,
         "geocodificado": true
     },
     {
@@ -8517,6 +8517,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0397618,
         "lng": -51.1839609,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-283",
+        "endereco": "RUA GONÇALVES CHAVES 65 BL A",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.032.M010",
+        "hps": 20,
+        "data_adicio": "11/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "11/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "11/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7691099,
+        "lng": -52.3386337,
         "geocodificado": true
     }
 ];
