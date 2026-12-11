@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 21:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-10 22:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-10 21:00:10",
+    "generated_at": "2026-12-10 22:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 264,
-    "geocoded_new": 0
+    "total_rows": 265,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -8453,6 +8453,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7309197,
         "lng": -52.3298683,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-281",
+        "endereco": "RUA CARAZINHO 613",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Guilherme Henrique",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "PETAA",
+        "node": "PETAA",
+        "caixa_m": "PETAA.053.M020",
+        "hps": 6,
+        "data_adicio": "11/12/2026",
+        "equipe": "Guilherme Henrique",
+        "primeira_visita": "11/12/2026",
+        "segunda_visita": "11/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "11/12/2026",
+        "data_fusao": "",
+        "data_baixa": "11/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "11/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0372747,
+        "lng": -51.1849405,
         "geocodificado": true
     }
 ];
