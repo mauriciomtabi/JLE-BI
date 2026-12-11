@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 08:00:09
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-11 09:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-11 08:00:09",
+    "generated_at": "2026-12-11 09:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 266,
     "geocoded_new": 0
@@ -8483,8 +8483,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0372747,
-        "lng": -51.1849405,
+        "lat": -29.8315309,
+        "lng": -51.1262397,
         "geocodificado": true
     },
     {
