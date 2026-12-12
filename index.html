@@ -58,6 +58,8 @@
     <link rel="stylesheet" href="engenharia_styles.css?v=1.0">
     <link rel="stylesheet" href="executivo_jle_styles.css?v=3.3">
     <link rel="stylesheet" href="acerto_jle_tecnodrill_styles.css?v=1.1">
+    <!-- Ajustes só para celular (sempre por último) -->
+    <link rel="stylesheet" href="mobile_styles.css?v=1.0">
     
     <!-- Leaflet Map CSS & JS CDNs -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
@@ -9048,6 +9050,9 @@
 
     
 
+
+    <!-- Ajustes de comportamento só para celular (gráficos, tabelas em cards, filtros, abas) -->
+    <script src="mobile_app.js?v=1.0"></script>
 
     <!-- Aviso de nova versão do BI (iPhone e Android): confere a cada 2 min e ao voltar para o app -->
     <div id="aviso-nova-versao" role="status" aria-live="polite" style="display:none; position:fixed; top:calc(10px + env(safe-area-inset-top, 0px)); left:50%; transform:translateX(-50%); z-index:5000; width:calc(100% - 24px); max-width:520px; box-sizing:border-box; background:#0f1c26; border:1px solid rgba(243,156,18,0.55); border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.45); padding:12px 14px; align-items:center; gap:12px; font-family:inherit;">
