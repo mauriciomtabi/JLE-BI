@@ -74146,5 +74146,39 @@ const VEICULOS_DATA = [
     "km": 181371,
     "kml": 6.83,
     "transactionId": "1118093328"
+  },
+  {
+    "date": "2026-12-12 10:10:04",
+    "plate": "PHM1208",
+    "driver": "DLAGLAYSCH CORREA CALDEIRA",
+    "value": 200.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 30.91,
+    "vlLiter": 6.47,
+    "model": "PRISMA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 152563,
+    "kml": 7.31,
+    "transactionId": "1118116365"
+  },
+  {
+    "date": "2026-12-12 11:19:51",
+    "plate": "SEG3F75",
+    "driver": "JOSMAR TEIXEIRA",
+    "value": 231.6,
+    "uf": "SC",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 40.0,
+    "vlLiter": 5.79,
+    "model": "DUSTER",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 84772,
+    "kml": 64.65,
+    "transactionId": "1118126643"
   }
 ];
