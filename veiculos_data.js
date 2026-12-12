@@ -74180,5 +74180,39 @@ const VEICULOS_DATA = [
     "km": 84772,
     "kml": 64.65,
     "transactionId": "1118126643"
+  },
+  {
+    "date": "2026-12-12 15:41:08",
+    "plate": "IYT0F70",
+    "driver": "PAULO AFONSO ROHERS ROJAHN",
+    "value": 300.29,
+    "uf": "RS",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 47.97,
+    "vlLiter": 6.26,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 199060,
+    "kml": 12.36,
+    "transactionId": "1118158928"
+  },
+  {
+    "date": "2026-12-12 17:22:56",
+    "plate": "IXR2A86",
+    "driver": "EDUARDO ROSA DA COSTA",
+    "value": 194.0,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 31.79,
+    "vlLiter": 6.1,
+    "model": "CIVIC",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 104500,
+    "kml": -3.15,
+    "transactionId": "1118170538"
   }
 ];
