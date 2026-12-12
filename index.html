@@ -8946,6 +8946,7 @@
 
         // Executar verificação standalone imediata na carga
         setTimeout(checkStandaloneMode, 100);
+        try { window.matchMedia('(display-mode: standalone)').addEventListener('change', checkStandaloneMode); } catch (e) {}
 
         // Evento disparado quando a instalação é concluída
         window.addEventListener('appinstalled', (evt) => {

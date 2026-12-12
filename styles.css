@@ -4045,6 +4045,12 @@ body.light-theme .pwa-toast {
         background-color: rgba(46, 204, 113, 0.08) !important;
         border-radius: 12px !important;
     }
+
+    /* "Instalar App" só aparece quando o navegador oferece a instalação (classe show-btn).
+       Já instalado (tela cheia) ou no iPhone, onde a instalação é pelo Compartilhar, fica escondido. */
+    .sidebar .install-pwa-btn:not(.show-btn) {
+        display: none !important;
+    }
 }
 
 /* Banner de Instalação para iOS */
