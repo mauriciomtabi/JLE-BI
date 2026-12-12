@@ -9047,5 +9047,53 @@
 
     
 
+
+    <!-- Aviso de nova versão do BI (iPhone e Android): confere a cada 2 min e ao voltar para o app -->
+    <div id="aviso-nova-versao" role="status" aria-live="polite" style="display:none; position:fixed; top:calc(10px + env(safe-area-inset-top, 0px)); left:50%; transform:translateX(-50%); z-index:5000; width:calc(100% - 24px); max-width:520px; box-sizing:border-box; background:#0f1c26; border:1px solid rgba(243,156,18,0.55); border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.45); padding:12px 14px; align-items:center; gap:12px; font-family:inherit;">
+        <i class="fa-solid fa-rotate" style="color:#f39c12; font-size:18px; flex-shrink:0;"></i>
+        <div style="flex:1; min-width:0;">
+            <div style="color:#fff; font-weight:700; font-size:14px;">Nova versão do BI disponível</div>
+            <div style="color:#9fb3c8; font-size:12px; margin-top:2px;">Toque em Atualizar para carregar as novidades.</div>
+        </div>
+        <button type="button" id="aviso-nova-versao-btn" style="flex-shrink:0; background:#f39c12; color:#1a2b35; border:none; border-radius:8px; padding:9px 16px; font-weight:800; font-size:13px; cursor:pointer;">Atualizar</button>
+    </div>
+    <script>
+    (function () {
+        var versaoAtual = null;
+        try {
+            var u0 = new URL(window.location.href);
+            if (u0.searchParams.has('atualizado')) { u0.searchParams.delete('atualizado'); history.replaceState(null, '', u0.toString()); }
+        } catch (e) {}
+        var aviso = document.getElementById('aviso-nova-versao');
+        var botao = document.getElementById('aviso-nova-versao-btn');
+        function buscarVersao() {
+            return fetch('/api/versao?t=' + Date.now(), { cache: 'no-store' })
+                .then(function (r) { return r.ok ? r.json() : null; })
+                .then(function (d) { return d && d.versao ? d.versao : null; })
+                .catch(function () { return null; });
+        }
+        function conferir() {
+            buscarVersao().then(function (v) {
+                if (!v) return;
+                if (!versaoAtual) { versaoAtual = v; return; }
+                if (v !== versaoAtual && aviso) aviso.style.display = 'flex';
+            });
+        }
+        if (botao) botao.addEventListener('click', function () {
+            botao.disabled = true;
+            botao.textContent = 'Atualizando...';
+            var limpar = (window.caches && caches.keys) ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }) : Promise.resolve();
+            limpar.catch(function () {}).then(function () {
+                var url = new URL(window.location.href);
+                url.searchParams.set('atualizado', Date.now());
+                window.location.replace(url.toString());
+            });
+        });
+        conferir();
+        setInterval(conferir, 2 * 60 * 1000);
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') conferir(); });
+        window.addEventListener('focus', conferir);
+    })();
+    </script>
 </body>
 </html>

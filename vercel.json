@@ -4,5 +4,10 @@
       "path": "/api/cron",
       "schedule": "*/10 * * * *"
     }
-  ]
+  ],
+  "functions": {
+    "api/versao.js": {
+      "includeFiles": "{index.html,supabase_config.js,*.css,*_app.js}"
+    }
+  }
 }
