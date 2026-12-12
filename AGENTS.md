@@ -31,3 +31,5 @@ Sempre utilize as skills do workspace localizadas em `.agents/skills/`:
 3. **Cache de Contingência**: Ao baixar dados com sucesso da rede, sempre atualize os arquivos `*_local.xlsx` para permitir que o sistema funcione em contingência se a rede estiver temporariamente inacessível.
 4. **Sempre Atualize o Cache PWA**: A cada alteração de dados ou frontend, atualize o `CACHE_NAME` no `sw.js` para garantir que os usuários recebam dados frescos.
 5. **Preserve a Ordenação de Competências**: Ao carregar filtros de mês, sempre ordene cronologicamente (Janeiro a Dezembro / Ano) e auto-selecione a competência mais recente disponível.
+
+6. **Aviso de nova versão**: `api/versao.js` calcula a versão do BI a partir de `index.html`, `supabase_config.js`, `*.css` e `*_app.js`. Qualquer mudança nesses arquivos faz aparecer para os usuários o aviso "Nova versão do BI disponível" com o botão Atualizar. Atualizações de dados (`*_data.js`, `sw.js`) não disparam o aviso. Se criar um arquivo de tela novo com outro padrão de nome, inclua-o no filtro de `api/versao.js` e em `functions.includeFiles` do `vercel.json`.
