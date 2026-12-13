@@ -74214,5 +74214,39 @@ const VEICULOS_DATA = [
     "km": 104500,
     "kml": -3.15,
     "transactionId": "1118170538"
+  },
+  {
+    "date": "2026-12-12 19:47:05",
+    "plate": "INJ8B61",
+    "driver": "JONATHAN TIAGO VISSOTTO",
+    "value": 247.63,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 40.01,
+    "vlLiter": 6.19,
+    "model": "CELTA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 549450,
+    "kml": 11.25,
+    "transactionId": "1118185593"
+  },
+  {
+    "date": "2026-12-13 07:24:08",
+    "plate": "PZP2901",
+    "driver": "RODRIGO CRISTIANO MALESKI",
+    "value": 245.04,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 36.96,
+    "vlLiter": 6.63,
+    "model": "FIORINO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 196326,
+    "kml": 11.74,
+    "transactionId": "1118203738"
   }
 ];
