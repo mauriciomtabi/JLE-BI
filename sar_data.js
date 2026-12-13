@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-13 11:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-13 12:05:25
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1207,
-    "generated_at": "2026-12-13 11:05:24",
+    "generated_at": "2026-12-13 12:05:25",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -809,10 +809,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 855534.1,
-        "total_previa_medicao": 1444550.66,
+        "total_terceiros": 855537.6,
+        "total_previa_medicao": 1444564.3,
         "total_classe_l": 353105.45,
-        "total_classe_f": 502428.65
+        "total_classe_f": 502432.15
     },
     "medicao": {
         "total_geral": 1502410.68,
@@ -85009,7 +85009,7 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "DEZEMBRO",
     "mes_num_entrega": "12",
-    "status": "RELATÓRIO",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "MANDAR EMAIL",
     "status_medicao": "",
     "status_obra": "Em Andamento",
@@ -85149,20 +85149,20 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "DEZEMBRO",
     "mes_num_entrega": "12",
-    "status": "RELATÓRIO",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 2.0,
     "atraso_dias": 0,
-    "total_terceiros": 645.15,
-    "previa_medicao": 810.59,
+    "total_terceiros": 648.65,
+    "previa_medicao": 824.23,
     "valor_medicao": 0.0,
     "valor_classe_l": 387.15,
-    "valor_classe_f": 258.0,
+    "valor_classe_f": 261.5,
     "itens_l_resumo": "2.15 CB ESP: 267m",
-    "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 2 un",
+    "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 2 un, 3.14 OTDR: 1 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -85173,7 +85173,7 @@ window.SAR_DATA = [
       "q_318": 0.0,
       "q_315": 3.0,
       "q_313": 2.0,
-      "q_314": 0.0,
+      "q_314": 1.0,
       "q_312": 0.0
     }
   },
