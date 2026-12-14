@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-13 22:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-13 23:00:14
 window.MDU_METADATA = {
-    "generated_at": "2026-12-13 22:00:10",
+    "generated_at": "2026-12-13 23:00:14",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 274,
     "geocoded_new": 0
@@ -7887,7 +7887,7 @@ window.MDU_DATA = [
         "aging": "4",
         "relatorio_por": "Paulo Ribaczki",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
         "area": "TRLAA",
@@ -7897,13 +7897,13 @@ window.MDU_DATA = [
         "data_adicio": "09/12/2026",
         "equipe": "Paulo Ribaczki",
         "primeira_visita": "09/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "14/12/2026",
         "obs_vistoria": "",
         "data_interna": "09/12/2026",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "14/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "14/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
