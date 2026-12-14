@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-13 20:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-13 21:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-13 20:00:10",
+    "generated_at": "2026-12-13 21:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 273,
-    "geocoded_new": 0
+    "total_rows": 274,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -8741,6 +8741,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7527739,
         "lng": -52.3369056,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-290",
+        "endereco": "AV ERICO VERISSIMO 1399",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Paulo Ribaczki",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "TRLAA",
+        "node": "TRLAA",
+        "caixa_m": "TRLAA.012.M030",
+        "hps": null,
+        "data_adicio": "13/12/2026",
+        "equipe": "Paulo Ribaczki",
+        "primeira_visita": "13/12/2026",
+        "segunda_visita": "13/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "13/12/2026",
+        "data_fusao": "",
+        "data_baixa": "13/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "13/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0589784,
+        "lng": -51.2177405,
         "geocodificado": true
     }
 ];
