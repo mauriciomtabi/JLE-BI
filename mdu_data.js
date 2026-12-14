@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-14 16:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-14 17:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-14 16:00:10",
+    "generated_at": "2026-12-14 17:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 280,
-    "geocoded_new": 3
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -8847,11 +8847,11 @@ window.MDU_DATA = [
         "aging": "0",
         "relatorio_por": "Guilherme Henrique",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
-        "cod_imovel": "",
+        "status": "Medição",
+        "prog": 90.0,
+        "cod_imovel": "610439027",
         "area": "PETAA",
-        "node": "PETAA",
+        "node": "PETAS",
         "caixa_m": "PETAA.053.M010",
         "hps": 11,
         "data_adicio": "14/12/2026",
@@ -8864,11 +8864,11 @@ window.MDU_DATA = [
         "data_baixa": "14/12/2026",
         "obs_baixa": "",
         "data_relatorio": "14/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-14T19:49:00.567Z",
+        "valor_medicao": 585.45,
         "valor_repasse": 0.0,
-        "lat": -30.0397618,
-        "lng": -51.1839609,
+        "lat": -29.755157,
+        "lng": -51.0925011,
         "geocodificado": true
     },
     {
@@ -8877,13 +8877,13 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "0",
-        "relatorio_por": "Guilherme Henrique",
+        "relatorio_por": "Carlos",
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610594706",
         "area": "PETAA",
-        "node": "PETAA",
+        "node": "PETAS",
         "caixa_m": "PETAA.053.M010",
         "hps": 6,
         "data_adicio": "14/12/2026",
@@ -8899,8 +8899,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0397618,
-        "lng": -51.1839609,
+        "lat": -29.7551753,
+        "lng": -51.0924673,
         "geocodificado": true
     },
     {
