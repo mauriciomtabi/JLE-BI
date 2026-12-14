@@ -223,6 +223,44 @@ def main():
 
     print(f"Colunas mapeadas dinamicamente: {len(header_map)}")
 
+    # --- Coluna de STATUS blindada -------------------------------------------------
+    # Já aconteceu de alguém apagar/trocar o título da coluna de status (ex.: "..+++++")
+    # e o BI passar a ler a coluna de ATRASO (números) como status. Agora a coluna é
+    # achada pelo título; se o título sumir, pelo grupo "STATUS" da linha de cima; e,
+    # por último, pela coluna cujo conteúdo mais parece status.
+    STATUS_ALIASES = ("STATUS STATUS GERAL SAR", "STATUS GERAL SAR", "STATUS GERAL", "STATUS")
+    PALAVRAS_STATUS = ("ANDAMENTO", "MEDICAO", "LEGADO", "CANCELAD", "FINALIZAD", "RELATORIO",
+                       "PEDIDO", "PARALISAD", "NAO COBRAR", "CONCLUID", "ENVIAD")
+    status_idx = None
+    for a_ in STATUS_ALIASES:
+        if norm_h(a_) in header_map:
+            status_idx = header_map[norm_h(a_)]
+            break
+    if status_idx is None:
+        for r_up in rows[:header_row_idx]:
+            for c_idx, cell in enumerate(r_up or []):
+                if cell and norm_h(cell) == "STATUS":
+                    status_idx = c_idx
+                    print(f"AVISO: título da coluna de status alterado na planilha; usando o grupo 'STATUS' (coluna {c_idx + 1}).")
+                    break
+            if status_idx is not None:
+                break
+    if status_idx is None:
+        melhor, melhor_qtd = None, 0
+        amostra = rows[header_row_idx + 1: header_row_idx + 400]
+        largura = max((len(r) for r in amostra if r), default=0)
+        for c_idx in range(largura):
+            qtd = sum(1 for r in amostra if r and c_idx < len(r) and r[c_idx]
+                      and any(p in norm_h(r[c_idx]) for p in PALAVRAS_STATUS))
+            if qtd > melhor_qtd:
+                melhor, melhor_qtd = c_idx, qtd
+        if melhor is not None and melhor_qtd >= 20:
+            status_idx = melhor
+            print(f"AVISO: título da coluna de status não encontrado; usando a coluna {melhor + 1} pelo conteúdo.")
+    if status_idx is None:
+        print("ERRO CRÍTICO: coluna de STATUS não encontrada na planilha SAR. Base anterior mantida.", file=sys.stderr)
+        sys.exit(2)
+
     def get_col(row, *aliases, default_idx=None):
         for a in aliases:
             n = norm_h(a)
@@ -276,7 +314,7 @@ def main():
         atraso_raw = get_col(row, "ATRASO (DIAS)", "ATRASO DIAS", "ATRASO", default_idx=19)
 
         # Status Geral SAR - Exatamente o nome da Planilha Google Sheets
-        status_geral_raw = clean_str(get_col(row, "STATUS STATUS GERAL SAR", "STATUS GERAL SAR", "STATUS GERAL", "STATUS", default_idx=21))
+        status_geral_raw = clean_str(row[status_idx]) if status_idx < len(row) else None
         status = status_geral_raw.strip() if status_geral_raw else "EM ANDAMENTO"
 
         # Colunas de Medição & Faturamento (Douglas)
@@ -514,6 +552,13 @@ def main():
     # Extrair metadados e listas para filtros
     cidades = sorted(list(set(r["cidade"] for r in records if r["cidade"])))
     areas = sorted(list(set(r["area_tecnica"] for r in records if r["area_tecnica"])))
+    # Trava de segurança: se a maioria dos status virou número, a planilha mudou de formato.
+    # Não publica (o BI e o e-mail continuam com a última base boa) e avisa no log.
+    numericos = sum(1 for r in records if str(r.get("status", "")).strip().replace(".", "").replace(",", "").isdigit())
+    if records and numericos > len(records) * 0.3:
+        print(f"ERRO CRÍTICO: {numericos} de {len(records)} status vieram como número. Planilha alterada? Base anterior mantida.", file=sys.stderr)
+        sys.exit(2)
+
     status_list = sorted(list(set(r["status"] for r in records if r["status"])))
     prazos_list = ["NO PRAZO", "ATRASADO"]
     competencias = sorted(list(set(r["competencia"] for r in records if r["competencia"] and r["competencia"] != "NÃO INFORMADO")))
