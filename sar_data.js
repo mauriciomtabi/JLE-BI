@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-15 10:05:23
+// Dados SAR JLE Telecom - Gerado em: 2026-12-15 11:05:24
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1207,
-    "generated_at": "2026-12-15 10:05:23",
+    "generated_at": "2026-12-15 11:05:24",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -815,12 +815,12 @@ window.SAR_METADATA = {
         "total_classe_f": 502432.15
     },
     "medicao": {
-        "total_geral": 1400408.41,
-        "qtd_geral": 610,
+        "total_geral": 1401228.61,
+        "qtd_geral": 612,
         "total_medicao_enviada": 216613.58,
         "qtd_medicao_enviada": 16,
-        "total_finalizado": 179687.74,
-        "qtd_finalizado": 125,
+        "total_finalizado": 180507.94,
+        "qtd_finalizado": 127,
         "total_pedido_emitido": 1004107.09,
         "qtd_pedido_emitido": 469
     }
@@ -78695,7 +78695,7 @@ window.SAR_DATA = [
     "ano_medicao": "2026",
     "mes_medicao": "DEZEMBRO",
     "mes_num_medicao": "12",
-    "status_medicao_grupo": "OUTROS",
+    "status_medicao_grupo": "FINALIZADO",
     "tem_medicao": true,
     "data_med_cad_wf": "2026-12-11",
     "data_med_cad_wf_fmt": "11/12/2026",
@@ -78709,10 +78709,10 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "OUTUBRO",
     "mes_num_entrega": "10",
-    "status": "MEDIÇÃO CONCLUÍDA",
+    "status": "FINALIZADO",
     "status_relatorio": "",
     "status_medicao": "15/10/2026",
-    "status_obra": "Concluído Campo",
+    "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
@@ -83455,10 +83455,10 @@ window.SAR_DATA = [
     "ano_medicao": "2026",
     "mes_medicao": "DEZEMBRO",
     "mes_num_medicao": "12",
-    "status_medicao_grupo": "OUTROS",
+    "status_medicao_grupo": "FINALIZADO",
     "tem_medicao": true,
-    "data_med_cad_wf": null,
-    "data_med_cad_wf_fmt": "-",
+    "data_med_cad_wf": "2026-12-11",
+    "data_med_cad_wf_fmt": "11/12/2026",
     "num_wf": "5879783",
     "status_wf": "",
     "competencia": "NOVEMBRO/2026",
@@ -83469,10 +83469,10 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "NOVEMBRO",
     "mes_num_entrega": "11",
-    "status": "MEDIÇÃO CONCLUÍDA",
+    "status": "FINALIZADO",
     "status_relatorio": "",
     "status_medicao": "",
-    "status_obra": "Concluído Campo",
+    "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 1.0,
     "atraso_dias": 0,
