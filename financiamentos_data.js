@@ -1,19 +1,19 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 15/12/2026 08:34:33
+// Gerado automaticamente em 15/12/2026 13:33:41
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "15/12/2026 08:34:33",
+    "generated_at": "15/12/2026 13:33:41",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 15
   },
   "totais_gerais": {
     "total_financiado": 10940270.23,
-    "total_pago": 1982245.69,
-    "saldo_devedor": 13264266.32,
+    "total_pago": 2029995.69,
+    "saldo_devedor": 13216516.32,
     "total_parcelas": 796,
-    "total_pagas": 101,
-    "total_pendentes": 695,
-    "pct_quitado": 12.7,
+    "total_pagas": 102,
+    "total_pendentes": 694,
+    "pct_quitado": 12.8,
     "compromisso_mensal": 293631.8,
     "proxima_parcela": {
       "contrato_id": "tecnodrill_5_a_perfuratriz",
@@ -37,17 +37,6 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "13/12/2026",
         "vencimento_iso": "2026-12-13",
         "prestacao": 29848.64
-      },
-      {
-        "contrato_id": "compra_base_nh",
-        "contrato_nome": "Compra Base Novo Hamburgo",
-        "categoria": "Imóveis",
-        "instituicao": "Pro-Formula",
-        "numero": 3,
-        "tipo": "Mensal",
-        "vencimento": "15/12/2026",
-        "vencimento_iso": "2026-12-15",
-        "prestacao": 47750.0
       },
       {
         "contrato_id": "sicoob_wilian",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "29/12/2026",
         "vencimento_iso": "2026-12-29",
         "prestacao": 2128.65
+      },
+      {
+        "contrato_id": "senff_2948041",
+        "contrato_nome": "1ª Perfuratriz Senff (ECG)",
+        "categoria": "Máquinas",
+        "instituicao": "Banco Senff",
+        "numero": 15,
+        "tipo": "Mensal",
+        "vencimento": "30/12/2026",
+        "vencimento_iso": "2026-12-30",
+        "prestacao": 28211.44
       }
     ],
     "por_categoria": {
@@ -159,12 +159,12 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Imóveis": {
         "financiado": 2822000.0,
-        "pago": 382976.72,
-        "saldo_devedor": 2918722.24,
+        "pago": 430726.72,
+        "saldo_devedor": 2870972.24,
         "contratos": 2,
         "total_parcelas": 70,
-        "qtd_pagas": 16,
-        "pct_quitado": 22.9
+        "qtd_pagas": 17,
+        "pct_quitado": 24.3
       },
       "Capital de Giro": {
         "financiado": 504900.97,
@@ -191,8 +191,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Pro-Formula": {
         "financiado": 2452000.0,
-        "pago": 95500.0,
-        "saldo_devedor": 2836500.0,
+        "pago": 143250.0,
+        "saldo_devedor": 2788750.0,
         "contratos": 1
       },
       "F. E. Hugentobler": {
@@ -224,8 +224,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1905238.29,
-        "total_pago": 1695353.29,
-        "total_pendente": 264949.34
+        "total_pago": 1743103.29,
+        "total_pendente": 217199.34
       },
       {
         "ano": 2027,
@@ -512,8 +512,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 323596.94,
-        "total_pago": 58388.34,
-        "total_pendente": 264949.34,
+        "total_pago": 106138.34,
+        "total_pendente": 217199.34,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56,
@@ -1304,12 +1304,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 11,
         "total_financiado": 7968764.64,
-        "total_pago": 1952377.72,
-        "saldo_devedor": 8696900.09,
+        "total_pago": 2000127.72,
+        "saldo_devedor": 8649150.09,
         "total_parcelas": 556,
-        "total_pagas": 100,
-        "total_pendentes": 456,
-        "pct_quitado": 18.0,
+        "total_pagas": 101,
+        "total_pendentes": 455,
+        "pct_quitado": 18.2,
         "compromisso_mensal": 217011.23
       },
       "TECNODRILL": {
@@ -1329,12 +1329,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 11,
       "total_financiado": 7968764.64,
-      "total_pago": 1952377.72,
-      "saldo_devedor": 8696900.09,
+      "total_pago": 2000127.72,
+      "saldo_devedor": 8649150.09,
       "total_parcelas": 556,
-      "total_pagas": 100,
-      "total_pendentes": 456,
-      "pct_quitado": 18.0,
+      "total_pagas": 101,
+      "total_pendentes": 455,
+      "pct_quitado": 18.2,
       "compromisso_mensal": 217011.23
     },
     "TECNODRILL": {
@@ -8074,11 +8074,11 @@ window.FINANCIAMENTOS_DATA = {
       "reforcos_anuais": 4,
       "valor_reforco": 160000.0,
       "total_parcelas": 52,
-      "qtd_pagas": 2,
-      "qtd_pendentes": 50,
-      "total_pago": 95500.0,
-      "saldo_devedor": 2836500.0,
-      "pct_quitado": 3.8,
+      "qtd_pagas": 3,
+      "qtd_pendentes": 49,
+      "total_pago": 143250.0,
+      "saldo_devedor": 2788750.0,
+      "pct_quitado": 5.8,
       "parcelas": [
         {
           "numero": 1,
@@ -8122,10 +8122,10 @@ window.FINANCIAMENTOS_DATA = {
           "prestacao": 47750.0,
           "juros": 0.0,
           "amortizacao": 47750.0,
-          "saldo_devedor": 47750.0,
-          "status": "Pendente",
+          "saldo_devedor": 0.0,
+          "status": "Pago",
           "data_pagamento": "",
-          "valor_pago": 0.0,
+          "valor_pago": 47750.0,
           "diferenca": 0.0
         },
         {
