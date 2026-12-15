@@ -1724,8 +1724,11 @@
                             <h3>Lançamentos de Abastecimento</h3>
                             <p>Visualização de todas as transações registradas</p>
                         </div>
-                        <div class="table-search">
+                        <div class="table-search" style="display:flex; gap:8px; align-items:center;">
                             <input type="text" id="table-veiculos-search" placeholder="Pesquisar por motorista, placa, centro de custo, UF, combustível...">
+                            <button type="button" class="btn-export-excel" onclick="exportVeiculosExcel()" title="Baixar em Excel os lançamentos do filtro atual" style="flex-shrink:0; display:inline-flex; align-items:center; gap:6px; padding:9px 14px; border-radius:8px; border:1px solid rgba(46,204,113,0.4); background:rgba(46,204,113,0.12); color:#2ecc71; font-weight:700; font-size:13px; cursor:pointer; white-space:nowrap;">
+                                <i class="fa-solid fa-file-excel"></i> <span>Exportar Excel</span>
+                            </button>
                         </div>
                     </div>
                     

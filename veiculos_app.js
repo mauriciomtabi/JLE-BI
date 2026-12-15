@@ -1250,6 +1250,47 @@ function renderVeiculosTable() {
     });
 }
 
+// ── Exportar lançamentos para Excel (respeita filtros, busca e ordenação da tela) ──
+// Pedido do Fábio (SC): valores e litros como NÚMERO de verdade (somam na tabela dinâmica)
+// e data e hora em colunas separadas.
+function exportVeiculosExcel() {
+    if (typeof XLSX === 'undefined') { alert('Biblioteca de Excel não carregada. Atualize a página e tente de novo.'); return; }
+    const data = getVeiculosTableFilteredData();
+    if (!data.length) { alert('Nenhum lançamento no filtro atual para exportar.'); return; }
+
+    const header = ['Data', 'Hora', 'Placa', 'Modelo', 'Motorista', 'Centro Custo', 'UF Posto',
+                    'Valor (R$)', 'Litros', 'Preço/L (R$)', 'Combustível', 'Km'];
+    const num = v => (v === null || v === undefined || v === '' || isNaN(Number(v))) ? null : Number(v);
+    const rows = data.map(r => {
+        const partes = String(r.date || '').split(' ');
+        const d = (partes[0] || '').split('-');
+        // Data como data do Excel (não texto), para filtrar e agrupar por dia/mês
+        // (número de série do Excel: evita o fuso horário mudar o dia)
+        const dataCel = d.length === 3 ? { v: (Date.UTC(+d[0], +d[1] - 1, +d[2]) - Date.UTC(1899, 11, 30)) / 86400000, t: 'n', z: 'dd/mm/yyyy' } : (partes[0] || '');
+        const hora = (partes[1] || '').substring(0, 5);
+        return [
+            dataCel, hora, r.plate || '', r.model || '', r.driver || '', r.costCenter || '', r.uf || '',
+            { v: num(r.value), t: 'n', z: '#,##0.00' },
+            { v: num(r.liters), t: 'n', z: '#,##0.00' },
+            { v: num(r.vlLiter), t: 'n', z: '#,##0.000' },
+            r.fuel || '',
+            { v: num(r.km), t: 'n', z: '#,##0' }
+        ].map(c => (c && typeof c === 'object' && c.v === null) ? '' : c);
+    });
+
+    const ws = XLSX.utils.aoa_to_sheet([header, ...rows]);
+    ws['!cols'] = [12, 7, 10, 22, 28, 14, 9, 13, 10, 12, 16, 10].map(w => ({ wch: w }));
+    ws['!autofilter'] = { ref: XLSX.utils.encode_range({ s: { r: 0, c: 0 }, e: { r: rows.length, c: header.length - 1 } }) };
+    header.forEach((_, c) => {
+        const cel = ws[XLSX.utils.encode_cell({ r: 0, c })];
+        if (cel) cel.s = { font: { bold: true, color: { rgb: 'FFFFFF' } }, fill: { fgColor: { rgb: '1A2B35' } }, alignment: { horizontal: 'center', vertical: 'center' } };
+    });
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, 'Lançamentos');
+    const hoje = new Date().toISOString().slice(0, 10);
+    XLSX.writeFile(wb, `Combustivel_Lancamentos_${hoje}.xlsx`);
+}
+
 function handleVeiculosTableSort(column) {
     if (tableVeiculosSortColumn === column) {
         tableVeiculosSortDirection = tableVeiculosSortDirection === 'asc' ? 'desc' : 'asc';
