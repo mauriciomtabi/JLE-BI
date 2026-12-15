@@ -423,6 +423,51 @@ def fetch_period(auth_header, client_id, product_code, start_date, end_date, bas
     return {"sucesso": True, "transacoes": items}
 
 
+def meses_incompletos(records, antes_de):
+    """Meses anteriores a `antes_de` em que a maioria dos lancamentos veio sem litros
+    (carga antiga que trazia so o valor). Devolve [(inicio, fim, qtd_atual)]."""
+    por_mes = {}
+    for r in records:
+        dt = parse_date(r.get("date"))
+        if dt is None or dt.date() >= antes_de:
+            continue
+        chave = (dt.year, dt.month)
+        total, sem_litros = por_mes.get(chave, (0, 0))
+        por_mes[chave] = (total + 1, sem_litros + (1 if r.get("liters") in (None, "", 0) else 0))
+    resultado = []
+    for (ano, mes), (total, sem_litros) in sorted(por_mes.items()):
+        if total and sem_litros / total > 0.5:
+            inicio = datetime.date(ano, mes, 1)
+            fim = (inicio.replace(day=28) + datetime.timedelta(days=4)).replace(day=1) - datetime.timedelta(days=1)
+            resultado.append((inicio, fim, total))
+    return resultado
+
+
+def completar_meses_antigos(auth_header, client_id, product_code, base_url, antes_de):
+    """Troca, mes a mes, os meses antigos sem litros/km pelos dados completos da Ticket.
+    Cada mes e independente: se a Ticket falhar ou devolver menos lancamentos do que a
+    base ja tem, aquele mes fica como esta e a atualizacao normal segue sem erro."""
+    for inicio, fim, qtd_atual in meses_incompletos(read_existing_veiculos_data(), antes_de):
+        print(f"[COMPLETAR] {inicio:%m/%Y}: {qtd_atual} lancamentos sem litros/km. Buscando na Ticket...")
+        try:
+            resposta = fetch_period(auth_header, client_id, product_code, inicio, fim, base_url)
+            itens = resposta.get("transacoes", [])
+            novos = normalize_api_items(itens)
+            if len(novos) != len(itens):
+                raise ValueError("transacoes nao reconhecidas")
+            if any(not inicio <= parse_date(r["date"]).date() <= fim for r in novos):
+                raise ValueError("transacoes fora do mes")
+            if any(not r.get("uf") or not r.get("value") for r in novos):
+                raise ValueError("transacoes sem UF ou valor")
+            com_litros = sum(1 for r in novos if r.get("liters"))
+            if len(novos) < qtd_atual * 0.95 or com_litros < len(novos) * 0.8:
+                raise ValueError(f"Ticket devolveu {len(novos)} lancamentos ({com_litros} com litros) contra {qtd_atual} na base")
+            merge_and_save_data(novos, inicio, fim)
+            print(f"[COMPLETAR] {inicio:%m/%Y} substituido pela base da Ticket ({len(novos)} lancamentos).")
+        except Exception as e:
+            print(f"[COMPLETAR] {inicio:%m/%Y} mantido como estava: {e}")
+
+
 def read_existing_veiculos_data():
     """Le os dados historicos de veiculos_data.js."""
     if not DATA_JS_FILE.exists():
@@ -620,6 +665,9 @@ def main():
             sys.exit(0)
 
         consolidated = merge_and_save_data(normalized, start_date, end_date)
+        if not (args.start_date and args.end_date):
+            completar_meses_antigos(auth_header, client_id, product_code, base_url, start_date)
+            consolidated = read_existing_veiculos_data()
         export_contingency_cache(consolidated)
         sw_file = SCRIPT_DIR / "sw.js"
         sw_content = sw_file.read_text(encoding="utf-8")
