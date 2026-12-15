@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-14 22:00:11
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-14 23:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-14 22:00:11",
+    "generated_at": "2026-12-14 23:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 281,
+    "total_rows": 282,
     "geocoded_new": 0
 };
 
@@ -8997,6 +8997,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7712257,
         "lng": -52.3461519,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-298",
+        "endereco": "AV GETÚLIO VARGAS 1579",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Paulo Ribaczki",
+        "pendencia": "SIM",
+        "status": "Pendência",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MNDAC",
+        "caixa_m": "M040",
+        "hps": null,
+        "data_adicio": "15/12/2026",
+        "equipe": "Paulo Ribaczki",
+        "primeira_visita": "15/12/2026",
+        "segunda_visita": "15/12/2026",
+        "obs_vistoria": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_interna": "",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.6998397,
+        "lng": -51.0978139,
         "geocodificado": true
     }
 ];
