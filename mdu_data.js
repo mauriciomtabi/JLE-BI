@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-16 11:00:35
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-16 12:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-16 11:00:35",
+    "generated_at": "2026-12-16 12:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 286,
-    "geocoded_new": 0
+    "total_rows": 288,
+    "geocoded_new": 2
 };
 
 window.MDU_DATA = [
@@ -9157,6 +9157,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0098836,
         "lng": -51.1918932,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-303",
+        "endereco": "RUA QUINZE DE NOVEMBRO 113",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.032.M030",
+        "hps": null,
+        "data_adicio": "16/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "16/12/2026",
+        "segunda_visita": "16/12/2026",
+        "obs_vistoria": "",
+        "data_interna": "16/12/2026",
+        "data_fusao": "",
+        "data_baixa": "16/12/2026",
+        "obs_baixa": "",
+        "data_relatorio": "16/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7616537,
+        "lng": -52.3383481,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-304",
+        "endereco": "RUA ANDRADE NEVES 880",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "CNTAC",
+        "caixa_m": "M040",
+        "hps": null,
+        "data_adicio": "16/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "16/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "16/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7734462,
+        "lng": -52.3445295,
         "geocodificado": true
     }
 ];
