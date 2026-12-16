@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-16 17:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-16 18:00:14
 window.MDU_METADATA = {
-    "generated_at": "2026-12-16 17:00:10",
+    "generated_at": "2026-12-16 18:00:14",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 289,
-    "geocoded_new": 0
+    "total_rows": 291,
+    "geocoded_new": 2
 };
 
 window.MDU_DATA = [
@@ -9253,6 +9253,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.1663311,
         "lng": -51.400623,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-306",
+        "endereco": "RUA VICTOR SILVA 379 BLOCO B LADO 1",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Bruno Barboza",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CMQAA",
+        "node": "CMQAA",
+        "caixa_m": "CMQAA.141.M04P",
+        "hps": 12,
+        "data_adicio": "16/12/2026",
+        "equipe": "Bruno Barboza",
+        "primeira_visita": "16/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "16/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.1072707,
+        "lng": -51.2419003,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-307",
+        "endereco": "RUA VITOR 279 BLOCO B LADO 2",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Bruno Barboza",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CMQAA",
+        "node": "CMQAA.141.M040",
+        "caixa_m": "CMQAA.141.M040",
+        "hps": 1,
+        "data_adicio": "16/12/2026",
+        "equipe": "Bruno Barboza",
+        "primeira_visita": "16/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "16/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0466591,
+        "lng": -51.189028,
         "geocodificado": true
     }
 ];
