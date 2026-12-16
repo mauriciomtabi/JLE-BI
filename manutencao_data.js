@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-16 16:15:08",
+  "generated_at": "2026-12-16 17:15:08",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -73572,7 +73572,7 @@
       "ROMPIMENTO - TRI C01ANEXNLAC01ANEB4S 001",
       1,
       116,
-      1,
+      2,
       "06/11/2026",
       3,
       1,
@@ -73580,9 +73580,9 @@
       3287.39,
       10,
       0,
+      "5891704",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4075",
@@ -74022,7 +74022,7 @@
       "ROMPIMENTO - NODE B RSPWW01 X RSCFD02",
       1,
       77,
-      1,
+      2,
       "10/11/2026",
       3,
       1,
@@ -74030,9 +74030,9 @@
       923.49,
       10,
       0,
+      "5891768",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4100",
@@ -74940,7 +74940,7 @@
       "ROMPIMENTO - DIVERSOS LINKS RSPWW01",
       1,
       118,
-      1,
+      2,
       "15/11/2026",
       3,
       1,
@@ -74948,9 +74948,9 @@
       1960.76,
       10,
       0,
+      "5891788",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4151",
@@ -74976,7 +74976,7 @@
       "TROCA DE BASTIDOR",
       8,
       49,
-      1,
+      2,
       "13/11/2026",
       3,
       8,
@@ -74984,9 +74984,9 @@
       555.08,
       10,
       0,
+      "5891806",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4153",
@@ -76488,7 +76488,7 @@
       "MIGRAÇÃO - AV. PARAGUASSU",
       5,
       17,
-      1,
+      2,
       "28/10/2026",
       3,
       5,
@@ -76496,9 +76496,9 @@
       3396.51,
       10,
       0,
+      "5891837",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4237",
@@ -76650,7 +76650,7 @@
       "ROMPIMENTO - SITE RSKDK03 ISOLADO",
       1,
       13,
-      1,
+      2,
       "24/11/2026",
       3,
       1,
@@ -76658,9 +76658,9 @@
       1592.99,
       10,
       0,
+      "5891870",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4246",
@@ -77460,7 +77460,7 @@
       "ROMPIMENTO - SITE RSKDK14 ISOLADO",
       1,
       13,
-      1,
+      2,
       "24/11/2026",
       3,
       1,
@@ -77468,9 +77468,9 @@
       1158.59,
       10,
       0,
+      "5892207",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4291",
@@ -79764,7 +79764,7 @@
       "ROMPIMENTO - NODE B RSTCCR1 X RSTCC03",
       1,
       53,
-      1,
+      2,
       "27/11/2026",
       3,
       1,
@@ -79772,9 +79772,9 @@
       1671.5,
       10,
       0,
+      "5892231",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4419",
@@ -79818,7 +79818,7 @@
       "ROMPIMENTO - ISOLADA RSMPT02",
       1,
       48,
-      1,
+      2,
       "02/12/2026",
       3,
       1,
@@ -79826,9 +79826,9 @@
       1539.32,
       10,
       0,
+      "5892259",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4422",
@@ -79836,7 +79836,7 @@
       "ROMPIMENTO - ISOLADO RSKDK14",
       1,
       13,
-      1,
+      2,
       "01/12/2026",
       3,
       1,
@@ -79844,9 +79844,9 @@
       1243.89,
       10,
       0,
+      "5892292",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4423",
@@ -81497,7 +81497,7 @@
       5,
       9,
       5,
-      0.0,
+      7167.76,
       0,
       2,
       "-",
@@ -93535,7 +93535,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5639796.22
+        total_medido: 5646963.98
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
