@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-16 15:15:08",
+  "generated_at": "2026-12-16 16:15:08",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -70768,7 +70768,7 @@
       "",
       2,
       8,
-      5,
+      1,
       2540.28,
       10,
       0,
@@ -73644,7 +73644,7 @@
       "ROMPIMENTO - GLI/IP/00111 / ARCELORMITTAL GONVARRI BR",
       1,
       14,
-      1,
+      2,
       "09/11/2026",
       3,
       1,
@@ -73652,9 +73652,9 @@
       1588.48,
       10,
       0,
+      "5891744",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4079",
@@ -77028,7 +77028,7 @@
       "LINK GTI 08",
       1,
       5,
-      1,
+      2,
       "06/11/2026",
       1,
       1,
@@ -77036,9 +77036,9 @@
       5312.46,
       10,
       0,
+      "5859562",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4267",
@@ -77064,7 +77064,7 @@
       "ATENUAÇÃO",
       2,
       16,
-      1,
+      2,
       "07/11/2026",
       1,
       2,
@@ -77072,9 +77072,9 @@
       365.1,
       10,
       0,
+      "5859570",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4269",
@@ -79656,17 +79656,17 @@
       "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 02/02",
       1,
       29,
-      1,
+      2,
       "01/10/2026",
       1,
       1,
       1,
-      70311.8,
+      35009.85,
       10,
       0,
+      "5894890",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4413",
@@ -93535,7 +93535,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5675098.17
+        total_medido: 5639796.22
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
