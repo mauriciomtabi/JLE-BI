@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-16 08:15:08",
+  "generated_at": "2026-12-16 09:15:10",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -67812,7 +67812,7 @@
       "ROMPIMENTO",
       1,
       1,
-      1,
+      2,
       "10/10/2026",
       1,
       1,
@@ -67820,9 +67820,9 @@
       1338.22,
       10,
       0,
+      "5859398",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.3755",
@@ -74714,7 +74714,7 @@
       1324.25,
       10,
       0,
-      "5872586",
+      "5872566",
       "-",
       "APROVADO"
     ],
