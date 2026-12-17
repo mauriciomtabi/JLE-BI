@@ -1,43 +1,32 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 17/12/2026 08:33:33
+// Gerado automaticamente em 17/12/2026 10:04:20
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "17/12/2026 08:33:33",
+    "generated_at": "17/12/2026 10:04:20",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 15
   },
   "totais_gerais": {
     "total_financiado": 10940270.23,
-    "total_pago": 2029995.69,
-    "saldo_devedor": 13216516.32,
+    "total_pago": 2031461.7,
+    "saldo_devedor": 13215049.73,
     "total_parcelas": 796,
-    "total_pagas": 102,
-    "total_pendentes": 694,
-    "pct_quitado": 12.8,
+    "total_pagas": 103,
+    "total_pendentes": 693,
+    "pct_quitado": 12.9,
     "compromisso_mensal": 293631.8,
     "proxima_parcela": {
-      "contrato_id": "sicoob_wilian",
-      "contrato_nome": "Carro Wilian (Osório)",
-      "categoria": "Veículos",
+      "contrato_id": "sicoob_maq3",
+      "contrato_nome": "3ª Perfuratriz Sicoob",
+      "categoria": "Máquinas",
       "instituicao": "SICOOB",
-      "numero": 9,
+      "numero": 6,
       "tipo": "Mensal",
-      "vencimento": "17/12/2026",
-      "vencimento_iso": "2026-12-17",
-      "prestacao": 1466.59
+      "vencimento": "20/12/2026",
+      "vencimento_iso": "2026-12-20",
+      "prestacao": 42021.01
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "sicoob_wilian",
-        "contrato_nome": "Carro Wilian (Osório)",
-        "categoria": "Veículos",
-        "instituicao": "SICOOB",
-        "numero": 9,
-        "tipo": "Mensal",
-        "vencimento": "17/12/2026",
-        "vencimento_iso": "2026-12-17",
-        "prestacao": 1466.59
-      },
       {
         "contrato_id": "sicoob_maq3",
         "contrato_nome": "3ª Perfuratriz Sicoob",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "30/12/2026",
         "vencimento_iso": "2026-12-30",
         "prestacao": 28211.44
+      },
+      {
+        "contrato_id": "sicoob_maq2",
+        "contrato_nome": "2ª Perfuratriz Sicoob",
+        "categoria": "Máquinas",
+        "instituicao": "SICOOB",
+        "numero": 8,
+        "tipo": "Mensal",
+        "vencimento": "30/12/2026",
+        "vencimento_iso": "2026-12-30",
+        "prestacao": 31325.4
       }
     ],
     "por_categoria": {
@@ -150,12 +150,12 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Veículos": {
         "financiado": 957567.36,
-        "pago": 155414.83,
-        "saldo_devedor": 1319731.49,
+        "pago": 156880.84,
+        "saldo_devedor": 1318264.9,
         "contratos": 5,
         "total_parcelas": 240,
-        "qtd_pagas": 25,
-        "pct_quitado": 10.4
+        "qtd_pagas": 26,
+        "pct_quitado": 10.8
       },
       "Imóveis": {
         "financiado": 2822000.0,
@@ -185,8 +185,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "SICOOB": {
         "financiado": 3453710.71,
-        "pago": 920333.2,
-        "saldo_devedor": 4509175.4,
+        "pago": 921799.21,
+        "saldo_devedor": 4507708.81,
         "contratos": 6
       },
       "Pro-Formula": {
@@ -224,8 +224,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1905238.29,
-        "total_pago": 1743103.29,
-        "total_pendente": 217199.34
+        "total_pago": 1744569.3,
+        "total_pendente": 215732.75
       },
       {
         "ano": 2027,
@@ -512,8 +512,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 323596.94,
-        "total_pago": 106138.34,
-        "total_pendente": 217199.34,
+        "total_pago": 107604.35,
+        "total_pendente": 215732.75,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56,
@@ -1304,12 +1304,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 11,
         "total_financiado": 7968764.64,
-        "total_pago": 2000127.72,
-        "saldo_devedor": 8649150.09,
+        "total_pago": 2001593.73,
+        "saldo_devedor": 8647683.5,
         "total_parcelas": 556,
-        "total_pagas": 101,
-        "total_pendentes": 455,
-        "pct_quitado": 18.2,
+        "total_pagas": 102,
+        "total_pendentes": 454,
+        "pct_quitado": 18.3,
         "compromisso_mensal": 217011.23
       },
       "TECNODRILL": {
@@ -1329,12 +1329,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 11,
       "total_financiado": 7968764.64,
-      "total_pago": 2000127.72,
-      "saldo_devedor": 8649150.09,
+      "total_pago": 2001593.73,
+      "saldo_devedor": 8647683.5,
       "total_parcelas": 556,
-      "total_pagas": 101,
-      "total_pendentes": 455,
-      "pct_quitado": 18.2,
+      "total_pagas": 102,
+      "total_pendentes": 454,
+      "pct_quitado": 18.3,
       "compromisso_mensal": 217011.23
     },
     "TECNODRILL": {
@@ -5487,11 +5487,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 2.0,
       "prestacao_mensal": 1466.59,
       "total_parcelas": 12,
-      "qtd_pagas": 8,
-      "qtd_pendentes": 4,
-      "total_pago": 11728.08,
-      "saldo_devedor": 5866.36,
-      "pct_quitado": 66.7,
+      "qtd_pagas": 9,
+      "qtd_pendentes": 3,
+      "total_pago": 13194.09,
+      "saldo_devedor": 4399.77,
+      "pct_quitado": 75.0,
       "parcelas": [
         {
           "numero": 1,
@@ -5656,12 +5656,12 @@ window.FINANCIAMENTOS_DATA = {
           "juros": 95.63,
           "amortizacao": 1370.96,
           "prestacao": 1466.59,
-          "saldo_devedor": 1466.59,
+          "saldo_devedor": 0.0,
           "saldo_final_contrato": 4254.31,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0,
+          "status": "Pago",
+          "data_pagamento": "17/12/2026",
+          "valor_pago": 1466.01,
+          "diferenca": -0.58,
           "dias_atraso": 0
         },
         {
