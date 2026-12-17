@@ -1,12 +1,12 @@
 // Dados Consolidados de Parcelamentos Tributários JLE Telecom
-// Gerado automaticamente pelo pipeline ETL em 17/12/2026 08:33:40
-// Planilha de origem modificada em: 08/12/2026 13:27:18
+// Gerado automaticamente pelo pipeline ETL em 17/12/2026 13:33:43
+// Planilha de origem modificada em: 17/12/2026 10:51:28
 
 window.PARCELAMENTOS_DATA = {
   "metadata": {
     "source_file": "Cópia de Controle parcelamentos JLE_Atualizada_BI.xlsx",
-    "source_modified_at": "08/12/2026 13:27:18",
-    "generated_at": "17/12/2026 08:33:40",
+    "source_modified_at": "17/12/2026 10:51:28",
+    "generated_at": "17/12/2026 13:33:43",
     "reference_position": "Novembro/2026"
   },
   "overview": {},
@@ -4249,11 +4249,11 @@ window.PARCELAMENTOS_DATA = {
   ],
   "saldo_credor_inss": {
     "totais": {
-      "total_retencao_nf": 918276.25,
-      "total_utilizado_folha": 708359.12,
-      "saldo_credor_acumulado": 209917.13,
-      "media_mensal_saldo": 29988.16,
-      "meses_apurados": 7
+      "total_retencao_nf": 1049784.99,
+      "total_utilizado_folha": 804530.18,
+      "saldo_credor_acumulado": 245254.81,
+      "media_mensal_saldo": 30656.85,
+      "meses_apurados": 8
     },
     "itens": [
       {
@@ -4329,12 +4329,12 @@ window.PARCELAMENTOS_DATA = {
       {
         "competencia": "nov/26",
         "competencia_iso": "2026-11",
-        "retencao_nf": 0.0,
-        "utilizado_folha": 0.0,
-        "saldo_mes": 0.0,
-        "saldo_acumulado": 0.0,
-        "has_movement": false,
-        "status": "Pendente"
+        "retencao_nf": 131508.74,
+        "utilizado_folha": 96171.06,
+        "saldo_mes": 35337.68,
+        "saldo_acumulado": 245254.81,
+        "has_movement": true,
+        "status": "Compensado"
       },
       {
         "competencia": "dez/26",
