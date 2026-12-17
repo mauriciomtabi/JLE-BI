@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 14:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 15:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-17 14:00:10",
+    "generated_at": "2026-12-17 15:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 300,
-    "geocoded_new": 0
+    "total_rows": 301,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -9605,6 +9605,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.1663667,
         "lng": -51.4005917,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-317",
+        "endereco": "PRAÇA CORONEL PEDRO OSÓRIO 66",
+        "cidade": "PELOTAS",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "SIM",
+        "status": "Pendência",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "CNTAC",
+        "node": "CNTAC",
+        "caixa_m": "CNTAC.019.M030",
+        "hps": 12,
+        "data_adicio": "17/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "17/12/2026",
+        "segunda_visita": "17/12/2026",
+        "obs_vistoria": "Aguardando Node",
+        "data_interna": "17/12/2026",
+        "data_fusao": "",
+        "data_baixa": "17/12/2026",
+        "obs_baixa": "Aguardando Node",
+        "data_relatorio": "17/12/2026",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -31.7703359,
+        "lng": -52.341953,
         "geocodificado": true
     }
 ];
