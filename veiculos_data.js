@@ -75798,5 +75798,22 @@ const VEICULOS_DATA = [
     "km": 206772,
     "kml": 30.39,
     "transactionId": "1118983906"
+  },
+  {
+    "date": "2026-12-17 01:51:48",
+    "plate": "IWY8G48",
+    "driver": "CARLOS EDUARDO DOS SANTOS",
+    "value": 200.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 30.35,
+    "vlLiter": 6.59,
+    "model": "PALIO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 210420,
+    "kml": 0.33,
+    "transactionId": "1119053193"
   }
 ];
