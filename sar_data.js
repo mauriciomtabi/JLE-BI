@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-17 16:05:23
+// Dados SAR JLE Telecom - Gerado em: 2026-12-17 16:45:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1206,
-    "generated_at": "2026-12-17 16:05:23",
+    "generated_at": "2026-12-17 16:45:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -346,6 +346,7 @@ window.SAR_METADATA = {
         "2024"
     ],
     "terceiros_l": [
+        "0",
         "ADRIANO",
         "ADRIANO BACKS",
         "AFONSO",
@@ -588,6 +589,7 @@ window.SAR_METADATA = {
         "mauricio"
     ],
     "todos_terceiros": [
+        "0",
         "?",
         "ADRIANO",
         "ADRIANO BACKS",
@@ -37584,7 +37586,7 @@ window.SAR_DATA = [
     "condominio": "RESIDENCIAL MONTE CARLO",
     "endereco": "R JOSE ARMINDO SCHMIDT 36",
     "caixa_mdu": "CNT.029.M010",
-    "classe_l": "TIAGO FERREIRA",
+    "classe_l": "0",
     "classe_f": "CESAR LEANDRO",
     "situacao": "495",
     "relatorio_foto": "435",
