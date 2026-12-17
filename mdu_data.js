@@ -1,8 +1,8 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 17:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 17:58:43
 window.MDU_METADATA = {
-    "generated_at": "2026-12-17 17:00:10",
+    "generated_at": "2026-12-17 17:58:43",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 301,
+    "total_rows": 302,
     "geocoded_new": 0
 };
 
@@ -9637,6 +9637,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -31.7703359,
         "lng": -52.341953,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-318",
+        "endereco": "RUA RUBEM BERTA 35",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "SIM",
+        "status": "Pendência",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "",
+        "caixa_m": "",
+        "hps": null,
+        "data_adicio": "17/12/2026",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "17/12/2026",
+        "segunda_visita": "17/12/2026",
+        "obs_vistoria": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_interna": "",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.166336,
+        "lng": -51.4006316,
         "geocodificado": true
     }
 ];
