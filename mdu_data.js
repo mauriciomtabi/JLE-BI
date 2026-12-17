@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 08:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-17 09:00:13
 window.MDU_METADATA = {
-    "generated_at": "2026-12-17 08:00:10",
+    "generated_at": "2026-12-17 09:00:13",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 296,
     "geocoded_new": 0
@@ -7921,7 +7921,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "700268521",
         "area": "TRLAA",
         "node": "TRLAA",
         "caixa_m": "TRLAA.012.M030",
