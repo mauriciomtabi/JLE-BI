@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-17 09:15:09",
+  "generated_at": "2026-12-17 10:15:08",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -225,7 +225,8 @@
       "SETEMBRO/2026",
       "AGOSTO/2026",
       "DEZEMBRO/2026",
-      "OUTUBRO/2026"
+      "OUTUBRO/2026",
+      "JANEIRO/2027"
     ],
     "demanda_integ": [
       "DEMANDA",
@@ -67773,17 +67774,17 @@
     [
       "RS.3752",
       1,
-      "TRANSPORTES DE MATERIAIS - LITORAL",
-      6,
-      28,
+      "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 03/03",
       1,
-      "",
-      5,
-      6,
-      5,
-      0.0,
+      29,
+      1,
+      "01/10/2026",
+      1,
+      1,
+      1,
+      35301.95,
+      12,
       0,
-      2,
       "-",
       "-",
       "AGUARD_APROVACAO"
@@ -75360,7 +75361,7 @@
       1,
       1,
       4381.91,
-      10,
+      12,
       0,
       "-",
       "-",
@@ -76044,7 +76045,7 @@
       6,
       1,
       15066.03,
-      10,
+      12,
       0,
       "-",
       "-",
@@ -77226,7 +77227,7 @@
       "ROMPIMENTO",
       1,
       40,
-      1,
+      2,
       "20/11/2026",
       1,
       1,
@@ -77234,9 +77235,9 @@
       1653.55,
       10,
       0,
+      "5859614",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4278",
@@ -78828,7 +78829,7 @@
       "ROMPIMENTO",
       1,
       1,
-      1,
+      2,
       "25/11/2026",
       1,
       1,
@@ -78836,9 +78837,9 @@
       2337.92,
       10,
       0,
+      "58987919",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4367",
@@ -78900,7 +78901,7 @@
       "ROMPIMENTO",
       1,
       1,
-      1,
+      2,
       "27/11/2026",
       1,
       1,
@@ -78908,9 +78909,9 @@
       727.1,
       10,
       0,
+      "5864748",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.4371",
@@ -79635,7 +79636,7 @@
     [
       "RS.4411",
       1,
-      "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 01/02",
+      "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 01/03",
       1,
       29,
       0,
@@ -79653,7 +79654,7 @@
     [
       "RS.4412",
       1,
-      "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 02/02",
+      "MELHORIA DE REDE - RUP CABO OPTICO ESU0EP-MGOCEN 02/03",
       1,
       29,
       2,
@@ -93535,7 +93536,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5645720.09
+        total_medido: 5681022.04
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
