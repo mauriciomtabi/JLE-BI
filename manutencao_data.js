@@ -1,7 +1,7 @@
 // Data generated 100% from Master Excel Controle de Medições (Mnt. Demanda)
 (function() {
     const db = {
-  "generated_at": "2026-12-17 08:15:08",
+  "generated_at": "2026-12-17 09:15:09",
   "lookups": {
     "tipos_of": [
       "TIPO\nOS CLIENTE",
@@ -19608,7 +19608,7 @@
       "ROMPIMENTO - ISOLADO RSBRB04",
       1,
       82,
-      1,
+      2,
       "30/03/2026",
       8,
       1,
@@ -19616,9 +19616,9 @@
       3991.34,
       10,
       0,
+      "5886302",
       "-",
-      "-",
-      "AGUARD_APROVACAO"
+      "APROVADO"
     ],
     [
       "RS.1077",
@@ -69419,11 +69419,11 @@
       4,
       1,
       1,
-      1243.89,
+      0.0,
       10,
       0,
       "-",
-      "-",
+      "INTEGRIDADE",
       "AGUARD_APROVACAO"
     ],
     [
@@ -93535,7 +93535,7 @@
     window.MANUTENCAO_METADATA = {
         generated_at: db.generated_at,
         count: db.rows.length,
-        total_medido: 5646963.98
+        total_medido: 5645720.09
     };
     console.log('Base 100% Excel de Manutenção carregada:', window.MANUTENCAO_DATA.length, 'registros.');
 })();
