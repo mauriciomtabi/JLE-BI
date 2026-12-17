@@ -75934,5 +75934,39 @@ const VEICULOS_DATA = [
     "km": 260687,
     "kml": 4.55,
     "transactionId": "1119201825"
+  },
+  {
+    "date": "2026-12-17 15:59:21",
+    "plate": "ASL1041",
+    "driver": "CLICEU JOSE VIEIRA DE OLIVEIRA",
+    "value": 241.98,
+    "uf": "PR",
+    "costCenter": "PR",
+    "month": "DEZEMBRO",
+    "liters": 36.17,
+    "vlLiter": 6.69,
+    "model": "SIENA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 245977,
+    "kml": 11.28,
+    "transactionId": "1119244193"
+  },
+  {
+    "date": "2026-12-17 16:46:35",
+    "plate": "MMM5C84",
+    "driver": "ALDAIR DE OLIVEIRA RODRIGUES",
+    "value": 334.65,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 53.15,
+    "vlLiter": 6.3,
+    "model": "SAVEIRO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 148639,
+    "kml": 12.12,
+    "transactionId": "1119257455"
   }
 ];
