@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-17 10:05:25
+// Dados SAR JLE Telecom - Gerado em: 2026-12-17 11:05:24
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1207,
-    "generated_at": "2026-12-17 10:05:25",
+    "generated_at": "2026-12-17 11:05:24",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -46439,10 +46439,10 @@ window.SAR_DATA = [
     "ano_entrega": "2025",
     "mes_entrega": "MAIO",
     "mes_num_entrega": "05",
-    "status": "MEDIÇÃO CONCLUÍDA",
+    "status": "EM MEDIÇÃO",
     "status_relatorio": "NÃO PRECISA",
     "status_medicao": "14/07/2025",
-    "status_obra": "Concluído Campo",
+    "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
