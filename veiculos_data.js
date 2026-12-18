@@ -75302,8 +75302,8 @@ const VEICULOS_DATA = [
     "model": "STRADA",
     "fuel": "GASOLINA COMUM",
     "fleet": "PROPRIA",
-    "km": 187000,
-    "kml": 7.57,
+    "km": 186500,
+    "kml": -3.21,
     "transactionId": "1118513335"
   },
   {
@@ -76121,5 +76121,56 @@ const VEICULOS_DATA = [
     "km": 295619,
     "kml": 18.31,
     "transactionId": "1119397295"
+  },
+  {
+    "date": "2026-12-18 13:35:47",
+    "plate": "RMR8362",
+    "driver": "CAUA DIAS OLICHESKI DA SILVA",
+    "value": 330.94,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 53.46,
+    "vlLiter": 6.19,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 207280,
+    "kml": 9.5,
+    "transactionId": "1119459813"
+  },
+  {
+    "date": "2026-12-18 16:19:18",
+    "plate": "PYD3520",
+    "driver": "KAUE GABRIEL KELLER DE ALMEIDA",
+    "value": 299.77,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 46.19,
+    "vlLiter": 6.49,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 209794,
+    "kml": -2.29,
+    "transactionId": "1119508297"
+  },
+  {
+    "date": "2026-12-18 17:14:30",
+    "plate": "QNZ1F16",
+    "driver": "EVERSON LUIS DOS SANTOS",
+    "value": 285.68,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 44.36,
+    "vlLiter": 6.44,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 187139,
+    "kml": 14.4,
+    "transactionId": "1119526750"
   }
 ];
