@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 14:43:07
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 15:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-18 14:43:07",
+    "generated_at": "2026-12-18 15:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 337,
     "geocoded_new": 0
@@ -5850,7 +5850,7 @@ window.MDU_DATA = [
         "equipe": "Guilherme Henrique",
         "primeira_visita": "27/11/2026",
         "segunda_visita": "27/11/2026",
-        "obs_vistoria": "FALTANDO TODAS AS FOTOS E INFORMAÇÕES",
+        "obs_vistoria": "",
         "data_interna": "27/11/2026",
         "data_fusao": "",
         "data_baixa": "27/11/2026",
@@ -9391,7 +9391,7 @@ window.MDU_DATA = [
         "aging": "1",
         "relatorio_por": "Guilherme Henrique",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "611273650",
         "area": "CNTAC",
@@ -9402,12 +9402,12 @@ window.MDU_DATA = [
         "equipe": "Guilherme Henrique",
         "primeira_visita": "17/12/2026",
         "segunda_visita": "17/12/2026",
-        "obs_vistoria": "FALTA FOTO DO DG ANTES, SEM A CEIP",
+        "obs_vistoria": "",
         "data_interna": "17/12/2026",
         "data_fusao": "",
-        "data_baixa": "17/12/2026",
+        "data_baixa": "18/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "17/12/2026",
+        "data_relatorio": "18/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
