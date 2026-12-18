@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 17:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 18:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-18 17:00:10",
+    "generated_at": "2026-12-18 18:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 337,
-    "geocoded_new": 0
+    "total_rows": 339,
+    "geocoded_new": 2
 };
 
 window.MDU_DATA = [
@@ -9749,7 +9749,7 @@ window.MDU_DATA = [
         "area": "",
         "node": "MNDAC",
         "caixa_m": "MNDAC 051 M010",
-        "hps": null,
+        "hps": 6,
         "data_adicio": "18/12/2026",
         "equipe": "Inoir Santos",
         "primeira_visita": "18/12/2026",
@@ -10789,6 +10789,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0455959,
         "lng": -51.2059055,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-354",
+        "endereco": "RUA BARBEDO 661",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MNDAC",
+        "caixa_m": "MNDAC 051 M010",
+        "hps": null,
+        "data_adicio": "18/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "18/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "18/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0573108,
+        "lng": -51.2279625,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-355",
+        "endereco": "RUA SANTA TEREZINHA 682",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MRDAA",
+        "caixa_m": "MRDAA 072 M040",
+        "hps": null,
+        "data_adicio": "18/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "18/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "18/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0375068,
+        "lng": -51.2111692,
         "geocodificado": true
     }
 ];
