@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 18:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 19:00:11
 window.MDU_METADATA = {
-    "generated_at": "2026-12-18 18:00:10",
+    "generated_at": "2026-12-18 19:00:11",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 339,
-    "geocoded_new": 2
+    "total_rows": 340,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -10853,6 +10853,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0375068,
         "lng": -51.2111692,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-356",
+        "endereco": "RUA ROQUE GONZALES 269",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Guilherme Henrique",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "BVSAB",
+        "node": "BVSAB",
+        "caixa_m": "BVSAB.133.M030",
+        "hps": 6,
+        "data_adicio": "18/12/2026",
+        "equipe": "Guilherme Henrique",
+        "primeira_visita": "18/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "18/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.1153039,
+        "lng": -51.1037632,
         "geocodificado": true
     }
 ];
