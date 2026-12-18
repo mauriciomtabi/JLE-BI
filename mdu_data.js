@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 16:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-18 17:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-18 16:00:10",
+    "generated_at": "2026-12-18 17:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 337,
     "geocoded_new": 0
@@ -4783,8 +4783,8 @@ window.MDU_DATA = [
         "aging": "29",
         "relatorio_por": "Inoir Santos",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "701830286",
         "area": "RNDAA",
         "node": "RNDAG",
@@ -4800,8 +4800,8 @@ window.MDU_DATA = [
         "data_baixa": "18/12/2026",
         "obs_baixa": "",
         "data_relatorio": "18/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-18T19:09:58.964Z",
+        "valor_medicao": 2864.39,
         "valor_repasse": 0.0,
         "lat": -29.6836997,
         "lng": -51.1427558,
@@ -8785,9 +8785,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610494628",
         "area": "CQMAA",
-        "node": "CQMAA",
+        "node": "TRZADA",
         "caixa_m": "CQMAA.141.M040",
         "hps": 12,
         "data_adicio": "14/12/2026",
@@ -8803,8 +8803,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1072707,
-        "lng": -51.2419003,
+        "lat": -29.90990991,
+        "lng": -51.1973234,
         "geocodificado": true
     },
     {
