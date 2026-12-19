@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-19 12:05:23
+// Dados SAR JLE Telecom - Gerado em: 2026-12-19 12:45:27
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1206,
-    "generated_at": "2026-12-19 12:05:23",
+    "generated_at": "2026-12-19 12:45:27",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -46448,7 +46448,7 @@ window.SAR_DATA = [
     "atraso_dias": 0,
     "total_terceiros": 5563.0,
     "previa_medicao": 5853.6,
-    "valor_medicao": 21718.97,
+    "valor_medicao": 14343.95,
     "valor_classe_l": 4640.0,
     "valor_classe_f": 923.0,
     "itens_l_resumo": "2.15 CB ESP: 3200m",
