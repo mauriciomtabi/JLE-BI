@@ -76325,5 +76325,22 @@ const VEICULOS_DATA = [
     "km": 252463,
     "kml": 5.95,
     "transactionId": "1119646855"
+  },
+  {
+    "date": "2026-12-19 14:31:50",
+    "plate": "QDP7C43",
+    "driver": "MARCOS DE OLIVEIRA ANDRADE",
+    "value": 200.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 30.91,
+    "vlLiter": 6.47,
+    "model": "DOBLO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 395202,
+    "kml": 17.63,
+    "transactionId": "1119661702"
   }
 ];
