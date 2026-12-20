@@ -76342,5 +76342,22 @@ const VEICULOS_DATA = [
     "km": 395202,
     "kml": 17.63,
     "transactionId": "1119661702"
+  },
+  {
+    "date": "2026-12-19 18:38:42",
+    "plate": "AFR9H26",
+    "driver": "VINICIUS PEREIRA MARQUES",
+    "value": 319.02,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 51.47,
+    "vlLiter": 6.2,
+    "model": "VW/NOVA SAVEIRO RB MBVS",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 147344,
+    "kml": 8.22,
+    "transactionId": "1119687454"
   }
 ];
