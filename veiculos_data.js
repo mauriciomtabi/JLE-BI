@@ -76359,5 +76359,39 @@ const VEICULOS_DATA = [
     "km": 147344,
     "kml": 8.22,
     "transactionId": "1119687454"
+  },
+  {
+    "date": "2026-12-20 12:03:29",
+    "plate": "OAL5766",
+    "driver": "JULIAN CARLOS LINO",
+    "value": 380.55,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 63.53,
+    "vlLiter": 5.99,
+    "model": "NOVO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 276010,
+    "kml": 6.49,
+    "transactionId": "1119731172"
+  },
+  {
+    "date": "2026-12-20 13:23:19",
+    "plate": "QHY2C33",
+    "driver": "ANDRE KRAEMER",
+    "value": 332.9,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 53.78,
+    "vlLiter": 6.19,
+    "model": "DOBLO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 332695,
+    "kml": 8.37,
+    "transactionId": "1119736406"
   }
 ];
