@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 08:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 09:00:09
 window.MDU_METADATA = {
-    "generated_at": "2026-12-21 08:00:10",
+    "generated_at": "2026-12-21 09:00:09",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
     "geocoded_new": 0
@@ -10769,9 +10769,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "703704306",
         "area": "SANAB",
-        "node": "SANAB",
+        "node": "SANAH",
         "caixa_m": "SANAB.063.M160",
         "hps": 6,
         "data_adicio": "18/12/2026",
@@ -10787,8 +10787,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0455959,
-        "lng": -51.2059055,
+        "lat": -29.7206453,
+        "lng": -51.1168016,
         "geocodificado": true
     },
     {
