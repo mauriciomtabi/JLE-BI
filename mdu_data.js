@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 14:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 15:00:12
 window.MDU_METADATA = {
-    "generated_at": "2026-12-21 14:00:10",
+    "generated_at": "2026-12-21 15:00:12",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
     "geocoded_new": 0
@@ -9337,7 +9337,7 @@ window.MDU_DATA = [
         "data_adicio": "17/12/2026",
         "equipe": "Paulo Ribaczki",
         "primeira_visita": "17/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "21/12/2026",
         "obs_vistoria": "",
         "data_interna": "17/12/2026",
         "data_fusao": "",
@@ -9365,7 +9365,7 @@ window.MDU_DATA = [
         "area": "MNDAA",
         "node": "MNDAA",
         "caixa_m": "MNDAA.112.M030",
-        "hps": 12,
+        "hps": 16,
         "data_adicio": "17/12/2026",
         "equipe": "Paulo Ribaczki",
         "primeira_visita": "17/12/2026",
