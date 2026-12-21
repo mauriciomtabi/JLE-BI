@@ -76393,5 +76393,22 @@ const VEICULOS_DATA = [
     "km": 332695,
     "kml": 8.37,
     "transactionId": "1119736406"
+  },
+  {
+    "date": "2026-12-21 06:48:04",
+    "plate": "KWY3F20",
+    "driver": "BRUNO LUIZ SIQUERA OLIVEIRA",
+    "value": 166.58,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 27.81,
+    "vlLiter": 5.99,
+    "model": "AGILE",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 220595,
+    "kml": 8.09,
+    "transactionId": "1119787021"
   }
 ];
