@@ -1,43 +1,32 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 21/12/2026 08:33:32
+// Gerado automaticamente em 21/12/2026 14:31:37
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "21/12/2026 08:33:32",
+    "generated_at": "21/12/2026 14:31:37",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 15
   },
   "totais_gerais": {
     "total_financiado": 10940270.23,
-    "total_pago": 2031461.7,
-    "saldo_devedor": 13215049.73,
+    "total_pago": 2073605.37,
+    "saldo_devedor": 13173028.72,
     "total_parcelas": 796,
-    "total_pagas": 103,
-    "total_pendentes": 693,
-    "pct_quitado": 12.9,
+    "total_pagas": 104,
+    "total_pendentes": 692,
+    "pct_quitado": 13.1,
     "compromisso_mensal": 293631.8,
     "proxima_parcela": {
-      "contrato_id": "sicoob_maq3",
-      "contrato_nome": "3ª Perfuratriz Sicoob",
-      "categoria": "Máquinas",
+      "contrato_id": "sicoob_mko",
+      "contrato_nome": "Caminhão Vermelho MKO",
+      "categoria": "Veículos",
       "instituicao": "SICOOB",
-      "numero": 6,
+      "numero": 7,
       "tipo": "Mensal",
-      "vencimento": "20/12/2026",
-      "vencimento_iso": "2026-12-20",
-      "prestacao": 42021.01
+      "vencimento": "22/12/2026",
+      "vencimento_iso": "2026-12-22",
+      "prestacao": 10010.08
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "sicoob_maq3",
-        "contrato_nome": "3ª Perfuratriz Sicoob",
-        "categoria": "Máquinas",
-        "instituicao": "SICOOB",
-        "numero": 6,
-        "tipo": "Mensal",
-        "vencimento": "20/12/2026",
-        "vencimento_iso": "2026-12-20",
-        "prestacao": 42021.01
-      },
       {
         "contrato_id": "sicoob_mko",
         "contrato_nome": "Caminhão Vermelho MKO",
@@ -136,17 +125,28 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "30/12/2026",
         "vencimento_iso": "2026-12-30",
         "prestacao": 31325.4
+      },
+      {
+        "contrato_id": "sicoob_daf",
+        "contrato_nome": "Caminhão DAF Azul JBK",
+        "categoria": "Veículos",
+        "instituicao": "SICOOB",
+        "numero": 11,
+        "tipo": "Mensal",
+        "vencimento": "02/01/2027",
+        "vencimento_iso": "2027-01-02",
+        "prestacao": 8224.07
       }
     ],
     "por_categoria": {
       "Máquinas": {
         "financiado": 6655801.9,
-        "pago": 1116957.85,
-        "saldo_devedor": 8456759.01,
+        "pago": 1159101.52,
+        "saldo_devedor": 8414738.0,
         "contratos": 7,
         "total_parcelas": 420,
-        "qtd_pagas": 41,
-        "pct_quitado": 9.8
+        "qtd_pagas": 42,
+        "pct_quitado": 10.0
       },
       "Veículos": {
         "financiado": 957567.36,
@@ -185,8 +185,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "SICOOB": {
         "financiado": 3453710.71,
-        "pago": 921799.21,
-        "saldo_devedor": 4507708.81,
+        "pago": 963942.88,
+        "saldo_devedor": 4465687.8,
         "contratos": 6
       },
       "Pro-Formula": {
@@ -224,8 +224,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1905238.29,
-        "total_pago": 1744569.3,
-        "total_pendente": 215732.75
+        "total_pago": 1786712.97,
+        "total_pendente": 173711.74
       },
       {
         "ano": 2027,
@@ -512,8 +512,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 323596.94,
-        "total_pago": 107604.35,
-        "total_pendente": 215732.75,
+        "total_pago": 149748.02,
+        "total_pendente": 173711.74,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56,
@@ -1304,12 +1304,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 11,
         "total_financiado": 7968764.64,
-        "total_pago": 2001593.73,
-        "saldo_devedor": 8647683.5,
+        "total_pago": 2043737.4,
+        "saldo_devedor": 8605662.49,
         "total_parcelas": 556,
-        "total_pagas": 102,
-        "total_pendentes": 454,
-        "pct_quitado": 18.3,
+        "total_pagas": 103,
+        "total_pendentes": 453,
+        "pct_quitado": 18.5,
         "compromisso_mensal": 217011.23
       },
       "TECNODRILL": {
@@ -1329,12 +1329,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 11,
       "total_financiado": 7968764.64,
-      "total_pago": 2001593.73,
-      "saldo_devedor": 8647683.5,
+      "total_pago": 2043737.4,
+      "saldo_devedor": 8605662.49,
       "total_parcelas": 556,
-      "total_pagas": 102,
-      "total_pendentes": 454,
-      "pct_quitado": 18.3,
+      "total_pagas": 103,
+      "total_pendentes": 453,
+      "pct_quitado": 18.5,
       "compromisso_mensal": 217011.23
     },
     "TECNODRILL": {
@@ -4322,11 +4322,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 2.0,
       "prestacao_mensal": 42021.01,
       "total_parcelas": 60,
-      "qtd_pagas": 5,
-      "qtd_pendentes": 55,
-      "total_pago": 210718.05,
-      "saldo_devedor": 1806903.43,
-      "pct_quitado": 8.3,
+      "qtd_pagas": 6,
+      "qtd_pendentes": 54,
+      "total_pago": 252861.72,
+      "saldo_devedor": 1764882.42,
+      "pct_quitado": 10.0,
       "parcelas": [
         {
           "numero": 1,
@@ -4434,13 +4434,13 @@ window.FINANCIAMENTOS_DATA = {
           "juros": 21752.15,
           "amortizacao": 20268.86,
           "prestacao": 42021.01,
-          "saldo_devedor": 42021.01,
+          "saldo_devedor": 0.0,
           "saldo_final_contrato": 1251786.47,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0,
-          "dias_atraso": 0
+          "status": "Pago",
+          "data_pagamento": "21/12/2026",
+          "valor_pago": 42143.67,
+          "diferenca": 122.66,
+          "dias_atraso": 1
         },
         {
           "numero": 7,
