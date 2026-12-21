@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-20 23:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-21 06:05:24
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1206,
-    "generated_at": "2026-12-20 23:05:24",
+    "generated_at": "2026-12-21 06:05:24",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -78644,7 +78644,7 @@ window.SAR_DATA = [
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "NO PRAZO",
-    "tempo_dias": 47.0,
+    "tempo_dias": 48.0,
     "atraso_dias": 0,
     "total_terceiros": 0.0,
     "previa_medicao": 0.0,
@@ -84734,8 +84734,8 @@ window.SAR_DATA = [
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "ATRASADO",
-    "tempo_dias": 11.0,
-    "atraso_dias": 8.0,
+    "tempo_dias": 12.0,
+    "atraso_dias": 9.0,
     "total_terceiros": 0.0,
     "previa_medicao": 0.0,
     "valor_medicao": 0.0,
@@ -84804,8 +84804,8 @@ window.SAR_DATA = [
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "ATRASADO",
-    "tempo_dias": 11.0,
-    "atraso_dias": 8.0,
+    "tempo_dias": 12.0,
+    "atraso_dias": 9.0,
     "total_terceiros": 0.0,
     "previa_medicao": 0.0,
     "valor_medicao": 0.0,
@@ -85224,8 +85224,8 @@ window.SAR_DATA = [
     "status_medicao": "",
     "status_obra": "Em Andamento",
     "prazo": "ATRASADO",
-    "tempo_dias": 10.0,
-    "atraso_dias": 7.0,
+    "tempo_dias": 11.0,
+    "atraso_dias": 8.0,
     "total_terceiros": 0.0,
     "previa_medicao": 0.0,
     "valor_medicao": 0.0,
