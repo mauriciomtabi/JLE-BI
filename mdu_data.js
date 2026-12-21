@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 10:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 11:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-21 10:00:10",
+    "generated_at": "2026-12-21 11:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
     "geocoded_new": 0
@@ -6607,23 +6607,23 @@ window.MDU_DATA = [
         "aging": "20",
         "relatorio_por": "Guilherme Henrique",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "610441345",
         "area": "PETAA",
-        "node": "PETAY",
+        "node": "PETAA",
         "caixa_m": "PETAA.022.M020",
         "hps": 6,
         "data_adicio": "01/12/2026",
         "equipe": "Guilherme Henrique",
         "primeira_visita": "01/12/2026",
         "segunda_visita": "01/12/2026",
-        "obs_vistoria": "CROQUI NÃO CONDIZ COM HPS E NEM COM A CONFIGURAÇÃO DO INTERFONE, OS MATERIAIS E DESMEMBRAMENTO NÃO FORAM PREENCHIDOS",
+        "obs_vistoria": "",
         "data_interna": "01/12/2026",
         "data_fusao": "",
-        "data_baixa": "01/12/2026",
+        "data_baixa": "21/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "01/12/2026",
+        "data_relatorio": "21/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
@@ -9699,8 +9699,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0538203,
-        "lng": -51.1836514,
+        "lat": -29.8315558,
+        "lng": -51.1262573,
         "geocodificado": true
     },
     {
@@ -10211,8 +10211,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0538203,
-        "lng": -51.1836514,
+        "lat": -29.8315931,
+        "lng": -51.1262728,
         "geocodificado": true
     },
     {
