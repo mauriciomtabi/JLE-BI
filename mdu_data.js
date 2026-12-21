@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 13:00:12
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-21 14:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-21 13:00:12",
+    "generated_at": "2026-12-21 14:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
     "geocoded_new": 0
@@ -9443,8 +9443,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -29.9315803,
-        "lng": -51.163941,
+        "lat": -29.6998694,
+        "lng": -51.0978801,
         "geocodificado": true
     },
     {
@@ -10243,8 +10243,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0538203,
-        "lng": -51.1836514,
+        "lat": -29.831537,
+        "lng": -51.1262314,
         "geocodificado": true
     },
     {
@@ -10255,28 +10255,28 @@ window.MDU_DATA = [
         "aging": "3",
         "relatorio_por": "Guilherme Henrique",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "",
         "area": "BVSAB",
         "node": "BVSAB",
         "caixa_m": "BVSAB.133.M020",
-        "hps": null,
+        "hps": 9,
         "data_adicio": "18/12/2026",
         "equipe": "Guilherme Henrique",
         "primeira_visita": "18/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "21/12/2026",
         "obs_vistoria": "",
         "data_interna": "18/12/2026",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "21/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "21/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1150786,
-        "lng": -51.102176,
+        "lat": -29.8315331,
+        "lng": -51.1262369,
         "geocodificado": true
     },
     {
@@ -10883,8 +10883,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1153039,
-        "lng": -51.1037632,
+        "lat": -29.831566,
+        "lng": -51.1262677,
         "geocodificado": true
     },
     {
@@ -11043,8 +11043,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1150786,
-        "lng": -51.102176,
+        "lat": -29.8315473,
+        "lng": -51.1262384,
         "geocodificado": true
     },
     {
@@ -11075,8 +11075,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1153039,
-        "lng": -51.1037632,
+        "lat": -29.8315173,
+        "lng": -51.1262262,
         "geocodificado": true
     },
     {
@@ -11107,8 +11107,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0556533,
-        "lng": -51.1846012,
+        "lat": -29.8315282,
+        "lng": -51.1262464,
         "geocodificado": true
     },
     {
@@ -11139,8 +11139,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0524415,
-        "lng": -51.1910302,
+        "lat": -29.8315386,
+        "lng": -51.1262484,
         "geocodificado": true
     },
     {
@@ -11171,8 +11171,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0524415,
-        "lng": -51.1910302,
+        "lat": -29.831507,
+        "lng": -51.1262292,
         "geocodificado": true
     },
     {
