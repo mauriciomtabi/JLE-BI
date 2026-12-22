@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 08:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 09:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-22 08:00:10",
+    "generated_at": "2026-12-22 09:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
     "geocoded_new": 0
@@ -8786,10 +8786,10 @@ window.MDU_DATA = [
         "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "610494628",
-        "area": "CQMAA",
+        "area": "CMQAA",
         "node": "TRZADA",
-        "caixa_m": "CQMAA.141.M040",
-        "hps": 12,
+        "caixa_m": "CMQAA.141.M040",
+        "hps": 24,
         "data_adicio": "14/12/2026",
         "equipe": "Bruno Barboza",
         "primeira_visita": "14/12/2026",
@@ -8813,13 +8813,13 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "8",
-        "relatorio_por": "Bruno Barboza",
+        "relatorio_por": "Oscar",
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610494628",
         "area": "CMQAA",
-        "node": "CMQAA",
+        "node": "TRZADA",
         "caixa_m": "CMQAA.141.M040",
         "hps": 24,
         "data_adicio": "14/12/2026",
@@ -9265,11 +9265,11 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "62335862",
         "area": "CMQAA",
         "node": "CMQAA",
-        "caixa_m": "CMQAA.141.M04P",
-        "hps": 12,
+        "caixa_m": "CMQAA.141.M040",
+        "hps": 24,
         "data_adicio": "16/12/2026",
         "equipe": "Bruno Barboza",
         "primeira_visita": "16/12/2026",
@@ -9297,11 +9297,11 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "62335862",
         "area": "CMQAA",
         "node": "CMQAA",
         "caixa_m": "CMQAA.141.M040",
-        "hps": 12,
+        "hps": 24,
         "data_adicio": "16/12/2026",
         "equipe": "Bruno Barboza",
         "primeira_visita": "16/12/2026",
@@ -9315,8 +9315,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0466591,
-        "lng": -51.189028,
+        "lat": -29.90990991,
+        "lng": -51.1973234,
         "geocodificado": true
     },
     {
@@ -9507,8 +9507,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7510437,
-        "lng": -52.3339945,
+        "lat": -30.16635,
+        "lng": -51.4006239,
         "geocodificado": true
     },
     {
@@ -9731,9 +9731,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -29.6682955,
+        "lng": -51.1590535,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-321",
@@ -9763,9 +9763,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -29.6682979,
+        "lng": -51.1590464,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-322",
