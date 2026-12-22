@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 11:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 12:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-22 11:00:10",
+    "generated_at": "2026-12-22 12:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
-    "geocoded_new": 15
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -9807,8 +9807,8 @@ window.MDU_DATA = [
         "aging": "4",
         "relatorio_por": "Luiz Fernando",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "610910526",
         "area": "PETAA",
         "node": "PETAR",
@@ -9824,8 +9824,8 @@ window.MDU_DATA = [
         "data_baixa": "18/12/2026",
         "obs_baixa": "",
         "data_relatorio": "18/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-22T14:13:08.877Z",
+        "valor_medicao": 503.69,
         "valor_repasse": 0.0,
         "lat": -29.7206418,
         "lng": -51.1167033,
@@ -9839,8 +9839,8 @@ window.MDU_DATA = [
         "aging": "4",
         "relatorio_por": "Luiz Fernando",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "610357808",
         "area": "SPEAA",
         "node": "PDRACB",
@@ -9856,8 +9856,8 @@ window.MDU_DATA = [
         "data_baixa": "18/12/2026",
         "obs_baixa": "",
         "data_relatorio": "18/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-22T14:32:49.749Z",
+        "valor_medicao": 655.53,
         "valor_repasse": 0.0,
         "lat": -29.7206033,
         "lng": -51.1168265,
@@ -10723,8 +10723,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0090575,
-        "lng": -51.1786126,
+        "lat": -30.0103296,
+        "lng": -51.1764923,
         "geocodificado": true
     },
     {
