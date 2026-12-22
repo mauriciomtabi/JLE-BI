@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 10:00:11
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-22 11:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-22 10:00:11",
+    "generated_at": "2026-12-22 11:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 353,
-    "geocoded_new": 30
+    "geocoded_new": 15
 };
 
 window.MDU_DATA = [
@@ -8783,7 +8783,7 @@ window.MDU_DATA = [
         "aging": "8",
         "relatorio_por": "Bruno Barboza",
         "pendencia": "Não",
-        "status": "Relatório",
+        "status": "Baixa",
         "prog": 0.0,
         "cod_imovel": "610494628",
         "area": "CMQAA",
@@ -8794,7 +8794,7 @@ window.MDU_DATA = [
         "equipe": "Bruno Barboza",
         "primeira_visita": "14/12/2026",
         "segunda_visita": "17/12/2026",
-        "obs_vistoria": "",
+        "obs_vistoria": "FALTA FOTO DA CAIXA M ADEQUADA",
         "data_interna": "14/12/2026",
         "data_fusao": "",
         "data_baixa": "17/12/2026",
@@ -8815,7 +8815,7 @@ window.MDU_DATA = [
         "aging": "8",
         "relatorio_por": "Oscar",
         "pendencia": "Não",
-        "status": "Relatório",
+        "status": "Baixa",
         "prog": 0.0,
         "cod_imovel": "610494628",
         "area": "CMQAA",
@@ -8826,7 +8826,7 @@ window.MDU_DATA = [
         "equipe": "Bruno Barboza",
         "primeira_visita": "14/12/2026",
         "segunda_visita": "17/12/2026",
-        "obs_vistoria": "",
+        "obs_vistoria": "FALTA A CAIXA M ADEQUADA",
         "data_interna": "14/12/2026",
         "data_fusao": "",
         "data_baixa": "19/12/2026",
@@ -9263,18 +9263,18 @@ window.MDU_DATA = [
         "aging": "6",
         "relatorio_por": "Bruno Barboza",
         "pendencia": "Não",
-        "status": "Relatório",
+        "status": "Baixa",
         "prog": 0.0,
         "cod_imovel": "62335862",
         "area": "CMQAA",
         "node": "CMQAA",
-        "caixa_m": "CMQAA.141.M04P",
+        "caixa_m": "CMQAA.141.M040",
         "hps": 24,
         "data_adicio": "16/12/2026",
         "equipe": "Bruno Barboza",
         "primeira_visita": "16/12/2026",
         "segunda_visita": "19/12/2026",
-        "obs_vistoria": "",
+        "obs_vistoria": "FALTA A FOTO DA CAIXA M ADEQUADA",
         "data_interna": "16/12/2026",
         "data_fusao": "",
         "data_baixa": "19/12/2026",
@@ -9295,7 +9295,7 @@ window.MDU_DATA = [
         "aging": "6",
         "relatorio_por": "Bruno Barboza",
         "pendencia": "Não",
-        "status": "Relatório",
+        "status": "Baixa",
         "prog": 0.0,
         "cod_imovel": "62335862",
         "area": "CMQAA",
@@ -9306,7 +9306,7 @@ window.MDU_DATA = [
         "equipe": "Bruno Barboza",
         "primeira_visita": "16/12/2026",
         "segunda_visita": "19/12/2026",
-        "obs_vistoria": "",
+        "obs_vistoria": "FALATA FOTO DA CAIXA M ADEQUADA",
         "data_interna": "16/12/2026",
         "data_fusao": "",
         "data_baixa": "19/12/2026",
@@ -9461,7 +9461,7 @@ window.MDU_DATA = [
         "area": "BVSAB",
         "node": "JBOAA",
         "caixa_m": "BVSAB.132.M010",
-        "hps": 6,
+        "hps": 7,
         "data_adicio": "17/12/2026",
         "equipe": "Guilherme Henrique",
         "primeira_visita": "17/12/2026",
@@ -9677,10 +9677,10 @@ window.MDU_DATA = [
         "cidade": "PORTO ALEGRE",
         "cluster": "PAE",
         "aging": "4",
-        "relatorio_por": "Guilherme Henrique",
+        "relatorio_por": "Igor",
         "pendencia": "Não",
-        "status": "Relatório",
-        "prog": 0.0,
+        "status": "Medição",
+        "prog": 90.0,
         "cod_imovel": "610585113",
         "area": "BVSAB",
         "node": "JBOAA",
@@ -9696,8 +9696,8 @@ window.MDU_DATA = [
         "data_baixa": "18/12/2026",
         "obs_baixa": "",
         "data_relatorio": "18/12/2026",
-        "data_medicao": "",
-        "valor_medicao": 0.0,
+        "data_medicao": "2026-12-22T13:46:49.664Z",
+        "valor_medicao": 708.09,
         "valor_repasse": 0.0,
         "lat": -29.8315558,
         "lng": -51.1262573,
@@ -9955,8 +9955,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0100802,
-        "lng": -51.1771631,
+        "lat": -29.7206419,
+        "lng": -51.1167669,
         "geocodificado": true
     },
     {
@@ -10147,8 +10147,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0103296,
-        "lng": -51.1764923,
+        "lat": -30.0110461,
+        "lng": -51.1756942,
         "geocodificado": true
     },
     {
@@ -10499,8 +10499,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0100802,
-        "lng": -51.1771631,
+        "lat": -29.7206559,
+        "lng": -51.1168169,
         "geocodificado": true
     },
     {
@@ -10563,9 +10563,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0100802,
+        "lng": -51.1771631,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-347",
@@ -10595,9 +10595,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0115542,
+        "lng": -51.1733974,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-348",
@@ -10627,9 +10627,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0115542,
+        "lng": -51.1733974,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-349",
@@ -10659,9 +10659,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0103296,
+        "lng": -51.1764923,
+        "geocodificado": true
     },
     {
         "os": "CAMPO-280159",
@@ -10691,9 +10691,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0103296,
+        "lng": -51.1764923,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-351",
@@ -10723,9 +10723,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0090575,
+        "lng": -51.1786126,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-352",
@@ -10755,9 +10755,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -29.7205946,
+        "lng": -51.1167866,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-353",
@@ -10819,9 +10819,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -29.6682963,
+        "lng": -51.1590463,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-355",
@@ -10915,9 +10915,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -31.7704021,
+        "lng": -52.3392193,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-358",
@@ -10947,9 +10947,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -31.7703359,
+        "lng": -52.341953,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-359",
@@ -10979,9 +10979,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -31.7707732,
+        "lng": -52.3404607,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-360",
@@ -11153,9 +11153,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "611089949",
         "area": "BVSAB",
-        "node": "BVSAB",
+        "node": "JBOAA",
         "caixa_m": "BVSAB.134.M030",
         "hps": 8,
         "data_adicio": "19/12/2026",
@@ -11203,9 +11203,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0103296,
+        "lng": -51.1764923,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-367",
@@ -11235,9 +11235,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0115542,
+        "lng": -51.1733974,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-368",
@@ -11267,9 +11267,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0085932,
+        "lng": -51.1789783,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-369",
@@ -11299,8 +11299,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -30.0115542,
+        "lng": -51.1733974,
+        "geocodificado": true
     }
 ];
