@@ -1,43 +1,32 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 22/12/2026 08:33:33
+// Gerado automaticamente em 22/12/2026 09:05:44
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "22/12/2026 08:33:33",
+    "generated_at": "22/12/2026 09:05:44",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 15
   },
   "totais_gerais": {
     "total_financiado": 10940270.23,
-    "total_pago": 2073605.37,
-    "saldo_devedor": 13173028.72,
+    "total_pago": 2083423.57,
+    "saldo_devedor": 13163018.64,
     "total_parcelas": 796,
-    "total_pagas": 104,
-    "total_pendentes": 692,
-    "pct_quitado": 13.1,
+    "total_pagas": 105,
+    "total_pendentes": 691,
+    "pct_quitado": 13.2,
     "compromisso_mensal": 293631.8,
     "proxima_parcela": {
-      "contrato_id": "sicoob_mko",
-      "contrato_nome": "Caminhão Vermelho MKO",
-      "categoria": "Veículos",
-      "instituicao": "SICOOB",
-      "numero": 7,
+      "contrato_id": "tecnodrill_5_a_perfuratriz",
+      "contrato_nome": "5ª Perfuratriz XCMG XZ230E",
+      "categoria": "Máquinas",
+      "instituicao": "Bradesco Financiamentos",
+      "numero": 1,
       "tipo": "Mensal",
-      "vencimento": "22/12/2026",
-      "vencimento_iso": "2026-12-22",
-      "prestacao": 10010.08
+      "vencimento": "24/12/2026",
+      "vencimento_iso": "2026-12-24",
+      "prestacao": 29848.64
     },
     "proximas_parcelas_top10": [
-      {
-        "contrato_id": "sicoob_mko",
-        "contrato_nome": "Caminhão Vermelho MKO",
-        "categoria": "Veículos",
-        "instituicao": "SICOOB",
-        "numero": 7,
-        "tipo": "Mensal",
-        "vencimento": "22/12/2026",
-        "vencimento_iso": "2026-12-22",
-        "prestacao": 10010.08
-      },
       {
         "contrato_id": "tecnodrill_5_a_perfuratriz",
         "contrato_nome": "5ª Perfuratriz XCMG XZ230E",
@@ -136,6 +125,17 @@ window.FINANCIAMENTOS_DATA = {
         "vencimento": "02/01/2027",
         "vencimento_iso": "2027-01-02",
         "prestacao": 8224.07
+      },
+      {
+        "contrato_id": "compra_terreno_sl",
+        "contrato_nome": "Compra Terreno São Leopoldo",
+        "categoria": "Imóveis",
+        "instituicao": "F. E. Hugentobler",
+        "numero": 15,
+        "tipo": "Mensal",
+        "vencimento": "10/01/2027",
+        "vencimento_iso": "2027-01-10",
+        "prestacao": 20555.56
       }
     ],
     "por_categoria": {
@@ -150,12 +150,12 @@ window.FINANCIAMENTOS_DATA = {
       },
       "Veículos": {
         "financiado": 957567.36,
-        "pago": 156880.84,
-        "saldo_devedor": 1318264.9,
+        "pago": 166699.04,
+        "saldo_devedor": 1308254.82,
         "contratos": 5,
         "total_parcelas": 240,
-        "qtd_pagas": 26,
-        "pct_quitado": 10.8
+        "qtd_pagas": 27,
+        "pct_quitado": 11.2
       },
       "Imóveis": {
         "financiado": 2822000.0,
@@ -185,8 +185,8 @@ window.FINANCIAMENTOS_DATA = {
       },
       "SICOOB": {
         "financiado": 3453710.71,
-        "pago": 963942.88,
-        "saldo_devedor": 4465687.8,
+        "pago": 973761.08,
+        "saldo_devedor": 4455677.72,
         "contratos": 6
       },
       "Pro-Formula": {
@@ -224,8 +224,8 @@ window.FINANCIAMENTOS_DATA = {
       {
         "ano": 2026,
         "total_previsto": 1905238.29,
-        "total_pago": 1786712.97,
-        "total_pendente": 173711.74
+        "total_pago": 1796531.17,
+        "total_pendente": 163701.66
       },
       {
         "ano": 2027,
@@ -512,8 +512,8 @@ window.FINANCIAMENTOS_DATA = {
         "ano": 2026,
         "mes": 12,
         "total_previsto": 323596.94,
-        "total_pago": 149748.02,
-        "total_pendente": 173711.74,
+        "total_pago": 159566.22,
+        "total_pendente": 163701.66,
         "maquinas": 217285.45,
         "veiculos": 21829.39,
         "imoveis": 68305.56,
@@ -1304,12 +1304,12 @@ window.FINANCIAMENTOS_DATA = {
       "JLE": {
         "total_contratos": 11,
         "total_financiado": 7968764.64,
-        "total_pago": 2043737.4,
-        "saldo_devedor": 8605662.49,
+        "total_pago": 2053555.6,
+        "saldo_devedor": 8595652.41,
         "total_parcelas": 556,
-        "total_pagas": 103,
-        "total_pendentes": 453,
-        "pct_quitado": 18.5,
+        "total_pagas": 104,
+        "total_pendentes": 452,
+        "pct_quitado": 18.7,
         "compromisso_mensal": 217011.23
       },
       "TECNODRILL": {
@@ -1329,12 +1329,12 @@ window.FINANCIAMENTOS_DATA = {
     "JLE": {
       "total_contratos": 11,
       "total_financiado": 7968764.64,
-      "total_pago": 2043737.4,
-      "saldo_devedor": 8605662.49,
+      "total_pago": 2053555.6,
+      "saldo_devedor": 8595652.41,
       "total_parcelas": 556,
-      "total_pagas": 103,
-      "total_pendentes": 453,
-      "pct_quitado": 18.5,
+      "total_pagas": 104,
+      "total_pendentes": 452,
+      "pct_quitado": 18.7,
       "compromisso_mensal": 217011.23
     },
     "TECNODRILL": {
@@ -6905,11 +6905,11 @@ window.FINANCIAMENTOS_DATA = {
       "taxa_mensal": 2.0,
       "prestacao_mensal": 10010.08,
       "total_parcelas": 60,
-      "qtd_pagas": 6,
-      "qtd_pendentes": 54,
-      "total_pago": 58909.2,
-      "saldo_devedor": 540544.32,
-      "pct_quitado": 10.0,
+      "qtd_pagas": 7,
+      "qtd_pendentes": 53,
+      "total_pago": 68727.4,
+      "saldo_devedor": 530534.24,
+      "pct_quitado": 11.7,
       "parcelas": [
         {
           "numero": 1,
@@ -7036,12 +7036,12 @@ window.FINANCIAMENTOS_DATA = {
           "juros": 6087.44,
           "amortizacao": 3922.64,
           "prestacao": 10010.08,
-          "saldo_devedor": 10010.08,
+          "saldo_devedor": 0.0,
           "saldo_final_contrato": 343930.79,
-          "status": "Pendente",
-          "data_pagamento": "",
-          "valor_pago": 0.0,
-          "diferenca": 0.0,
+          "status": "Pago",
+          "data_pagamento": "22/12/2026",
+          "valor_pago": 9818.2,
+          "diferenca": -191.88,
           "dias_atraso": 0
         },
         {
