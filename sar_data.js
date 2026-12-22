@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-22 16:05:23
+// Dados SAR JLE Telecom - Gerado em: 2026-12-22 16:45:26
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1225,
-    "generated_at": "2026-12-22 16:05:23",
+    "generated_at": "2026-12-22 16:45:26",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -816,9 +816,9 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 871350.3,
-        "total_previa_medicao": 1468895.69,
-        "total_classe_l": 361292.15,
+        "total_terceiros": 871270.55,
+        "total_previa_medicao": 1468834.64,
+        "total_classe_l": 361212.4,
         "total_classe_f": 510058.15
     },
     "medicao": {
@@ -86457,7 +86457,7 @@ window.SAR_DATA = [
     "classe_f": "",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "2 ABERTURA E FECHAMENTO",
+    "servico": "2 ABERTURA E FECHAMENTO  54 metros de cabo",
     "data_entrada": "2026-12-12",
     "data_entrada_fmt": "12/12/2026",
     "data_inicio": "2026-12-12",
@@ -86493,17 +86493,17 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
-    "total_terceiros": 160.0,
-    "previa_medicao": 302.88,
+    "total_terceiros": 238.3,
+    "previa_medicao": 362.82,
     "valor_medicao": 0.0,
-    "valor_classe_l": 0.0,
+    "valor_classe_l": 78.3,
     "valor_classe_f": 160.0,
-    "itens_l_resumo": "-",
+    "itens_l_resumo": "2.15 CB ESP: 54m",
     "itens_f_resumo": "3.15 AB/FE: 2 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
-      "q_215": 0.0,
+      "q_215": 54.0,
       "q_113": 0.0,
       "q_311": 0.0,
       "q_317": 0.0,
@@ -86527,7 +86527,7 @@ window.SAR_DATA = [
     "classe_f": "",
     "situacao": "85",
     "relatorio_foto": "109",
-    "servico": "3 ABERTURA E FECHAMENTO 4 FUSÃO  109 metros",
+    "servico": "3 ABERTURA E FECHAMENTO 4 FUSÃO",
     "data_entrada": "2026-12-12",
     "data_entrada_fmt": "12/12/2026",
     "data_inicio": "2026-12-12",
@@ -86563,17 +86563,17 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 0.0,
     "atraso_dias": 0,
-    "total_terceiros": 434.05,
-    "previa_medicao": 695.11,
+    "total_terceiros": 276.0,
+    "previa_medicao": 574.12,
     "valor_medicao": 0.0,
-    "valor_classe_l": 158.05,
+    "valor_classe_l": 0.0,
     "valor_classe_f": 276.0,
-    "itens_l_resumo": "2.15 CB ESP: 109m",
+    "itens_l_resumo": "-",
     "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 4 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
-      "q_215": 109.0,
+      "q_215": 0.0,
       "q_113": 0.0,
       "q_311": 0.0,
       "q_317": 0.0,
