@@ -180,17 +180,22 @@ PLATE_COST_CENTER = {
 }
 
 
-def resolve_cost_center(driver, plate, restriction_group=None, station_uf=None):
+def resolve_cost_center(driver, plate, restriction_group=None, station_uf=None, uf_mes=None):
     """
     Determina o Centro de Custo / Lotação de Registro do colaborador (RS, SC, PR).
     Prioridades:
-    1. Nome do motorista mapeado
-    2. Placa do veículo mapeada
-    3. Grupo de restrição da Ticket Log
-    4. Fallback: UF do posto abastecido
+    1. Nome do motorista mapeado (lotação do RH)
+    2. Motorista fora do mapa: UF onde aquele motorista abasteceu aquele carro na maior parte do mês
+       (a tabela de placas fica velha quando um carro troca de filial)
+    3. Placa do veículo mapeada
+    4. Grupo de restrição da Ticket Log (só SC/PR; o "Grupo Geral" tem carros de todas as filiais)
+    5. Fallback: UF do posto abastecido
     """
     if driver and str(driver).strip().upper() in DRIVER_COST_CENTER:
         return DRIVER_COST_CENTER[str(driver).strip().upper()]
+
+    if uf_mes in ("RS", "SC", "PR"):
+        return uf_mes
 
     clean_p = re.sub(r"[^A-Z0-9]", "", str(plate or "").upper())
     if clean_p and clean_p in PLATE_COST_CENTER:
@@ -202,7 +207,7 @@ def resolve_cost_center(driver, plate, restriction_group=None, station_uf=None):
             return "SC"
         if "PARANA" in rg:
             return "PR"
-        if "GERAL" in rg or "DIRETORIA" in rg:
+        if "DIRETORIA" in rg:
             return "RS"
 
     if station_uf and str(station_uf).strip().upper() in ("RS", "SC", "PR"):
@@ -340,11 +345,29 @@ def fetch_ticket_api_transactions(auth_header, client_id, product_code, start_da
         raise
 
 
+def uf_predominante(items):
+    """UF onde cada motorista abasteceu cada carro na maior parte do mês."""
+    cont = {}
+    for item in items:
+        dt = parse_date(item.get("dataTransacao") or item.get("dataHora") or item.get("data"))
+        plate = str(item.get("placa") or item.get("placaVeiculo") or "").strip().upper()
+        driver = str(item.get("nomeMotorista") or item.get("nomeCompleto") or item.get("motorista") or "").strip().upper()
+        uf = str(item.get("codigoUF") or item.get("uf") or item.get("siglaUF") or "").strip().upper()
+        if not dt or uf not in ("RS", "SC", "PR"):
+            continue
+        chave = (driver, plate, dt.strftime("%Y-%m"))
+        cont.setdefault(chave, {}).setdefault(uf, 0)
+        cont[chave][uf] += 1
+    return {k: max(v.items(), key=lambda x: x[1])[0] for k, v in cont.items()}
+
+
 def normalize_api_items(items):
     """
     Transforma a lista de itens da API no formato padrao do VEICULOS_DATA.
     """
     records = []
+    uf_mes = uf_predominante(items)
+    sem_lotacao = set()
     for item in items:
         # Tratamento de data
         dt_raw = item.get("dataTransacao") or item.get("dataHora") or item.get("data")
@@ -379,7 +402,9 @@ def normalize_api_items(items):
 
         uf = str(item.get("codigoUF") or item.get("uf") or item.get("siglaUF") or "").strip().upper()
         restr_group = item.get("grupoRestricaoVeiculo") or item.get("grupoRestricaoTransacao")
-        cost_center = resolve_cost_center(driver, plate, restr_group, uf)
+        if driver and driver not in DRIVER_COST_CENTER:
+            sem_lotacao.add(driver)
+        cost_center = resolve_cost_center(driver, plate, restr_group, uf, uf_mes.get((driver, plate, dt.strftime("%Y-%m"))))
 
         month_name = MONTH_NAMES.get(dt.month, "N/D")
 
@@ -403,6 +428,8 @@ def normalize_api_items(items):
             rec["transactionId"] = str(item["codigoTransacao"])
         records.append(rec)
 
+    if sem_lotacao:
+        print(f"[AVISO] Motoristas sem lotação do RH no mapa (centro de custo pela UF dos abastecimentos do mês): {', '.join(sorted(sem_lotacao))}")
     return records
 
 
