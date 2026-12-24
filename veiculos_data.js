@@ -77192,5 +77192,22 @@ const VEICULOS_DATA = [
     "km": 23200,
     "kml": -6735.53,
     "transactionId": "1120551809"
+  },
+  {
+    "date": "2026-12-24 13:51:21",
+    "plate": "QHY2C33",
+    "driver": "ANDRE KRAEMER",
+    "value": 186.71,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 31.38,
+    "vlLiter": 5.95,
+    "model": "DOBLO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 333230,
+    "kml": 5.86,
+    "transactionId": "1120602881"
   }
 ];
