@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-24 11:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-24 12:00:12
 window.MDU_METADATA = {
-    "generated_at": "2026-12-24 11:00:10",
+    "generated_at": "2026-12-24 12:00:12",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 356,
     "geocoded_new": 0
@@ -9650,9 +9650,9 @@ window.MDU_DATA = [
         "status": "Pendência",
         "prog": 0.0,
         "cod_imovel": "",
-        "area": "",
-        "node": "",
-        "caixa_m": "",
+        "area": "RBTAB",
+        "node": "RBTAB",
+        "caixa_m": "RBTAB.091.M060",
         "hps": 20,
         "data_adicio": "17/12/2026",
         "equipe": "Abraao Rodrigues",
