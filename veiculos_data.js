@@ -77175,5 +77175,22 @@ const VEICULOS_DATA = [
     "km": 213560,
     "kml": 9.61,
     "transactionId": "1120519545"
+  },
+  {
+    "date": "2026-12-24 09:24:05",
+    "plate": "IYJ5I82",
+    "driver": "KAUE GABRIEL KELLER DE ALMEIDA",
+    "value": 200.0,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 30.96,
+    "vlLiter": 6.46,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 23200,
+    "kml": -6735.53,
+    "transactionId": "1120551809"
   }
 ];
