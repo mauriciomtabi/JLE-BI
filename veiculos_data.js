@@ -77294,5 +77294,22 @@ const VEICULOS_DATA = [
     "km": 149066,
     "kml": 9.38,
     "transactionId": "1120666736"
+  },
+  {
+    "date": "2026-12-25 15:08:29",
+    "plate": "ITJ5E67",
+    "driver": "CLAUDIO DE SOUZA ASSUNCAO",
+    "value": 250.01,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 37.37,
+    "vlLiter": 6.69,
+    "model": "UNO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 118203,
+    "kml": 7.55,
+    "transactionId": "1120676863"
   }
 ];
