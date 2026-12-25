@@ -77260,5 +77260,39 @@ const VEICULOS_DATA = [
     "km": 395325,
     "kml": 3.98,
     "transactionId": "1120650348"
+  },
+  {
+    "date": "2026-12-25 11:39:10",
+    "plate": "RMR8362",
+    "driver": "CAUA DIAS OLICHESKI DA SILVA",
+    "value": 311.95,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 48.29,
+    "vlLiter": 6.46,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 208181,
+    "kml": 9.05,
+    "transactionId": "1120666675"
+  },
+  {
+    "date": "2026-12-25 11:40:59",
+    "plate": "MMM5C84",
+    "driver": "PAULO AFONSO ROHERS ROJAHN",
+    "value": 294.06,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 45.52,
+    "vlLiter": 6.46,
+    "model": "SAVEIRO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 149066,
+    "kml": 9.38,
+    "transactionId": "1120666736"
   }
 ];
