@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-26 08:45:27
+// Dados SAR JLE Telecom - Gerado em: 2026-12-26 09:05:23
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1239,
-    "generated_at": "2026-12-26 08:45:27",
+    "generated_at": "2026-12-26 09:05:23",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -823,10 +823,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 874938.65,
-        "total_previa_medicao": 1477162.62,
+        "total_terceiros": 876149.65,
+        "total_previa_medicao": 1479906.77,
         "total_classe_l": 361212.4,
-        "total_classe_f": 513726.25
+        "total_classe_f": 514937.25
     },
     "medicao": {
         "total_geral": 1746486.34,
@@ -87519,10 +87519,10 @@ window.SAR_DATA = [
     "data_entrada_fmt": "14/12/2026",
     "data_inicio": "2026-12-14",
     "data_inicio_fmt": "14/12/2026",
-    "data_previsao": null,
-    "data_previsao_fmt": "-",
-    "data_entrega": null,
-    "data_entrega_fmt": "-",
+    "data_previsao": "2026-12-17",
+    "data_previsao_fmt": "17/12/2026",
+    "data_entrega": "2026-12-17",
+    "data_entrega_fmt": "17/12/2026",
     "data_medicao": null,
     "data_medicao_fmt": "-",
     "competencia_medicao": "Sem Data",
@@ -87539,36 +87539,36 @@ window.SAR_DATA = [
     "ano": "2026",
     "mes": "DEZEMBRO",
     "mes_num": "12",
-    "competencia_entrega": "NÃO INFORMADO",
-    "ano_entrega": "NÃO INFORMADO",
-    "mes_entrega": "NÃO INFORMADO",
-    "mes_num_entrega": "",
-    "status": "EM ANDAMENTO",
+    "competencia_entrega": "DEZEMBRO/2026",
+    "ano_entrega": "2026",
+    "mes_entrega": "DEZEMBRO",
+    "mes_num_entrega": "12",
+    "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
-    "prazo": "ATRASADO",
-    "tempo_dias": 9.0,
-    "atraso_dias": 6.0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "prazo": "NO PRAZO",
+    "tempo_dias": 3.0,
+    "atraso_dias": 0,
+    "total_terceiros": 1211.0,
+    "previa_medicao": 2744.15,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 1211.0,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.11 CX EM: 1 un, 3.15 AB/FE: 11 un, 3.13 FUS/EME: 24 un, 3.14 OTDR: 10 un, 3.12 DER/INS: 1 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
       "q_215": 0.0,
       "q_113": 0.0,
-      "q_311": 0.0,
+      "q_311": 1.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
-      "q_314": 0.0,
-      "q_312": 0.0
+      "q_315": 11.0,
+      "q_313": 24.0,
+      "q_314": 10.0,
+      "q_312": 1.0
     }
   }
 ];
