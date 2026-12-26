@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-25 21:00:18
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-25 22:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-25 21:00:18",
+    "generated_at": "2026-12-25 22:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 358,
-    "geocoded_new": 0
+    "total_rows": 359,
+    "geocoded_new": 3
 };
 
 window.MDU_DATA = [
@@ -11461,6 +11461,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.1663499,
         "lng": -51.4006368,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-375",
+        "endereco": "RUA GETÚLIO VARGAS 1591",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MN",
+        "caixa_m": "MNDAC 043 M040",
+        "hps": 24,
+        "data_adicio": "26/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "26/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "26/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.9966263,
+        "lng": -51.2113228,
         "geocodificado": true
     }
 ];
