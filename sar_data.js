@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-26 06:05:25
+// Dados SAR JLE Telecom - Gerado em: 2026-12-26 07:05:23
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
-    "total_records": 1230,
-    "generated_at": "2026-12-26 06:05:25",
+    "total_records": 1231,
+    "generated_at": "2026-12-26 07:05:23",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -537,6 +537,7 @@ window.SAR_METADATA = {
         "MAQUENZE / SIDNEI",
         "MARCIEL",
         "MARCIO",
+        "MARCIO ALEVES",
         "MARCIO ALVES",
         "MARCIO XAVIER",
         "MARCOS EMILIANO",
@@ -710,6 +711,7 @@ window.SAR_METADATA = {
         "MAQUENZE / SIDNEI",
         "MARCIEL",
         "MARCIO",
+        "MARCIO ALEVES",
         "MARCIO ALVES",
         "MARCIO XAVIER",
         "MARCOS",
@@ -819,10 +821,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 872499.15,
-        "total_previa_medicao": 1471722.3,
+        "total_terceiros": 872668.15,
+        "total_previa_medicao": 1472055.13,
         "total_classe_l": 361212.4,
-        "total_classe_f": 511286.75
+        "total_classe_f": 511455.75
     },
     "medicao": {
         "total_geral": 1746486.34,
@@ -86935,6 +86937,76 @@ window.SAR_DATA = [
       "q_313": 3.0,
       "q_314": 0.0,
       "q_312": 2.0
+    }
+  },
+  {
+    "cod": "RSCLER1241",
+    "area_tecnica": "",
+    "node": "",
+    "site": "",
+    "cidade": "PORTO ALEGRE",
+    "condominio": "Condomínio Edificio Moliterni",
+    "endereco": "R Felicissimo de Azevedo, 199",
+    "caixa_mdu": "NAVAA.072.M030",
+    "classe_l": "",
+    "classe_f": "MARCIO ALEVES",
+    "situacao": "",
+    "relatorio_foto": "",
+    "servico": "2 ABERTURA E FECHAMNETO 1 FUSÃO 3 TESTE",
+    "data_entrada": "2026-11-27",
+    "data_entrada_fmt": "27/11/2026",
+    "data_inicio": "2026-11-27",
+    "data_inicio_fmt": "27/11/2026",
+    "data_previsao": "2026-11-28",
+    "data_previsao_fmt": "28/11/2026",
+    "data_entrega": "2026-11-28",
+    "data_entrega_fmt": "28/11/2026",
+    "data_medicao": null,
+    "data_medicao_fmt": "-",
+    "competencia_medicao": "Sem Data",
+    "ano_medicao": "SEM DATA",
+    "mes_medicao": "SEM DATA",
+    "mes_num_medicao": "",
+    "status_medicao_grupo": "OUTROS",
+    "tem_medicao": false,
+    "data_med_cad_wf": null,
+    "data_med_cad_wf_fmt": "-",
+    "num_wf": "",
+    "status_wf": "",
+    "competencia": "NOVEMBRO/2026",
+    "ano": "2026",
+    "mes": "NOVEMBRO",
+    "mes_num": "11",
+    "competencia_entrega": "NOVEMBRO/2026",
+    "ano_entrega": "2026",
+    "mes_entrega": "NOVEMBRO",
+    "mes_num_entrega": "11",
+    "status": "RELATÓRIO",
+    "status_relatorio": "",
+    "status_medicao": "",
+    "status_obra": "Em Andamento",
+    "prazo": "NO PRAZO",
+    "tempo_dias": 0.0,
+    "atraso_dias": 0,
+    "total_terceiros": 169.0,
+    "previa_medicao": 332.83,
+    "valor_medicao": 0.0,
+    "valor_classe_l": 0.0,
+    "valor_classe_f": 169.0,
+    "itens_l_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 2 un, 3.13 FUS/EME: 1 un",
+    "lpu_itens": {
+      "q_211": 0.0,
+      "q_212": 0.0,
+      "q_215": 0.0,
+      "q_113": 0.0,
+      "q_311": 0.0,
+      "q_317": 0.0,
+      "q_318": 0.0,
+      "q_315": 2.0,
+      "q_313": 1.0,
+      "q_314": 0.0,
+      "q_312": 0.0
     }
   }
 ];
