@@ -77362,5 +77362,39 @@ const VEICULOS_DATA = [
     "km": 232363,
     "kml": 6786.6,
     "transactionId": "1120788030"
+  },
+  {
+    "date": "2026-12-27 11:19:30",
+    "plate": "QHY2C33",
+    "driver": "ANDRE KRAEMER",
+    "value": 328.78,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 53.2,
+    "vlLiter": 6.18,
+    "model": "DOBLO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 333577,
+    "kml": 6.52,
+    "transactionId": "1120810001"
+  },
+  {
+    "date": "2026-12-27 13:12:19",
+    "plate": "RMR8362",
+    "driver": "CAUA DIAS OLICHESKI DA SILVA",
+    "value": 334.18,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 51.73,
+    "vlLiter": 6.46,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 208687,
+    "kml": 9.78,
+    "transactionId": "1120817331"
   }
 ];
