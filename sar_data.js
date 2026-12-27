@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-27 12:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-27 12:45:28
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1240,
-    "generated_at": "2026-12-27 12:05:24",
+    "generated_at": "2026-12-27 12:45:28",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -823,10 +823,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 877044.15,
-        "total_previa_medicao": 1481879.62,
+        "total_terceiros": 877329.65,
+        "total_previa_medicao": 1482502.59,
         "total_classe_l": 361212.4,
-        "total_classe_f": 515831.75
+        "total_classe_f": 516117.25
     },
     "medicao": {
         "total_geral": 1746486.34,
@@ -47993,7 +47993,7 @@ window.SAR_DATA = [
     "ano_entrega": "2026",
     "mes_entrega": "DEZEMBRO",
     "mes_num_entrega": "12",
-    "status": "EM ANDAMENTO",
+    "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
@@ -53133,9 +53133,9 @@ window.SAR_DATA = [
   },
   {
     "cod": "RSCLER1231",
-    "area_tecnica": "",
+    "area_tecnica": "MNDAA",
     "node": "",
-    "site": "",
+    "site": "RSPCE41",
     "cidade": "PORTO ALEGRE",
     "condominio": "ED. WILSON CANFILD",
     "endereco": "R VICENTE LOPES DO SANTOS 350",
@@ -53144,15 +53144,15 @@ window.SAR_DATA = [
     "classe_f": "MAURICIO",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "",
+    "servico": "3 ABERTURA E FECHAMENTO 3 FUSÃO  1 TESTE DE OTDR 1 DERIVAÇÃO",
     "data_entrada": "2026-12-21",
     "data_entrada_fmt": "21/12/2026",
     "data_inicio": "2026-12-21",
     "data_inicio_fmt": "21/12/2026",
-    "data_previsao": null,
-    "data_previsao_fmt": "-",
-    "data_entrega": null,
-    "data_entrega_fmt": "-",
+    "data_previsao": "2026-11-23",
+    "data_previsao_fmt": "23/11/2026",
+    "data_entrega": "2026-11-23",
+    "data_entrega_fmt": "23/11/2026",
     "data_medicao": null,
     "data_medicao_fmt": "-",
     "competencia_medicao": "Sem Data",
@@ -53169,24 +53169,24 @@ window.SAR_DATA = [
     "ano": "2026",
     "mes": "DEZEMBRO",
     "mes_num": "12",
-    "competencia_entrega": "NÃO INFORMADO",
-    "ano_entrega": "NÃO INFORMADO",
-    "mes_entrega": "NÃO INFORMADO",
-    "mes_num_entrega": "",
-    "status": "EM ANDAMENTO",
+    "competencia_entrega": "NOVEMBRO/2026",
+    "ano_entrega": "2026",
+    "mes_entrega": "NOVEMBRO",
+    "mes_num_entrega": "11",
+    "status": "RELATÓRIO",
     "status_relatorio": "",
     "status_medicao": "",
     "status_obra": "Em Andamento",
-    "prazo": "ATRASADO",
-    "tempo_dias": 4.0,
-    "atraso_dias": 1.0,
-    "total_terceiros": 0.0,
-    "previa_medicao": 0.0,
+    "prazo": "NO PRAZO",
+    "tempo_dias": 0.0,
+    "atraso_dias": 0,
+    "total_terceiros": 285.5,
+    "previa_medicao": 622.97,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 0.0,
+    "valor_classe_f": 285.5,
     "itens_l_resumo": "-",
-    "itens_f_resumo": "-",
+    "itens_f_resumo": "3.15 AB/FE: 3 un, 3.13 FUS/EME: 3 un, 3.14 OTDR: 1 un, 3.12 DER/INS: 1 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
@@ -53195,10 +53195,10 @@ window.SAR_DATA = [
       "q_311": 0.0,
       "q_317": 0.0,
       "q_318": 0.0,
-      "q_315": 0.0,
-      "q_313": 0.0,
-      "q_314": 0.0,
-      "q_312": 0.0
+      "q_315": 3.0,
+      "q_313": 3.0,
+      "q_314": 1.0,
+      "q_312": 1.0
     }
   },
   {
