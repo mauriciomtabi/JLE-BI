@@ -77328,5 +77328,39 @@ const VEICULOS_DATA = [
     "km": 253284,
     "kml": 9.96,
     "transactionId": "1120738489"
+  },
+  {
+    "date": "2026-12-26 18:14:49",
+    "plate": "AWT5141",
+    "driver": "GILMAR TONINE",
+    "value": 100.0,
+    "uf": "PR",
+    "costCenter": "PR",
+    "month": "DEZEMBRO",
+    "liters": 14.31,
+    "vlLiter": 6.99,
+    "model": "UNO",
+    "fuel": "GASOLINA ADITIVADA",
+    "fleet": "PROPRIA",
+    "km": 295785,
+    "kml": 11.6,
+    "transactionId": "1120768671"
+  },
+  {
+    "date": "2026-12-27 06:29:49",
+    "plate": "IYJ5I82",
+    "driver": "KAUE GABRIEL KELLER DE ALMEIDA",
+    "value": 200.0,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 30.82,
+    "vlLiter": 6.49,
+    "model": "MONTANA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 232363,
+    "kml": 6786.6,
+    "transactionId": "1120788030"
   }
 ];
