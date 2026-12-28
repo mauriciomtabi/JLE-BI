@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-28 09:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-28 10:05:23
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1241,
-    "generated_at": "2026-12-28 09:05:24",
+    "generated_at": "2026-12-28 10:05:23",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -87581,7 +87581,7 @@ window.SAR_DATA = [
     "node": "",
     "site": "PAEBV",
     "cidade": "PORTO ALEGRE",
-    "condominio": "COND. R CANDIDO SILVEIRA",
+    "condominio": "R CANDIDO SILVEIRA 105",
     "endereco": "R CANDIDO SILVEIRA 105",
     "caixa_mdu": "MTSAA.263.M010",
     "classe_l": "",
