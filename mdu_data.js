@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-28 08:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-28 09:00:21
 window.MDU_METADATA = {
-    "generated_at": "2026-12-28 08:00:10",
+    "generated_at": "2026-12-28 09:00:21",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 359,
     "geocoded_new": 0
@@ -10737,9 +10737,9 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Relatório",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610848933",
         "area": "BFMAB",
-        "node": "BFMAB",
+        "node": "BFMAH",
         "caixa_m": "BFMAB.265.M030",
         "hps": 16,
         "data_adicio": "18/12/2026",
