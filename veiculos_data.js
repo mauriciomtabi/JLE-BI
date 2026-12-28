@@ -76101,8 +76101,8 @@ const VEICULOS_DATA = [
     "model": "PRISMA",
     "fuel": "GASOLINA COMUM",
     "fleet": "PROPRIA",
-    "km": 204901,
-    "kml": 14.68,
+    "km": 92200,
+    "kml": -3558.59,
     "transactionId": "1119382187"
   },
   {
@@ -77583,5 +77583,22 @@ const VEICULOS_DATA = [
     "km": 202466,
     "kml": 0.0,
     "transactionId": "1121005185"
+  },
+  {
+    "date": "2026-12-28 16:57:31",
+    "plate": "IRU9400",
+    "driver": "DEIVID PERES CARVALHO",
+    "value": 200.0,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 31.55,
+    "vlLiter": 6.34,
+    "model": "PRISMA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 92403,
+    "kml": 6.43,
+    "transactionId": "1121035565"
   }
 ];
