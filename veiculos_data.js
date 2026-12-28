@@ -76900,8 +76900,8 @@ const VEICULOS_DATA = [
     "model": "CELTA",
     "fuel": "GASOLINA COMUM",
     "fleet": "PROPRIA",
-    "km": 202461,
-    "kml": 38.14,
+    "km": 202466,
+    "kml": 38.27,
     "transactionId": "1120263082"
   },
   {
@@ -77566,5 +77566,22 @@ const VEICULOS_DATA = [
     "km": 310489,
     "kml": 11.07,
     "transactionId": "1120981414"
+  },
+  {
+    "date": "2026-12-28 14:36:01",
+    "plate": "HLH1C45",
+    "driver": "AMIZAEL ROMILIO DO SANTOS",
+    "value": 290.43,
+    "uf": "PR",
+    "costCenter": "RS",
+    "month": "DEZEMBRO",
+    "liters": 44.75,
+    "vlLiter": 6.49,
+    "model": "CELTA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 202466,
+    "kml": 0.0,
+    "transactionId": "1121005185"
   }
 ];
