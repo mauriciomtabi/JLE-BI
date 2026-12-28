@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-28 07:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-28 08:05:25
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1241,
-    "generated_at": "2026-12-28 07:05:24",
+    "generated_at": "2026-12-28 08:05:25",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -574,6 +574,7 @@ window.SAR_METADATA = {
         "RODRIGO PEREIRA",
         "RODRIGO RODRIGUES",
         "ROGERIO",
+        "TALISOM",
         "TALISOM (CATIA)",
         "TALISOM -MAURICIO",
         "TALISOM(CÁTIA)",
@@ -762,6 +763,7 @@ window.SAR_METADATA = {
         "RODRIGO RODRIGUES",
         "ROGERIO",
         "SAMURAI",
+        "TALISOM",
         "TALISOM (CATIA)",
         "TALISOM -MAURICIO",
         "TALISOM(CÁTIA)",
@@ -9113,10 +9115,10 @@ window.SAR_DATA = [
     "endereco": "AV GETÚLIO VARGAS 1579",
     "caixa_mdu": "MNDAC.043.M040",
     "classe_l": "",
-    "classe_f": "",
+    "classe_f": "TALISOM",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "TALISOM ATUANDO",
+    "servico": "",
     "data_entrada": "2026-12-18",
     "data_entrada_fmt": "18/12/2026",
     "data_inicio": "2026-12-18",
@@ -52715,7 +52717,7 @@ window.SAR_DATA = [
   },
   {
     "cod": "RSCLER1232",
-    "area_tecnica": "",
+    "area_tecnica": "SPEAA",
     "node": "",
     "site": "",
     "cidade": "PORTO ALEGRE",
@@ -87575,7 +87577,7 @@ window.SAR_DATA = [
   },
   {
     "cod": "RSCLER1250",
-    "area_tecnica": "",
+    "area_tecnica": "MTSAA",
     "node": "",
     "site": "PAEBV",
     "cidade": "PORTO ALEGRE",
@@ -87645,7 +87647,7 @@ window.SAR_DATA = [
   },
   {
     "cod": "RSCLER1250",
-    "area_tecnica": "",
+    "area_tecnica": "IDLAA",
     "node": "",
     "site": "",
     "cidade": "NOVO HAMBURGO",
