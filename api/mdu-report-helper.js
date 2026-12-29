@@ -63,12 +63,98 @@ function parseMduContent(content) {
 
     return {
         rows,
+        pendencias: agruparPendencias(rows),
         total: totalActive,
         medicaoCount,
         relatoriosCount,
         counts,
         generated_at: metadata.generated_at || new Date().toISOString()
     };
+}
+
+// Pendências do MDU separadas por tipo (mesmas regras do app JLE)
+const TIPOS_PENDENCIA = [
+    { chave: 'sar', titulo: 'Aguardando SAR da Claro', detalhe: 'O prédio precisa de SAR da Claro para seguir.', cor: '#c0392b' },
+    { chave: 'node', titulo: 'Aguardando Node', detalhe: 'Prédio sem node disponível para a ligação.', cor: '#b9770e' },
+    { chave: 'claro', titulo: 'Pendência Claro', detalhe: 'Problema do lado da Claro (ex.: sem sinal na fibra).', cor: '#004f71' },
+    { chave: 'pausado', titulo: 'Pausado pelo técnico', detalhe: 'Serviço pausado para atender outro endereço.', cor: '#747d8c' },
+    { chave: 'outros', titulo: 'Outras pendências', detalhe: '', cor: '#747d8c' }
+];
+
+function tipoPendencia(r) {
+    const status = String(r.status || '').trim().toUpperCase();
+    const obs = String(r.obs_vistoria || r.obs_baixa || '').toUpperCase();
+    if (status === 'PENDÊNCIAS CLARO' || status === 'PENDENCIAS CLARO' || obs.startsWith('PENDÊNCIA CLARO') || obs.startsWith('PENDENCIA CLARO')) return 'claro';
+    if (obs.includes('SAR')) return 'sar';
+    if (obs.includes('NODE')) return 'node';
+    if (obs.includes('PAUSADO')) return 'pausado';
+    return 'outros';
+}
+
+function agruparPendencias(rows) {
+    const grupos = TIPOS_PENDENCIA.map(t => ({ ...t, itens: [] }));
+    rows.forEach(r => {
+        const status = String(r.status || '').trim().toUpperCase();
+        const ehPendencia = status === 'PENDÊNCIA' || status === 'PENDENCIA' || status === 'PENDÊNCIAS CLARO' || status === 'PENDENCIAS CLARO'
+            || String(r.pendencia || '').toUpperCase() === 'SIM';
+        if (!ehPendencia || ['FINALIZADO', 'FINALIZADA', 'CANCELADO', 'CANCELADA'].includes(status)) return;
+        grupos.find(g => g.chave === tipoPendencia(r)).itens.push(r);
+    });
+    grupos.forEach(g => g.itens.sort((a, b) => (parseInt(b.aging, 10) || 0) - (parseInt(a.aging, 10) || 0)));
+    return grupos.filter(g => g.itens.length);
+}
+
+function escHtml(v) {
+    return String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function nomeProprio(v) {
+    return String(v || '').toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase());
+}
+
+function buildPendenciasHtml(grupos) {
+    if (!grupos || !grupos.length) return '';
+    const total = grupos.reduce((n, g) => n + g.itens.length, 0);
+    const resumo = grupos.map(g => `
+        <tr>
+            <td style="padding:10px 16px; border-bottom:1px solid #f0f0f0; font-size:13px; color:#2c3e50;">
+                <span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:${g.cor}; margin-right:10px; vertical-align:middle;"></span>${escHtml(g.titulo)}
+            </td>
+            <td style="padding:10px 16px; border-bottom:1px solid #f0f0f0; text-align:right; font-size:13px; font-weight:700; color:${g.cor};">${g.itens.length}</td>
+        </tr>`).join('');
+    const secoes = grupos.map(g => {
+        const linhas = g.itens.map(r => {
+            const obsExtra = g.chave === 'claro' || g.chave === 'outros' ? String(r.obs_vistoria || r.obs_baixa || '').replace(/^PEND[ÊE]NCIA CLARO:\s*/i, '') : '';
+            return `
+            <tr>
+                <td style="padding:8px 10px; border-bottom:1px solid #f0f0f0; font-size:12px; color:#2c3e50; font-weight:700; white-space:nowrap;">${escHtml(r.os)}</td>
+                <td style="padding:8px 10px; border-bottom:1px solid #f0f0f0; font-size:12px; color:#2c3e50;">${escHtml(r.endereco)}<div style="color:#747d8c; font-size:11px;">${escHtml(nomeProprio(r.cidade))}${obsExtra ? ' · ' + escHtml(obsExtra) : ''}</div></td>
+                <td style="padding:8px 10px; border-bottom:1px solid #f0f0f0; font-size:12px; color:#2c3e50;">${escHtml(r.equipe || r.relatorio_por || '-')}</td>
+                <td style="padding:8px 10px; border-bottom:1px solid #f0f0f0; font-size:12px; color:#2c3e50; text-align:right; white-space:nowrap;">${escHtml(r.data_adicio || '-')}<div style="color:${(parseInt(r.aging, 10) || 0) > 30 ? '#c0392b' : '#747d8c'}; font-size:11px;">${(parseInt(r.aging, 10) || 0) === 1 ? '1 dia' : escHtml(r.aging || 0) + ' dias'}</div></td>
+            </tr>`;
+        }).join('');
+        return `
+        <tr><td style="padding: 22px 40px 0;">
+            <div style="font-size:14px; font-weight:800; color:${g.cor}; border-left:4px solid ${g.cor}; padding-left:10px;">${escHtml(g.titulo)} (${g.itens.length})</div>
+            ${g.detalhe ? `<div style="font-size:12px; color:#747d8c; margin:4px 0 0 14px;">${escHtml(g.detalhe)}</div>` : ''}
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e1e8ed; border-radius:8px; overflow:hidden; margin-top:10px;">
+                <tr style="background:#f8f9fa;">
+                    <th style="padding:8px 10px; text-align:left; font-size:11px; color:#57606f;">OS</th>
+                    <th style="padding:8px 10px; text-align:left; font-size:11px; color:#57606f;">Endereço</th>
+                    <th style="padding:8px 10px; text-align:left; font-size:11px; color:#57606f;">Técnico</th>
+                    <th style="padding:8px 10px; text-align:right; font-size:11px; color:#57606f;">Entrada</th>
+                </tr>${linhas}
+            </table>
+        </td></tr>`;
+    }).join('');
+    return `
+        <!-- RELATÓRIO DE PENDÊNCIAS POR TIPO -->
+        <tr><td style="padding: 28px 40px 0;">
+            <div style="font-size:12px; text-transform:uppercase; letter-spacing:1.5px; color:#57606f; font-weight:700; margin-bottom:12px;">PENDÊNCIAS POR TIPO (${total})</div>
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e1e8ed; border-radius:8px; overflow:hidden;">${resumo}</table>
+            <div style="font-size:11px; color:#747d8c; margin-top:8px;">Em cada tipo, do endereço parado há mais tempo para o mais novo.</div>
+        </td></tr>
+        ${secoes}`;
 }
 
 async function loadMduDataAsync() {
@@ -262,6 +348,8 @@ function buildMduEmailHtml(reportName, mduData) {
                             </td>
                         </tr>
 
+                        ${buildPendenciasHtml(mduData.pendencias)}
+
                         <!-- BOTOES DE ACAO -->
                         <tr>
                             <td style="padding: 24px 40px 36px;">
@@ -299,5 +387,6 @@ function buildMduEmailHtml(reportName, mduData) {
 
 module.exports = {
     loadMduDataAsync,
-    buildMduEmailHtml
+    buildMduEmailHtml,
+    agruparPendencias
 };
