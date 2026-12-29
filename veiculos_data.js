@@ -77685,5 +77685,22 @@ const VEICULOS_DATA = [
     "km": 197850,
     "kml": 8.92,
     "transactionId": "1121178608"
+  },
+  {
+    "date": "2026-12-29 15:34:55",
+    "plate": "IKX0C42",
+    "driver": "MAYCKON MEIRA DOS SANTOS",
+    "value": 130.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 19.43,
+    "vlLiter": 6.69,
+    "model": "UNO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 253616,
+    "kml": 17.09,
+    "transactionId": "1121216030"
   }
 ];
