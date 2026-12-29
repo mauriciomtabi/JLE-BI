@@ -535,7 +535,8 @@ module.exports = async (req, res) => {
                 
                 const reportNameLower = (config.report_name || config.report || '').toLowerCase();
                 const reportType = config.report_type || 
-                    (reportNameLower.includes('sar') ? 'sar' :
+                    ((reportNameLower.includes('cobran') && reportNameLower.includes('mdu')) ? 'cobranca_mdu' :
+                     reportNameLower.includes('sar') ? 'sar' :
                      reportNameLower.includes('manut') ? 'manutencao' :
                      reportNameLower.includes('engenharia') ? 'engenharia' : 
                      reportNameLower.includes('claro') ? 'claro' : 
@@ -545,7 +546,12 @@ module.exports = async (req, res) => {
                 let attachments = null;
 
                 try {
-                    if (reportType === 'sar') {
+                    if (reportType === 'cobranca_mdu') {
+                        const cobHelper = require('./mdu-cobranca-report-helper');
+                        const cobData = await cobHelper.loadCobrancaDataAsync('RS');
+                        attachments = cobHelper.generateExcelAttachments(cobData);
+                        emailHtml = cobHelper.buildCobrancaEmailHtml(config.report_name || config.report || 'Cobrança MDU RS', cobData);
+                    } else if (reportType === 'sar') {
                         const sarHelper = require('./sar-report-helper');
                         const sarData = await sarHelper.loadSarDataAsync();
                         emailHtml = sarHelper.buildSarEmailHtml(config.report_name || config.report, sarData);
