@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 10:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 11:00:11
 window.MDU_METADATA = {
-    "generated_at": "2026-12-29 10:00:10",
+    "generated_at": "2026-12-29 11:00:11",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 363,
     "geocoded_new": 0
@@ -99,9 +99,9 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0346,
-        "lng": -51.2177,
-        "geocodificado": false
+        "lat": -29.683625,
+        "lng": -51.1428452,
+        "geocodificado": true
     },
     {
         "os": "MDU_RS-008",
@@ -387,8 +387,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.1105652,
-        "lng": -51.2449782,
+        "lat": -30.1664299,
+        "lng": -51.4007531,
         "geocodificado": true
     },
     {
@@ -1027,8 +1027,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0360011,
-        "lng": -51.1835253,
+        "lat": -30.1662113,
+        "lng": -51.4006132,
         "geocodificado": true
     },
     {
@@ -10915,8 +10915,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -31.7704021,
-        "lng": -52.3392193,
+        "lat": -30.166345,
+        "lng": -51.400621,
         "geocodificado": true
     },
     {
