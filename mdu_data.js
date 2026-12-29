@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 14:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 15:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-29 14:00:10",
+    "generated_at": "2026-12-29 15:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 365,
-    "geocoded_new": 1
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -465,11 +465,11 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Baixa",
         "prog": 0.0,
-        "cod_imovel": "001",
-        "area": "",
+        "cod_imovel": "610458742",
+        "area": "RBRAA",
         "node": "RBRAA",
-        "caixa_m": "M030",
-        "hps": null,
+        "caixa_m": "RBRAA.006.M030",
+        "hps": 9,
         "data_adicio": "26/10/2026",
         "equipe": "Abraao Rodrigues",
         "primeira_visita": "26/10/2026",
@@ -11665,7 +11665,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Baixa",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610639432",
         "area": "MNDAA",
         "node": "MNDAA",
         "caixa_m": "MNDAA.151.030",
