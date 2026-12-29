@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 16:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 17:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-29 16:00:10",
+    "generated_at": "2026-12-29 17:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 365,
     "geocoded_new": 0
@@ -11473,7 +11473,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Baixa",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610184334",
         "area": "",
         "node": "MN",
         "caixa_m": "MNDAC 043 M040",
@@ -11491,8 +11491,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -29.9966263,
-        "lng": -51.2113228,
+        "lat": -29.6683416,
+        "lng": -51.1590537,
         "geocodificado": true
     },
     {
