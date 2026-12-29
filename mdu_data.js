@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 15:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-29 16:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-29 15:00:10",
+    "generated_at": "2026-12-29 16:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 365,
     "geocoded_new": 0
@@ -899,8 +899,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0328909,
-        "lng": -51.2173705,
+        "lat": -30.16637,
+        "lng": -51.40078,
         "geocodificado": true
     },
     {
@@ -11313,7 +11313,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Baixa",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "61151168",
         "area": "JITAB",
         "node": "JITAB",
         "caixa_m": "JITAB.094.M010",
@@ -11633,7 +11633,7 @@ window.MDU_DATA = [
         "pendencia": "Não",
         "status": "Baixa",
         "prog": 0.0,
-        "cod_imovel": "",
+        "cod_imovel": "610466251",
         "area": "MNDAA",
         "node": "MNDAA",
         "caixa_m": "MNDAA.151.M030",
@@ -11651,8 +11651,8 @@ window.MDU_DATA = [
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
-        "lat": -30.0550375,
-        "lng": -51.2208426,
+        "lat": -29.6816035,
+        "lng": -51.1178435,
         "geocodificado": true
     },
     {
