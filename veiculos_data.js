@@ -77600,5 +77600,39 @@ const VEICULOS_DATA = [
     "km": 92403,
     "kml": 6.43,
     "transactionId": "1121035565"
+  },
+  {
+    "date": "2026-12-28 21:19:07",
+    "plate": "OAL5766",
+    "driver": "JULIAN CARLOS LINO",
+    "value": 200.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 33.39,
+    "vlLiter": 5.99,
+    "model": "NOVO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 276773,
+    "kml": 11.47,
+    "transactionId": "1121072378"
+  },
+  {
+    "date": "2026-12-28 21:23:49",
+    "plate": "IWY8G48",
+    "driver": "CARLOS EDUARDO DOS SANTOS",
+    "value": 80.0,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 12.8,
+    "vlLiter": 6.25,
+    "model": "PALIO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 211180,
+    "kml": 7.81,
+    "transactionId": "1121072585"
   }
 ];
