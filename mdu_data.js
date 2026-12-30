@@ -1,6 +1,6 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 07:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 08:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-30 07:00:10",
+    "generated_at": "2026-12-30 08:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
     "total_rows": 367,
     "geocoded_new": 0
@@ -11471,7 +11471,7 @@ window.MDU_DATA = [
         "aging": "4",
         "relatorio_por": "Inoir Santos",
         "pendencia": "Não",
-        "status": "Baixa",
+        "status": "Relatório",
         "prog": 0.0,
         "cod_imovel": "610184334",
         "area": "",
@@ -11481,13 +11481,13 @@ window.MDU_DATA = [
         "data_adicio": "26/12/2026",
         "equipe": "Inoir Santos",
         "primeira_visita": "26/12/2026",
-        "segunda_visita": "",
+        "segunda_visita": "30/12/2026",
         "obs_vistoria": "",
         "data_interna": "26/12/2026",
         "data_fusao": "",
-        "data_baixa": "",
+        "data_baixa": "30/12/2026",
         "obs_baixa": "",
-        "data_relatorio": "",
+        "data_relatorio": "30/12/2026",
         "data_medicao": "",
         "valor_medicao": 0.0,
         "valor_repasse": 0.0,
