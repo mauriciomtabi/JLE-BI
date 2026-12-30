@@ -1,8 +1,8 @@
 // BI JLE Telecom - Financiamentos & PMTs Data Source
-// Gerado automaticamente em 29/12/2026 08:33:38
+// Gerado automaticamente em 30/12/2026 08:33:35
 window.FINANCIAMENTOS_DATA = {
   "metadata": {
-    "generated_at": "29/12/2026 08:33:38",
+    "generated_at": "30/12/2026 08:33:35",
     "source_directory": "/mnt/jle/controladoria/Vitor/FINANCEIRO/PMTs FINANCIAMENTOS",
     "total_contratos": 15
   },
