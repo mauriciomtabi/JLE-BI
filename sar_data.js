@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2026-12-30 07:05:24
+// Dados SAR JLE Telecom - Gerado em: 2026-12-30 08:05:23
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1241,
-    "generated_at": "2026-12-30 07:05:24",
+    "generated_at": "2026-12-30 08:05:23",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
@@ -827,10 +827,10 @@ window.SAR_METADATA = {
         "Dezembro"
     ],
     "financeiro": {
-        "total_terceiros": 877329.65,
-        "total_previa_medicao": 1482502.59,
+        "total_terceiros": 877695.05,
+        "total_previa_medicao": 1482782.31,
         "total_classe_l": 361212.4,
-        "total_classe_f": 516117.25
+        "total_classe_f": 516482.65
     },
     "medicao": {
         "total_geral": 1746486.34,
@@ -87518,7 +87518,7 @@ window.SAR_DATA = [
     "classe_f": "MARCIO ALEVES",
     "situacao": "",
     "relatorio_foto": "",
-    "servico": "11 abertura e fechamento  1 caixa nova 1 derivação 24 fusão 10 teste de otdr",
+    "servico": "11 abertura e fechamento  1 caixa nova 1 derivação 24 fusão 10 teste de otdr 252 metros de lançamentos",
     "data_entrada": "2026-12-14",
     "data_entrada_fmt": "14/12/2026",
     "data_inicio": "2026-12-14",
@@ -87554,17 +87554,17 @@ window.SAR_DATA = [
     "prazo": "NO PRAZO",
     "tempo_dias": 3.0,
     "atraso_dias": 0,
-    "total_terceiros": 1211.0,
-    "previa_medicao": 2744.15,
+    "total_terceiros": 1576.4,
+    "previa_medicao": 3023.87,
     "valor_medicao": 0.0,
     "valor_classe_l": 0.0,
-    "valor_classe_f": 1211.0,
-    "itens_l_resumo": "-",
+    "valor_classe_f": 1576.4,
+    "itens_l_resumo": "2.15 CB ESP: 252m",
     "itens_f_resumo": "3.11 CX EM: 1 un, 3.15 AB/FE: 11 un, 3.13 FUS/EME: 24 un, 3.14 OTDR: 10 un, 3.12 DER/INS: 1 un",
     "lpu_itens": {
       "q_211": 0.0,
       "q_212": 0.0,
-      "q_215": 0.0,
+      "q_215": 252.0,
       "q_113": 0.0,
       "q_311": 1.0,
       "q_317": 0.0,
