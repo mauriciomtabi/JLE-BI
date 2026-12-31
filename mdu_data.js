@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 21:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 22:00:11
 window.MDU_METADATA = {
-    "generated_at": "2026-12-30 21:00:10",
+    "generated_at": "2026-12-30 22:00:11",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 369,
-    "geocoded_new": 2
+    "total_rows": 371,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -11813,6 +11813,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -29.926614,
         "lng": -51.1647733,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-386",
+        "endereco": "CLEMENTE PINTO 198 BLOCO A",
+        "cidade": "CANOAS",
+        "cluster": "CAN",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MRDAA 072",
+        "caixa_m": "MRDAA 072 M010",
+        "hps": 25,
+        "data_adicio": "31/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "31/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "31/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.9295734,
+        "lng": -51.1650468,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-387",
+        "endereco": "CLEMENTE PINTO 198 BLOCO B",
+        "cidade": "CANOAS",
+        "cluster": "CAN",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MRDAA",
+        "caixa_m": "MRDAA 072 M010",
+        "hps": 20,
+        "data_adicio": "31/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "31/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "31/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.9295734,
+        "lng": -51.1650468,
         "geocodificado": true
     }
 ];
