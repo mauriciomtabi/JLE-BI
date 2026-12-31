@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 20:00:11
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2026-12-30 21:00:10
 window.MDU_METADATA = {
-    "generated_at": "2026-12-30 20:00:11",
+    "generated_at": "2026-12-30 21:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 367,
-    "geocoded_new": 0
+    "total_rows": 369,
+    "geocoded_new": 2
 };
 
 window.MDU_DATA = [
@@ -11749,6 +11749,70 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -29.6998237,
         "lng": -51.09789,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-384",
+        "endereco": "RUA JOSÉ BONIFÁCIO 262",
+        "cidade": "CANOAS",
+        "cluster": "CAN",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MRDAA",
+        "caixa_m": "MRDAA 072 M050",
+        "hps": null,
+        "data_adicio": "30/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "30/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "30/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.9286091,
+        "lng": -51.1661942,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-385",
+        "endereco": "SETE DE SETEMBRO 140",
+        "cidade": "CANOAS",
+        "cluster": "CAN",
+        "aging": "0",
+        "relatorio_por": "Inoir Santos",
+        "pendencia": "Não",
+        "status": "Baixa",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "MRDAA",
+        "caixa_m": "MRDAA 072 M050",
+        "hps": 24,
+        "data_adicio": "30/12/2026",
+        "equipe": "Inoir Santos",
+        "primeira_visita": "30/12/2026",
+        "segunda_visita": "",
+        "obs_vistoria": "",
+        "data_interna": "30/12/2026",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -29.926614,
+        "lng": -51.1647733,
         "geocodificado": true
     }
 ];
