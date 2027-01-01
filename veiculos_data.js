@@ -78076,5 +78076,39 @@ const VEICULOS_DATA = [
     "km": 119200,
     "kml": 49.4,
     "transactionId": "1121563251"
+  },
+  {
+    "date": "2026-12-31 18:55:33",
+    "plate": "QNZ1F16",
+    "driver": "RODRIGO ROMAO DE SOUZA",
+    "value": 266.89,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "DEZEMBRO",
+    "liters": 41.25,
+    "vlLiter": 6.47,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 188458,
+    "kml": 10.91,
+    "transactionId": "1121626956"
+  },
+  {
+    "date": "2027-01-01 08:12:59",
+    "plate": "IRK9908",
+    "driver": "JUAREZ DE MOURA MACHADO",
+    "value": 343.11,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "JANEIRO",
+    "liters": 54.55,
+    "vlLiter": 6.29,
+    "model": "RANGER",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 358320,
+    "kml": 3.17,
+    "transactionId": "1121645024"
   }
 ];
