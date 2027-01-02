@@ -1,8 +1,8 @@
-// Dados SAR JLE Telecom - Gerado em: 2027-01-02 12:05:24
+// Dados SAR JLE Telecom - Gerado em: 2027-01-02 12:45:34
 // Fonte: Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)
 window.SAR_METADATA = {
     "total_records": 1241,
-    "generated_at": "2027-01-02 12:05:24",
+    "generated_at": "2027-01-02 12:45:34",
     "source_file": "Google Sheets (1kQyIsIDmsnunTbHU46n_3FmeL8ddbGGHnXHo6FXAfq4)",
     "cidades": [
         "ALVORADA",
