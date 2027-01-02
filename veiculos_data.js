@@ -78212,5 +78212,39 @@ const VEICULOS_DATA = [
     "km": 276923,
     "kml": 3.3,
     "transactionId": "1121720592"
+  },
+  {
+    "date": "2027-01-02 13:40:38",
+    "plate": "IPB7E02",
+    "driver": "JUAREZ DE MOURA MACHADO",
+    "value": 388.76,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "JANEIRO",
+    "liters": 60.18,
+    "vlLiter": 6.46,
+    "model": "ECOSPORT",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 358375,
+    "kml": 1.08,
+    "transactionId": "1121724147"
+  },
+  {
+    "date": "2027-01-02 16:08:30",
+    "plate": "QXB2J54",
+    "driver": "JEAN MARCOS RODRIGUES",
+    "value": 215.15,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "JANEIRO",
+    "liters": 34.21,
+    "vlLiter": 6.29,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 229571,
+    "kml": 10.32,
+    "transactionId": "1121738014"
   }
 ];
