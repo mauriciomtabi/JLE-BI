@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2027-01-02 13:00:11
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2027-01-02 14:00:10
 window.MDU_METADATA = {
-    "generated_at": "2027-01-02 13:00:11",
+    "generated_at": "2027-01-02 14:00:10",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 372,
-    "geocoded_new": 1
+    "total_rows": 373,
+    "geocoded_new": 0
 };
 
 window.MDU_DATA = [
@@ -11909,6 +11909,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -30.0325009,
         "lng": -51.2161025,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-389",
+        "endereco": "AV PROTÁSIO ALVES 6237",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "SIM",
+        "status": "Pendência",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "",
+        "node": "",
+        "caixa_m": "",
+        "hps": 20,
+        "data_adicio": "02/01/2027",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "02/01/2027",
+        "segunda_visita": "02/01/2027",
+        "obs_vistoria": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_interna": "",
+        "data_fusao": "",
+        "data_baixa": "",
+        "obs_baixa": "Técnico informou que é NECESSÁRIO pedido de SAR. Coordenadas do prédio capturadas no local. Aguardando solicitação de SAR junto à Claro pelo Gestor.",
+        "data_relatorio": "",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.1663426,
+        "lng": -51.4006372,
         "geocodificado": true
     }
 ];
