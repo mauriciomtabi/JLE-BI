@@ -78195,5 +78195,22 @@ const VEICULOS_DATA = [
     "km": 149301,
     "kml": 10.93,
     "transactionId": "1121676112"
+  },
+  {
+    "date": "2027-01-02 12:57:31",
+    "plate": "OAL5766",
+    "driver": "JULIAN CARLOS LINO",
+    "value": 281.69,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "JANEIRO",
+    "liters": 45.51,
+    "vlLiter": 6.19,
+    "model": "NOVO",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 276923,
+    "kml": 3.3,
+    "transactionId": "1121720592"
   }
 ];
