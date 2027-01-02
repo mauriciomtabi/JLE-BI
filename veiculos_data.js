@@ -78161,5 +78161,39 @@ const VEICULOS_DATA = [
     "km": 149219,
     "kml": 9.07,
     "transactionId": "1121666156"
+  },
+  {
+    "date": "2027-01-01 19:14:18",
+    "plate": "QXB2J58",
+    "driver": "EMERSON DE MORAES RIBEIRO",
+    "value": 269.1,
+    "uf": "SC",
+    "costCenter": "SC",
+    "month": "JANEIRO",
+    "liters": 38.5,
+    "vlLiter": 6.99,
+    "model": "STRADA",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 740474,
+    "kml": 14721.66,
+    "transactionId": "1121670639"
+  },
+  {
+    "date": "2027-01-01 23:29:34",
+    "plate": "AFR9H26",
+    "driver": "VINICIUS PEREIRA MARQUES",
+    "value": 277.93,
+    "uf": "RS",
+    "costCenter": "RS",
+    "month": "JANEIRO",
+    "liters": 46.4,
+    "vlLiter": 5.99,
+    "model": "VW/NOVA SAVEIRO RB MBVS",
+    "fuel": "GASOLINA COMUM",
+    "fleet": "PROPRIA",
+    "km": 149301,
+    "kml": 10.93,
+    "transactionId": "1121676112"
   }
 ];
