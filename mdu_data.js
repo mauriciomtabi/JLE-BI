@@ -1,9 +1,9 @@
-// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2027-01-02 12:00:10
+// Dados MDU RS (App JLE - Origem App Campo) - Gerado em: 2027-01-02 13:00:11
 window.MDU_METADATA = {
-    "generated_at": "2027-01-02 12:00:10",
+    "generated_at": "2027-01-02 13:00:11",
     "source": "App JLE / MDU RS - Origem App (Campo) (Supabase)",
-    "total_rows": 371,
-    "geocoded_new": 0
+    "total_rows": 372,
+    "geocoded_new": 1
 };
 
 window.MDU_DATA = [
@@ -11877,6 +11877,38 @@ window.MDU_DATA = [
         "valor_repasse": 0.0,
         "lat": -29.9295734,
         "lng": -51.1650468,
+        "geocodificado": true
+    },
+    {
+        "os": "MDU_RS-388",
+        "endereco": "RUA TOMAZ FLORES 50",
+        "cidade": "PORTO ALEGRE",
+        "cluster": "PAE",
+        "aging": "0",
+        "relatorio_por": "Abraao Rodrigues",
+        "pendencia": "Não",
+        "status": "Relatório",
+        "prog": 0.0,
+        "cod_imovel": "",
+        "area": "BFMAA",
+        "node": "BFMAA",
+        "caixa_m": "BFMAA.143.M010",
+        "hps": 6,
+        "data_adicio": "02/01/2027",
+        "equipe": "Abraao Rodrigues",
+        "primeira_visita": "02/01/2027",
+        "segunda_visita": "02/01/2027",
+        "obs_vistoria": "",
+        "data_interna": "02/01/2027",
+        "data_fusao": "",
+        "data_baixa": "02/01/2027",
+        "obs_baixa": "",
+        "data_relatorio": "02/01/2027",
+        "data_medicao": "",
+        "valor_medicao": 0.0,
+        "valor_repasse": 0.0,
+        "lat": -30.0325009,
+        "lng": -51.2161025,
         "geocodificado": true
     }
 ];
